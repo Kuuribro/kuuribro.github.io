@@ -1,11 +1,12 @@
 ---
-title: "Technical Art Portfolio — [Your Name]"
+title: "テクニカルアートポートフォリオ — [Mandseth Ryan]"
 layout: single
 toc: true
 toc_sticky: true
 ---
 
-Technical Artist specializing in rigging, corrective/physics setups, Control Rig, shaders, and pipeline tools.
+## 経歴概要 / Career Summary
+Technical Artist & Animator with 12+ years of industry experience across console/PC, VR, and mobile titles in Japan.
 
 ## Rigging & Motion Systems
 
