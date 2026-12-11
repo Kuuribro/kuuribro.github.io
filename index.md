@@ -1,3 +1,9 @@
+---
+layout: single
+toc: true
+toc_sticky: true
+---
+
 # Technical Art Portfolio — [Your Name]
 
 Technical Artist specializing in rigging, corrective/physics setups, Control Rig, shaders, and pipeline tools.
