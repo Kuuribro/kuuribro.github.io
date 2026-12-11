@@ -1,5 +1,5 @@
 remote_theme: mmistakes/minimal-mistakes
-minimal_mistakes_skin: "dark"
+minimal_mistakes_skin: "default"
 title: Technical Art Portfolio
 
 plugins:
@@ -13,4 +13,5 @@ defaults:
       layout: single
       toc: true
       toc_sticky: true
-      classes: wide
+      sidebar:
+        nav: "portfolio"
