@@ -1,0 +1,19 @@
+portfolio:
+  - title: "Overview"
+    children:
+      - title: "Home / Reel"
+        url: /
+  - title: "Rigging & Motion"
+    children:
+      - title: "Project 1"
+        url: /rigging-1
+      - title: "Project 2"
+        url: /rigging-2
+  - title: "Shaders & Look-Dev"
+    children:
+      - title: "Shader Study"
+        url: /shaders
+  - title: "Pipeline Tools"
+    children:
+      - title: "Engine Tools"
+        url: /tools
