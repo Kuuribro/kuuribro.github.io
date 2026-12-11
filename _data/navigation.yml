@@ -1,19 +1,13 @@
 portfolio:
-  - title: "Overview"
+  - title: "About Me / 自己紹介"
     children:
-      - title: "Home / Reel"
+      - title: "Profile & Skills"
         url: /
-  - title: "Rigging & Motion"
+  - title: "Works / 制作実績"
     children:
-      - title: "Project 1"
-        url: /rigging-1
-      - title: "Project 2"
-        url: /rigging-2
-  - title: "Shaders & Look-Dev"
-    children:
-      - title: "Shader Study"
-        url: /shaders
-  - title: "Pipeline Tools"
-    children:
-      - title: "Engine Tools"
+      - title: "セットアップ・リギング・Rigging"
+        url: /rigging
+      - title: "モーション・Animation"
+        url: /animation
+      - title: "スクリプトとツール・Scripts And Tools"
         url: /tools
