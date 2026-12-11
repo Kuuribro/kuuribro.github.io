@@ -5,3 +5,12 @@ title: Technical Art Portfolio
 plugins:
   - jekyll-remote-theme
   - jekyll-include-cache
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: single
+      toc: true
+      toc_sticky: true
+      classes: wide
