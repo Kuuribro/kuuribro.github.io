@@ -1,3 +1,7 @@
 remote_theme: mmistakes/minimal-mistakes
 minimal_mistakes_skin: "dark"
 title: Technical Art Portfolio
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
