@@ -24,10 +24,11 @@ html {
 }
 
 // following 2 are supposed to remove the "Follow" button from mobile site
-.author__urls-wrapper button {
-  display: none;
+.author__urls-wrapper button,
+.author__urls-wrapper label[for] {
+  display: none !important;
 }
 
 .author__urls-wrapper .author__urls {
-  display: block;
+  display: block !important;
 }
