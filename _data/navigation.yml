@@ -1,13 +1,13 @@
 portfolio:
-  - title: "About Me / 自己紹介"
+  - title: "自己紹介 / About Me"
     children:
       - title: "Profile & Skills"
         url: /
   - title: "Works / 制作実績"
     children:
-      - title: "セットアップ・リギング・Rigging"
+      - title: "・セットアップ・リギング・Rigging"
         url: /rigging
-      - title: "モーション・Animation"
+      - title: "・モーション・Animation"
         url: /animation
-      - title: "スクリプトとツール・Scripts And Tools"
+      - title: "・スクリプトとツール・Scripts And Tools"
         url: /tools
