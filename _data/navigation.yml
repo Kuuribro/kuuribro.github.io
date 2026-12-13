@@ -5,17 +5,32 @@ main:
   - title: "English"
     url: /en/
 
-
+# English sidebar
 portfolio:
-  - title: "自己紹介 / About Me"
+  - title: "About Me"
     children:
-      - title: "Profile & Skills"
-        url: /
-  - title: "Works / 制作実績"
+      - title: "Profile"
+        url: /en/
+  - title: "Works"
     children:
-      - title: "・セットアップ・リギング・Rigging"
+      - title: "Rigging"
         url: /rigging
-      - title: "・モーション・Animation"
+      - title: "Animation"
         url: /animation
-      - title: "・ツール・プラグイン・Tools and Plugins"
+      - title: "Scripts & Tools"
         url: /tools
+
+# Japanese sidebar
+portfolio_ja:
+  - title: "自己紹介"
+    children:
+      - title: "プロフィール"
+        url: /ja/
+  - title: "制作実績"
+    children:
+      - title: "セットアップ・リギング"
+        url: /ja/rigging
+      - title: "モーション"
+        url: /ja/animation
+      - title: "・ツール・プラグイン"
+        url: /ja/tools
