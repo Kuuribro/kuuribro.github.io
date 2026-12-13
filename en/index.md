@@ -32,8 +32,12 @@ LATER: Optional: Embed your 60–90s TA reel here once ready
 
 ## Career & Credits
 
-* **[Studio / Title]** — Technical Artist *(Year–Year)*
-* **[Studio / Title]** — Technical Artist *(Year–Year)*
+* **[Limit Break / Puzzle Panic!]** — Technical Artist *(2024-2026)*
+* **[Creek and River / Metal Gear Solid Δ: Snake Eater]** — Technical Animator *(2024-2024)*
+* **[SOLA DIGITAL ARTS]** — Final Layout Supervisor *(2020-2021)*
+* **[Polygon Pictures / Stillwater]** — 3D Animator *(2020)*
+* **[Polygon Pictures / Pacific Rim: The Black]** — 3D Animator *(2020)*
+* **[New Machine Studios / Young George 2]** — 3D Animator *(2018)*
 
 ## Contact & Links
 
