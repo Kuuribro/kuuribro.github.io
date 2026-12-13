@@ -1,3 +1,11 @@
+# Page splits to create a Japanese and an English version of the articles
+main:
+  - title: "日本語"
+    url: /ja/
+  - title: "English"
+    url: /en/
+
+
 portfolio:
   - title: "自己紹介 / About Me"
     children:
