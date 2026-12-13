@@ -4,8 +4,6 @@ layout: single
 toc: true
 toc_sticky: true
 ---
-# default redirect to Japanese side
-<meta http-equiv="refresh" content="0; url=/ja/">
 
 ## 経歴概要 / Career Summary
 Technical Artist & Animator with 12+ years of industry experience across console/PC, VR, and mobile titles in Japan.
