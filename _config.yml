@@ -1,3 +1,4 @@
+# _config.yml
 remote_theme: mmistakes/minimal-mistakes
 # change this line to change skins
 minimal_mistakes_skin: "dark"
