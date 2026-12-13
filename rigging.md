@@ -1,5 +1,5 @@
 ---
-title: "セットアップ・リギング・Rigging"
+title: "・セットアップ・リギング・Rigging"
 ---
 
 ## 会社制作・Studio Works
