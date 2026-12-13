@@ -34,3 +34,35 @@ html {
 .author__urls-wrapper .author__urls::after {
   display: none !important;
 }
+
+/* Keep EN/JA language links visible on mobile without clipping */
+@media (max-width: 600px) {
+  .greedy-nav {
+    flex-wrap: wrap;
+  }
+
+  .greedy-nav .site-title {
+    font-size: 0.9rem;
+    max-width: 55%;
+    white-space: normal;
+    line-height: 1.2;
+  }
+
+  .greedy-nav .visible-links {
+    display: flex !important;
+    margin-left: auto;
+  }
+
+  .greedy-nav .visible-links li {
+    display: inline-block !important;
+  }
+
+  .greedy-nav .visible-links a {
+    margin: 0 0.4rem;
+    font-size: 0.85rem;
+  }
+
+  .greedy-nav__toggle {
+    display: none !important;
+  }
+}
