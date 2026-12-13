@@ -29,7 +29,15 @@ English About Me
 - **Engine / Tools:** Unreal Engine / Unity
 - **Summary:** Brief 2-line explanation of lighting/material features and optimization.
 
-## Pipeline & Engine Tools
+## Plugins and Engine Tools
 
-### Tool Name — Asset & Rig Automation
-- **Language / Engine:** Python / GDScript / C#
+### Blender Rigify Constrainer
+- **Language:** Python
+### Godot VAT Shader + Importer
+- **Language:** GDScript
+### Godot Inherited Scenes Creator
+- **Language:** GDScript
+### Godot Asset Zoo Creator
+- **Language:** GDScript
+### Godot Animation Extraactor
+- **Language:** GDScript
