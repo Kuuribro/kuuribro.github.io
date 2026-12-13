@@ -1,5 +1,5 @@
 ---
-title: "テクニカルアートポートフォリオ — [Mandseth Ryan]"
+title: "Technical Artist Portfolio —　Ryan Mandseth"
 layout: single
 toc: true
 toc_sticky: true
