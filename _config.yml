@@ -14,7 +14,12 @@ plugins:
   - jekyll-include-cache
 
 defaults:
-  author_profile: true
+  # All pages
+  - scope:
+      path: ""
+    values:
+      author_profile: true
+  # English pages
   - scope:
       path: "en"
     values:
@@ -23,6 +28,7 @@ defaults:
       toc_sticky: true
       sidebar:
         nav: "portfolio"
+  # Japanese pages
   - scope:
       path: "ja"
     values:
