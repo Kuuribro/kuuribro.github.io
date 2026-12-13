@@ -21,7 +21,7 @@ html {
   @include breakpoint($x-large) {
     font-size: 14px; // Wide desktop monitors
   }
-
+# following 2 are supposed to remove the "Follow" button from mobile site
   .author__urls-wrapper button {
     display: none;
   }
