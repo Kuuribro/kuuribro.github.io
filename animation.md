@@ -1,5 +1,5 @@
 ---
-title: "・モーション・Animation"
+title: "モーション・Animation"
 ---
 
 ## 会社制作・Studio Works
