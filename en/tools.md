@@ -29,6 +29,8 @@ How TAs Showcase Tools Effectively
 
 ## Personal & Pipeline Tools
 
+<img width="1040" height="906" alt="ryan-mandseth-inherited-asset-generator2" src="https://github.com/user-attachments/assets/ae1b3641-70f3-4318-ae67-9b3d88256fd1" />
+
 ### Automated Inherited Scene Generator (Godot 4)
 * **Stack:** Godot 4, GDScript (`EditorPlugin`)
 * **Problem:** Manually creating `pre_`-prefixed inherited `.tscn` wrappers for every imported `.glb` asset—and replacing raw `.glb` instances across levels—is slow and error-prone.
@@ -36,6 +38,8 @@ How TAs Showcase Tools Effectively
 * **Links:** [View Breakdown on ArtStation](https://ryanmandseth.artstation.com/projects/G1k9N1)
 
 ---
+
+<img width="1279" height="984" alt="ryan-mandseth-asset-zoo-maker3" src="https://github.com/user-attachments/assets/8bc6f103-55d5-4480-8a34-5d528510bcc5" />
 
 ### Automated Asset Zoo Scene Builder (Godot 4)
 * **Stack:** Godot 4, GDScript (`EditorScript` / `@tool`)
@@ -45,6 +49,8 @@ How TAs Showcase Tools Effectively
 
 ---
 
+<img width="480" height="400" alt="giphy" src="https://github.com/user-attachments/assets/1dd97606-2418-4b6d-86cc-1c7e0635fd4e" />
+
 ### Automated Animation Extractor (Godot 4)
 * **Stack:** Godot 4, GDScript (`EditorPlugin`)
 * **Problem:** Re-exporting multi-clip character FBX/GLB files often requires manually extracting, naming, and updating standalone `.res`/`.anim` animation resources for AnimationPlayers and AnimationTrees.
@@ -52,6 +58,8 @@ How TAs Showcase Tools Effectively
 * **Status:** *In active production use — GitHub release pending*
 
 ---
+
+<img width="480" height="400" alt="giphy" src="https://github.com/user-attachments/assets/1dd97606-2418-4b6d-86cc-1c7e0635fd4e" />
 
 ### Any-Rig to Rigify Bridge (Blender 5.1)
 * **Stack:** Blender 5.1, Python
