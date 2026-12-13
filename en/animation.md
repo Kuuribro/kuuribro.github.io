@@ -9,7 +9,7 @@ title: "Animation"
 - **Tools / 使用ツール:** Unreal Engine 4, Maya
 - **Summary / 概要:** Brief description of helper bones, RBF, or physics setup.
 
-## Personal Works
+## Personal Projects
 
 ### Project Name
 - **Role / 担当:** Rigging & Control Rig Setup
