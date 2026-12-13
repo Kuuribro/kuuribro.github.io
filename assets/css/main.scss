@@ -15,7 +15,7 @@ html {
   }
 
   @include breakpoint($large) {
-    font-size: 14px; // Standard desktop
+    font-size: 16px; // Standard desktop
   }
 
   @include breakpoint($x-large) {
