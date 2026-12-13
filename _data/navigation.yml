@@ -7,7 +7,7 @@ main:
     url: /en/
 
 # English sidebar
-portfolio:
+portfolio_en:
   - title: "About Me"
     children:
       - title: "Profile"
@@ -15,11 +15,11 @@ portfolio:
   - title: "Works"
     children:
       - title: "Rigging"
-        url: /en/rigging
+        url: /en/rigging/
       - title: "Animation"
-        url: /en/animation
+        url: /en/animation/
       - title: "Scripts & Tools"
-        url: /en/tools
+        url: /en/tools/
 
 # Japanese sidebar
 portfolio_ja:
@@ -30,8 +30,8 @@ portfolio_ja:
   - title: "制作実績"
     children:
       - title: "セットアップ・リギング"
-        url: /ja/rigging
+        url: /ja/rigging/
       - title: "モーション"
-        url: /ja/animation
-      - title: "・ツール・プラグイン"
-        url: /ja/tools
+        url: /ja/animation/
+      - title: "ツール・プラグイン"
+        url: /ja/tools/
