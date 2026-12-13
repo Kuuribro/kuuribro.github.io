@@ -3,6 +3,9 @@ remote_theme: mmistakes/minimal-mistakes
 # change this line to change skins
 minimal_mistakes_skin: "dark"
 title: "Ryan Mandseth: TA Portfolio"
+# needed after adding GEMFILE to control triggering builds
+repository: "Kuuribro/kuuribro.github.io"
+url: "https://kuuribro.github.io"
 
 # comment to force rebuild
 author:
