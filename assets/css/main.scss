@@ -21,4 +21,12 @@ html {
   @include breakpoint($x-large) {
     font-size: 14px; // Wide desktop monitors
   }
+
+  .author__urls-wrapper button {
+    display: none;
+  }
+  
+  .author__urls-wrapper .author__urls {
+    display: block;
+  }
 }
