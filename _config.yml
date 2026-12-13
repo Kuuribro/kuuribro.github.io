@@ -4,11 +4,17 @@ remote_theme: mmistakes/minimal-mistakes
 minimal_mistakes_skin: "dark"
 title: Technical Art Portfolio
 
+author:
+  name: "Ryan"
+  avatar: "/assets/images/avatar.png"
+  bio: "Technical Artist & Animator" # optional - delete if you only want the picture
+
 plugins:
   - jekyll-remote-theme
   - jekyll-include-cache
 
 defaults:
+  author_profile: true
   - scope:
       path: "en"
     values:
