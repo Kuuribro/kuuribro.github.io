@@ -9,10 +9,18 @@ plugins:
 
 defaults:
   - scope:
-      path: ""
+      path: "en"
     values:
       layout: single
       toc: true
       toc_sticky: true
       sidebar:
         nav: "portfolio"
+  - scope:
+      path: "ja"
+    values:
+      layout: single
+      toc: true
+      toc_sticky: true
+      sidebar:
+        nav: "portfolio_ja"
