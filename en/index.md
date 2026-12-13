@@ -8,9 +8,10 @@ toc_sticky: true
 ## About Me
 
 Starting out as a 3D generalist and animator taught me how disciplines connect, what slows artists down, and how to spot hidden problems before they derail production. That is why I moved into technical art.
-Over twelve years across games, anime, and interactive media in Japan and abroad, that perspective has shaped what I design—from character rigs and animation systems to shaders, artist pipelines, and lightweight plugins. Working in Unity, Unreal Engine, and Godot, I also bring hands-on implementation experience in engine integration, performance optimization, source control, and technical documentation.
-My core strengths are animation support, R&D and teaching, and cross-team collaboration—a focus that extends to attending and volunteering at community events such as BitSummit, Global Game Jam, Tokyo Game Bridge, and Tokyo Indies to build a multilingual knowledge-sharing network.
 
+Over twelve years across games, anime, and interactive media in Japan and abroad, that perspective has shaped what I design—from character rigs and animation systems to shaders, artist pipelines, and lightweight plugins. Working in Unity, Unreal Engine, and Godot, I also bring hands-on implementation experience in engine integration, performance optimization, source control, and technical documentation.
+
+My core strengths are animation support, R&D and teaching, and cross-team collaboration—a focus that extends to attending and volunteering at community events such as BitSummit, Global Game Jam, Tokyo Game Bridge, and Tokyo Indies to build a multilingual knowledge-sharing network.
 
 LATER: Optional: Embed your 60–90s TA reel here once ready
 
