@@ -15,11 +15,11 @@ portfolio:
   - title: "Works"
     children:
       - title: "Rigging"
-        url: /rigging
+        url: /en/rigging
       - title: "Animation"
-        url: /animation
+        url: /en/animation
       - title: "Scripts & Tools"
-        url: /tools
+        url: /en/tools
 
 # Japanese sidebar
 portfolio_ja:
