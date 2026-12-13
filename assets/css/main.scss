@@ -29,6 +29,8 @@ html {
   display: none !important;
 }
 
-.author__urls-wrapper .author__urls {
-  display: block !important;
+.author__urls-wrapper .author__urls,
+.author__urls-wrapper .author__urls::before,
+.author__urls-wrapper .author__urls::after {
+  display: none !important;
 }
