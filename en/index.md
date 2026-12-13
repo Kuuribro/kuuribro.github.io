@@ -1,4 +1,3 @@
-<!-- index.md -->
 ---
 title: "Technical Artist Portfolio — Ryan Mandseth"
 layout: single
