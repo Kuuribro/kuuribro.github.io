@@ -48,6 +48,6 @@ My core strengths are animation support, R&D and teaching, and cross-team collab
 
 ## Contact & Links
 
-* **Email:** [ryan.mandseth@gmail.com]
-* **GitHub:** [https://github.com/kuuribro]
-* **ArtStation:** [https://ryanmandseth.artstation.com/]
+* **Email:** ryan.mandseth@gmail.com
+* **GitHub:** https://github.com/kuuribro
+* **ArtStation:** https://ryanmandseth.artstation.com/
