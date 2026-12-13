@@ -1,0 +1,17 @@
+{% assign current_url = page.url %}
+{% if current_url contains '/en/' %}
+  {% assign en_url = current_url %}
+  {% assign ja_url = current_url | replace_first: '/en/', '/ja/' %}
+{% elsif current_url == '/en' or current_url == '/en/' %}
+  {% assign en_url = '/en/' %}
+  {% assign ja_url = '/ja/' %}
+{% elsif current_url contains '/ja/' %}
+  {% assign ja_url = current_url %}
+  {% assign en_url = current_url | replace_first: '/ja/', '/en/' %}
+{% elsif current_url == '/ja' or current_url == '/ja/' %}
+  {% assign ja_url = '/ja/' %}
+  {% assign en_url = '/en/' %}
+{% else %}
+  {% assign en_url = '/en/' %}
+  {% assign ja_url = '/ja/' %}
+{% endif %}
