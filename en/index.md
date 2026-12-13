@@ -7,7 +7,10 @@ toc_sticky: true
 
 ## About Me
 
-Technical Artist specializing in character rigging, motion/in-engine animation systems, real-time look-dev, and pipeline tooling across Unreal Engine, Unity, Godot, Maya, and Blender.
+Starting out as a 3D generalist / animator taught me how important the link between disciplines is, what slows artists down, and how to catch issues others don't see coming until they're already in the way. This is why I moved into technical art. This is why I moved into technical art. Over more than twelve years across games, anime, and interactive media in Japan and abroad, that perspective has shaped everything I design, from character rigs and animation trees to PBR and stylized shaders, data-flow pipelines, and lightweight plugins. Because I can adapt quickly to existing engine setups (or build these systems from scratch if needed) I've been able to take on hands-on implementation across Unity, Unreal Engine, and Godot—hooking up animations, Spine and VAT, working on in-engine timelines and cutscenes, even optimization work such as cutting draw calls, overdraw, shader variants, and build size. I've extensive experience with source control workflows and guiding others through clear documentation.
+
+Those same habits make animation support, R&D and teaching, and cross-team collaboration my strongest contributions on a production team. This carries over outside work as well, where I attend and volunteer at events such as Bitsummitit, Global Game Jam, Tokyo Game Bridge and Tokyo Indies, striving to maintain a multilingual knowledge-sharing network.
+
 
 LATER: Optional: Embed your 60–90s TA reel here once ready
 
@@ -19,16 +22,18 @@ LATER: Optional: Embed your 60–90s TA reel here once ready
 
 ## Core Disciplines
 
-* **Rigging & Setup:** Character and prop rigs, helper/corrective bones, and physics setups — [View Rigging](/en/rigging)
-* **Motion & Animation:** In-engine animation workflows, state/control setups, and motion support — [View Animation](/en/animation)
-* **Shaders & Look-Dev:** Stylized and real-time materials, lighting support, and performance optimization
-* **Tools & Pipeline:** Python, GDScript, and editor/DCC utilities that automate repetitive setup and import tasks — [View Scripts & Tools](/en/tools)
+- **Rigging & Setup:** Character and prop rigs, modular/facial setups, helper/corrective bones, and physics/simulation systems — [View Rigging](/en/rigging)
+- **Motion & Animation:** In-engine animation workflows, Control Rig/2D/Spine setups, mocap cleanup, and animation technical support — [View Animation](/en/animation)
+- **Shaders & Look-Dev:** Custom and stylized materials, lighting and post-processing support, and rendering/memory optimization
+- **Tools & Pipeline:** Python, GDScript, and C# utilities, asset/source-control workflows, and documentation that streamline team production — [View Scripts & Tools](/en/tools)
 
 ## Tech Stack
 
 * **Engines:** Unreal Engine, Unity, Godot
-* **DCCs:** Maya, Blender
-* **Languages & Scripting:** Python, GDScript
+* **DCCs:** Maya, Blender, 3DS Max, Spine, Adobe Suite
+* **Languages & Scripting:** Python, GDScript, C#
+* **Version Control & Dev Tools:** Perforce, GitHub, JetBrains Rider, Xcode, Claude Code
+* **Project & Knowledge Tracking:** Jira, Confluence, Miro, Clickup
 
 ## Career & Credits
 
@@ -41,6 +46,6 @@ LATER: Optional: Embed your 60–90s TA reel here once ready
 
 ## Contact & Links
 
-* **Email:** [your-email@example.com]
+* **Email:** [ryan.mandseth@gmail.com]
 * **GitHub:** [https://github.com/kuuribro]
-* **ArtStation:** [https://www.artstation.com/your-handle]
+* **ArtStation:** [https://ryanmandseth.artstation.com/]
