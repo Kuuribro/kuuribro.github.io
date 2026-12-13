@@ -9,14 +9,13 @@ toc_sticky: true
 
 Technical Artist specializing in character rigging, motion/in-engine animation systems, real-time look-dev, and pipeline tooling across Unreal Engine, Unity, Godot, Maya, and Blender.
 
-<!-- Optional: Embed your 60–90s TA reel here once ready -->
-<!--
+LATER: Optional: Embed your 60–90s TA reel here once ready
+
 ### Demo Reel
 * **0:00** — Rigging & Helper/Physics Setups
 * **0:20** — Motion & In-Engine Animation Systems
 * **0:40** — Shaders & Look-Dev
 * **1:00** — DCC & Engine Tools
--->
 
 ## Core Disciplines
 
