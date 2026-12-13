@@ -13,9 +13,9 @@ Over twelve years across games, anime, and interactive media in Japan and abroad
 
 My core strengths are animation support, R&D and teaching, and cross-team collaboration—a focus that extends to attending and volunteering at community events such as BitSummit, Global Game Jam, Tokyo Game Bridge, and Tokyo Indies to build a multilingual knowledge-sharing network.
 
-LATER: Optional: Embed your 60–90s TA reel here once ready
+{% include video id="sJxhqzsmYoI" provider="youtube" %}
 
-### Demo Reel
+### Demo Reel (REDO LATER ONCE PROPER)
 * **0:00** — Rigging & Helper/Physics Setups
 * **0:20** — Motion & In-Engine Animation Systems
 * **0:40** — Shaders & Look-Dev
@@ -23,10 +23,11 @@ LATER: Optional: Embed your 60–90s TA reel here once ready
 
 ## Core Disciplines
 
-- **Rigging & Setup:** Character and prop rigs, modular/facial setups, helper/corrective bones, and physics/simulation systems — [View Rigging](/en/rigging)
-- **Motion & Animation:** In-engine animation workflows, Control Rig/2D/Spine setups, mocap cleanup, and animation technical support — [View Animation](/en/animation)
-- **Shaders & Look-Dev:** Custom and stylized materials, lighting and post-processing support, and rendering/memory optimization
-- **Tools & Pipeline:** Python, GDScript, and C# utilities, asset/source-control workflows, and documentation that streamline team production — [View Scripts & Tools](/en/tools)
+- **Rigging & Setup:** Character, facial, modular, and prop rigs (including IK/FK pose matching), helper/corrective bones, and physics setups — [View Rigging](/en/rigging)
+- **Motion & Animation:** Animation trees and blueprints, Control Rig, 2D/Spine, mocap cleanup, in-engine and cutscenes, and hands-on motion support — [View Animation](/en/animation)
+- **Tools & Pipeline:** Artist data-flow pipelines, Blender and Godot plugins, GitHub and Perforce workflows, team training, and technical documentation — [View Scripts & Tools](/en/tools)
+- **Shaders & Look-Dev:** PBR and non-photorealistic shaders paired with draw-call, overdraw, shader-variant, and asset-reuse optimization
+
 
 ## Tech Stack
 
