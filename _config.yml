@@ -4,8 +4,9 @@ remote_theme: mmistakes/minimal-mistakes
 minimal_mistakes_skin: "dark"
 title: "Ryan Mandseth: TA Portfolio"
 
+# comment to force rebuild
 author:
-  name: "Ryan Mandseth"
+  name: "Ryan M"
   avatar: "/assets/images/avatar.png"
   # bio: "Technical Artist & Animator" # optional - delete if you only want the picture
 
