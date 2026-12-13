@@ -7,9 +7,9 @@ toc_sticky: true
 
 ## About Me
 
-Starting out as a 3D generalist / animator taught me how important the link between disciplines is, what slows artists down, and how to catch issues others don't see coming until they're already in the way. This is why I moved into technical art. This is why I moved into technical art. Over more than twelve years across games, anime, and interactive media in Japan and abroad, that perspective has shaped everything I design, from character rigs and animation trees to PBR and stylized shaders, data-flow pipelines, and lightweight plugins. Because I can adapt quickly to existing engine setups (or build these systems from scratch if needed,) I've been able to take on hands-on implementation across Unity, Unreal Engine, and Godot—hooking up animations, Spine and VAT, working on in-engine timelines and cutscenes, as well as optimization work such as cutting draw calls, overdraw, shader variants, and build size. I have extensive experience with source control workflows and guiding others through clear documentation.
-
-Those same habits make animation support, R&D and teaching, and cross-team collaboration my strongest contributions on a production team. This carries over outside work as well, where I attend and volunteer at events such as BitSummit, Global Game Jam, Tokyo Game Bridge, and Tokyo Indies, striving to maintain a multilingual knowledge-sharing network.
+Starting out as a 3D generalist and animator taught me how disciplines connect, what slows artists down, and how to spot hidden problems before they derail production. That is why I moved into technical art.
+Over twelve years across games, anime, and interactive media in Japan and abroad, that perspective has shaped what I design—from character rigs and animation systems to shaders, artist pipelines, and lightweight plugins. Working in Unity, Unreal Engine, and Godot, I also bring hands-on implementation experience in engine integration, performance optimization, source control, and technical documentation.
+My core strengths are animation support, R&D and teaching, and cross-team collaboration—a focus that extends to attending and volunteering at community events such as BitSummit, Global Game Jam, Tokyo Game Bridge, and Tokyo Indies to build a multilingual knowledge-sharing network.
 
 
 LATER: Optional: Embed your 60–90s TA reel here once ready
