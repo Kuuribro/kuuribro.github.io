@@ -1,5 +1,5 @@
 ---
-title: "Scripts And Tools"
+title: "Plugins and Tools"
 ---
 
 ## Studio Works
