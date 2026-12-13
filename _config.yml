@@ -7,7 +7,7 @@ title: "Ryan Mandseth: TA Portfolio"
 author:
   name: "Ryan Mandseth"
   avatar: "/assets/images/avatar.png"
-  <!-- bio: "Technical Artist & Animator" # optional - delete if you only want the picture -->
+  # bio: "Technical Artist & Animator" # optional - delete if you only want the picture
 
 plugins:
   - jekyll-remote-theme
