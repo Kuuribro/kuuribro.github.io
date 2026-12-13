@@ -27,7 +27,7 @@ defaults:
       toc: true
       toc_sticky: true
       sidebar:
-        nav: "portfolio"
+        nav: "portfolio_en"
   # Japanese pages
   - scope:
       path: "ja"
