@@ -1,5 +1,5 @@
 ---
-title: "・スクリプトとツール・Scripts And Tools"
+title: "スクリプトとツール・Scripts And Tools"
 ---
 
 ## 会社制作・Studio Works
