@@ -5,8 +5,13 @@ toc: true
 toc_sticky: true
 ---
 
-## 経歴概要 / Career Summary
-Technical Artist & Animator with 12+ years of industry experience across console/PC, VR, and mobile titles in Japan.
+## Career Summary
+English About Me
+
+## 経歴概要
+日本語自己紹介
+
+
 
 ## Rigging & Motion Systems
 
