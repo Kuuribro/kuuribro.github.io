@@ -66,3 +66,22 @@ html {
     display: none !important;
   }
 }
+
+/* Increase font size for left navigation sidebar and right On this page TOC */
+.sidebar .nav__list,
+.sidebar .nav__list .nav__items {
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.sidebar .nav__sub-title {
+  font-size: 0.85rem;
+}
+
+.toc,
+.toc .nav__title,
+.toc__menu,
+.toc__menu a {
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
