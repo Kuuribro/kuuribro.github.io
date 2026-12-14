@@ -67,21 +67,20 @@ html {
   }
 }
 
-/* Increase font size for left navigation sidebar and right On this page TOC */
+/* Left sidebar and right "On this page" TOC sizing */
+.page__related,
 .sidebar .nav__list,
-.sidebar .nav__list .nav__items {
-  font-size: 0.95rem;
-  line-height: 1.45;
-}
-
-.sidebar .nav__sub-title {
-  font-size: 0.85rem;
+.sidebar .nav__items,
+.sidebar .nav__sub-title,
+.sidebar .nav__list a {
+  font-size: 16px;
+  line-height: 1.5;
 }
 
 .toc,
 .toc .nav__title,
-.toc__menu,
-.toc__menu a {
-  font-size: 0.92rem;
-  line-height: 1.45;
+.toc .toc__menu,
+.toc .toc__menu a {
+  font-size: 15px;
+  line-height: 1.5;
 }
