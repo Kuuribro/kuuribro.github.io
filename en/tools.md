@@ -2,6 +2,7 @@
 title: "Plugins and Tools"
 ---
 
+<!--
 Personal Notes:
 Experienced Technical Artists structure tools pages around problem-to-outcome scanning rather than documentation. Recruiters and lead TAs spend 15–30 seconds on a tools page—they want to see what bottleneck existed, what the tool did, and visual proof in motion, not installation steps or API flags.
 How TAs Showcase Tools Effectively
@@ -19,6 +20,7 @@ How TAs Showcase Tools Effectively
     Group by context, not file size: Even small scripts belong under Production / Studio Tools or R&D / Personal Tools depending on where they were built. Grouping your 4 tools cleanly shows production mindset—solving real artist friction rather than writing code for code's sake.
 
     Skip manuals and code walls: If someone wants to read your code, they click the GitHub link. Keep the portfolio page focused on artist UX and workflow impact.
+-->
 
 ## Studio Works
 
