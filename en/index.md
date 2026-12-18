@@ -5,6 +5,10 @@ toc: true
 toc_sticky: true
 ---
 
+Technical Artist bridging animation and engineering for action, RPG, and interactive productions. I build production-ready rigs, physics setups, shaders, and artist tools that keep teams moving without sacrificing runtime performance.
+
+{% include video id="tPquLoljaE4" provider="youtube" %}
+
 ## About Me
 
 Starting out as a 3D generalist and animator taught me how disciplines connect, what slows artists down, and how to spot hidden problems before they derail production. That is why I moved into technical art.
@@ -12,8 +16,6 @@ Starting out as a 3D generalist and animator taught me how disciplines connect, 
 Over twelve years across games, anime, and interactive media in Japan and abroad, that perspective has shaped what I design—from character rigs and animation systems to shaders, artist pipelines, and lightweight plugins. Working in Unity, Unreal Engine, and Godot, I also bring hands-on implementation experience in engine integration, performance optimization, source control, and technical documentation.
 
 My core strengths are animation support, R&D and teaching, and cross-team collaboration—a focus that extends to attending and volunteering at community events such as BitSummit, Global Game Jam, Tokyo Game Bridge, and Tokyo Indies to build a multilingual knowledge-sharing network.
-
-{% include video id="tPquLoljaE4" provider="youtube" %}
 
 ### Demo Reel
 * **0:05** — Metal Gear Solid Δ (Animation / Tools)
@@ -34,21 +36,21 @@ My core strengths are animation support, R&D and teaching, and cross-team collab
 
 * **Engines:** Unreal Engine, Unity, Godot
 * **DCCs:** Maya, Blender, 3DS Max, Spine, Adobe Suite
-* **Languages & Scripting:** Python, C#, GDScript,
+* **Languages & Scripting:** Python, C#, GDScript
 * **Version Control & Dev Tools:** Perforce, GitHub, JetBrains Rider, Xcode, Claude Code
-* **Project & Knowledge Tracking:** Jira, Confluence, Trellor, Miro, ClickUp
+* **Project & Knowledge Tracking:** Jira, Confluence, Trello, Miro, ClickUp
 
 ## Career & Credits
 
-* **[Limit Break / Puzzle Panic!]** — Technical Artist *(2024-2026)*
-* **[Creek and River / Metal Gear Solid Δ: Snake Eater]** — Technical Animator *(2024-2024)*
-* **[SOLA DIGITAL ARTS]** — Final Layout Supervisor *(2020-2021)*
-* **[Polygon Pictures / Stillwater]** — 3D Animator *(2020)*
-* **[Polygon Pictures / Pacific Rim: The Black]** — 3D Animator *(2020)*
-* **[New Machine Studios / Young George 2]** — 3D Animator *(2018)*
-
+* **Limit Break / Puzzle Panic!** — Technical Artist *(2024-2026)*
+* **Creek and River / Metal Gear Solid Δ: Snake Eater** — Technical Animator *(2024)*
+* **SOLA DIGITAL ARTS** — Final Layout Supervisor *(2020-2021)*
+* **Polygon Pictures / Stillwater** — 3D Animator *(2020)*
+* **Polygon Pictures / Pacific Rim: The Black** — 3D Animator *(2020)*
+* **New Machine Studios / Young George 2** — 3D Animator *(2018)*
 ## Contact & Links
 
-* **Email:** ryan.mandseth@gmail.com
-* **GitHub:** https://github.com/kuuribro
-* **ArtStation:** https://ryanmandseth.artstation.com/
+- **Email:** [ryan.mandseth@gmail.com](mailto:ryan.mandseth@gmail.com)
+- **LinkedIn:** [linkedin.com/in/ryan-mandseth-20a711117](https://www.linkedin.com/in/ryan-mandseth-20a711117/)
+- **GitHub:** [github.com/kuuribro](https://github.com/kuuribro)
+- **ArtStation:** [ryanmandseth.artstation.com](https://ryanmandseth.artstation.com/)
