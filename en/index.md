@@ -13,7 +13,7 @@ Over twelve years across games, anime, and interactive media in Japan and abroad
 
 My core strengths are animation support, R&D and teaching, and cross-team collaboration—a focus that extends to attending and volunteering at community events such as BitSummit, Global Game Jam, Tokyo Game Bridge, and Tokyo Indies to build a multilingual knowledge-sharing network.
 
-{% include video id="CTl4o6XYoac" provider="youtube" %}
+{% include video id="tPquLoljaE4" provider="youtube" %}
 
 ### Demo Reel
 * **0:05** — Metal Gear Solid Δ (Animation / Tools)
