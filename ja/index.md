@@ -13,7 +13,7 @@ toc_sticky: true
 
 強みは、アニメーション支援、R&Dおよび技術指導、そしてチームを超えた連携です。こうした姿勢はコミュニティ活動にも広がっており、BitSummit、Global Game Jam、Tokyo Game Bridge、Tokyo Indiesといったイベントへの参加やボランティア活動を通じて、多言語での知見共有ネットワークづくりにも取り組んでいます。
 
-{% include video id="CTl4o6XYoac" provider="youtube" %}
+{% include video id="tPquLoljaE4" provider="youtube" %}
 
 ### Demo Reel (REDO LATER ONCE PROPER)
 * **0:00** — Rigging & Helper/Physics Setups
