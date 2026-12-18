@@ -16,10 +16,11 @@ My core strengths are animation support, R&D and teaching, and cross-team collab
 {% include video id="CTl4o6XYoac" provider="youtube" %}
 
 ### Demo Reel (REDO LATER ONCE PROPER)
-* **0:00** — Rigging & Helper/Physics Setups
-* **0:20** — Motion & In-Engine Animation Systems
-* **0:40** — Shaders & Look-Dev
-* **1:00** — DCC & Engine Tools
+* **0:05** — Metal Gear Solid Δ (Animation / Tools)
+* **0:15** — Jenny Rig / Penknife (Blender Rigging, Custom Plugin, UE5 Physics & Face)
+* **0:41** — Zeal Rig (Maya Auto-Rigger R&D)
+* **1:01** — UE5 Universal Biped Control Rig (arbitrary biped skeleton + procedural controls)
+* **1:16** — Godot Pipeline Tools
 
 ## Core Disciplines
 
@@ -29,13 +30,13 @@ My core strengths are animation support, R&D and teaching, and cross-team collab
 - **Shaders & Look-Dev:** PBR and non-photorealistic shaders paired with draw-call, overdraw, shader-variant, and asset-reuse optimization
 
 
-## Tech Stack
+## Engines, Tools & Scripting
 
 * **Engines:** Unreal Engine, Unity, Godot
 * **DCCs:** Maya, Blender, 3DS Max, Spine, Adobe Suite
-* **Languages & Scripting:** Python, GDScript, C#
+* **Languages & Scripting:** Python, C#, GDScript,
 * **Version Control & Dev Tools:** Perforce, GitHub, JetBrains Rider, Xcode, Claude Code
-* **Project & Knowledge Tracking:** Jira, Confluence, Miro, Clickup
+* **Project & Knowledge Tracking:** Jira, Confluence, Trellor, Miro, ClickUp
 
 ## Career & Credits
 
