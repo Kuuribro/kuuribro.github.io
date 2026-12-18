@@ -1,17 +1,6 @@
 ---
-title: "Rigging"
+title: "Rigging & Setup"
+layout: single
 ---
 
-## Studio Works
-
-### Project Name
-- **Role / 担当:** Technical Artist (Rigging & Physics)
-- **Tools / 使用ツール:** Unreal Engine 4, Maya
-- **Summary / 概要:** Brief description of helper bones, RBF, or physics setup.
-
-## Personal Projects
-
-### Project Name
-- **Role / 担当:** Rigging & Control Rig Setup
-- **Tools / 使用ツール:** Blender, Unreal Engine 5
-- **Summary / 概要:** Brief description of custom rig or Control Rig system.
+This section is currently being expanded with full breakdowns—please see the primary demo reel and credits on the [landing page](/en/), or contact me directly for closed review materials.
