@@ -15,7 +15,7 @@ My core strengths are animation support, R&D and teaching, and cross-team collab
 
 {% include video id="CTl4o6XYoac" provider="youtube" %}
 
-### Demo Reel (REDO LATER ONCE PROPER)
+### Demo Reel
 * **0:05** — Metal Gear Solid Δ (Animation / Tools)
 * **0:15** — Jenny Rig / Penknife (Blender Rigging, Custom Plugin, UE5 Physics & Face)
 * **0:41** — Zeal Rig (Maya Auto-Rigger R&D)
