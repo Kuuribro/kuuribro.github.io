@@ -6,6 +6,7 @@ toc_sticky: true
 ---
 
 アクション、RPG、インタラクティブ作品向けにアニメーションとエンジニアリングをつなぐテクニカルアーティストです。ランタイム性能を損なうことなく制作を前に進めるリグ、物理セットアップ、シェーダー、アーティスト向けツールを構築しています。
+<a href="/en/">Read in English</a>
 
 {% include video id="tPquLoljaE4" provider="youtube" %}
 

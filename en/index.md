@@ -6,6 +6,7 @@ toc_sticky: true
 ---
 
 Technical Artist bridging animation and engineering for action, RPG, and interactive productions. I build production-ready rigs, physics setups, shaders, and artist tools that keep teams moving without sacrificing runtime performance.
+<a href="/ja/">日本語版はこちら</a>
 
 {% include video id="tPquLoljaE4" provider="youtube" %}
 
