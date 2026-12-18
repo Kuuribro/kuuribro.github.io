@@ -9,7 +9,7 @@ toc_sticky: true
 ランタイムの負荷を抑えながら、リグ・物理・シェーダー・ツールで現場の制作速度を落とさない仕組みを作ります。。
 <br><a href="/en/">Read in English</a>
 
-{% include video id="tPquLoljaE4" provider="youtube" %}
+{% include video id="3BwX5pjAwk8" provider="youtube" %}
 
 ## 自己紹介
 
