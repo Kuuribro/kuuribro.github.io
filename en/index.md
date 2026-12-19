@@ -16,7 +16,7 @@ Technical Artist bridging animation and engineering for action, RPG, and interac
 * **1:01** — UE5 Universal Biped Control Rig (arbitrary biped skeleton + procedural controls)
 * **1:16** — Godot Pipeline Tools
 
-## About Me
+### About Me
 
 Starting out as a 3D generalist and animator taught me how disciplines connect, what slows artists down, and how to spot hidden problems before they derail production. That is why I moved into technical art.
 
@@ -24,15 +24,14 @@ Over twelve years across games, anime, and interactive media in Japan and abroad
 
 My core strengths are animation support, R&D and teaching, and cross-team collaboration—a focus that extends to attending and volunteering at community events such as BitSummit, Global Game Jam, Tokyo Game Bridge, and Tokyo Indies to build a multilingual knowledge-sharing network.
 
-## Core Disciplines
+### Core Disciplines
 
 - **Rigging & Setup:** Character, facial, modular, and prop rigs (including IK/FK pose matching), helper/corrective bones, and physics setups — [View Rigging](/en/rigging)
 - **Motion & Animation:** Animation trees and blueprints, Control Rig, 2D/Spine, mocap cleanup, in-engine and cutscenes, and hands-on motion support — [View Animation](/en/animation)
 - **Tools & Pipeline:** Artist data-flow pipelines, Blender and Godot plugins, GitHub and Perforce workflows, team training, and technical documentation — [View Scripts & Tools](/en/tools)
 - **Shaders & Look-Dev:** PBR and non-photorealistic shaders paired with draw-call, overdraw, shader-variant, and asset-reuse optimization
 
-
-## Engines, Tools & Scripting
+### Engines, Tools & Scripting
 
 * **Engines:** Unreal Engine, Unity, Godot
 * **DCCs:** Maya, Blender, 3DS Max, Spine, Adobe Suite
@@ -40,7 +39,7 @@ My core strengths are animation support, R&D and teaching, and cross-team collab
 * **Version Control & Dev Tools:** Perforce, GitHub, JetBrains Rider, Xcode, Claude Code
 * **Project & Knowledge Tracking:** Jira, Confluence, Trello, Miro, ClickUp
 
-## Career & Credits
+### Career & Credits
 
 * **Limit Break / Puzzle Panic!** — Technical Artist *(2024-2026)*
 * **Creek and River / Metal Gear Solid Δ: Snake Eater** — Technical Animator *(2024)*
@@ -48,7 +47,8 @@ My core strengths are animation support, R&D and teaching, and cross-team collab
 * **Polygon Pictures / Stillwater** — 3D Animator *(2020)*
 * **Polygon Pictures / Pacific Rim: The Black** — 3D Animator *(2020)*
 * **New Machine Studios / Young George 2** — 3D Animator *(2018)*
-## Contact & Links
+
+### Contact & Links
 
 - **Email:** [ryan.mandseth@gmail.com](mailto:ryan.mandseth@gmail.com)
 - **LinkedIn:** [linkedin.com/in/ryan-mandseth-20a711117](https://www.linkedin.com/in/ryan-mandseth-20a711117/)
