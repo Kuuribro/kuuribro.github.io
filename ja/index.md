@@ -17,7 +17,7 @@ toc_sticky: true
 - **1:01** — UE5 Universal Biped Control Rig（任意二足スケルトン＋プロシージャル制御）
 - **1:16** — Godotパイプラインツール
 
-## 自己紹介
+### 自己紹介
 
 3Dジェネラリスト／アニメーター出身。現場で何がボトルネックになり、どこで事故が起きるかを体で覚えたことがTAへ転向した理由です。
 
@@ -25,14 +25,14 @@ toc_sticky: true
 
 アニメーター支援、R&D・育成、職種横断の連携が得意領域。BitSummit、Global Game Jam、Tokyo Game Bridge、Tokyo Indiesなどへの参加・運営ボランティアを通じ、日英をまたぐ知見共有の場づくりにも関わっています。
 
-## 主な専門領域
+### 主な専門領域
 
 - **リギング＆セットアップ:** キャラ・表情・モジュール式・プロップのリグ全般（IK/FK切り替え・ポーズ合わせ対応）。補助ボーン／補正ボーン、物理設定まで実制作ベースで組みます。 — [リギングを見る](/ja/rigging/)
 - **モーション＆アニメーション:** アニメーションツリー／Blueprint、Control Rig、2D（Spine）、モキャップ修正。インゲームからカットシーンまで、モーション班の現場支援を幅広く対応します。 — [アニメーションを見る](/ja/animation/)
 - **ツール＆パイプライン:** 制作データフローの設計、Blender／Godotプラグイン開発、GitHub・Perforce運用。技術指導やドキュメント整備も含め、チーム全体が回る環境を作ります。 — [スクリプト＆ツールを見る](/ja/tools/)
 - **シェーダー＆ルックデブ:** PBR／ノンフォトリアル（NPR）両対応のシェーダー実装。ドローコール、オーバードロー、シェーダーバリアントの削減やアセットの使い回し最適化まで踏み込みます。
 
-## エンジン・ツール・スクリプティング
+### エンジン・ツール・スクリプティング
 
 - **エンジン:** Unreal Engine, Unity, Godot
 - **DCCツール:** Maya, Blender, 3ds Max, Spine, Adobe Suite
@@ -40,7 +40,7 @@ toc_sticky: true
 - **バージョン管理・開発ツール:** Perforce, GitHub, JetBrains Rider, Xcode, Claude Code
 - **進行管理・ナレッジ共有:** Jira, Confluence, Trello, Miro, ClickUp
 
-## 経歴・クレジット
+### 経歴・クレジット
 
 - **Limit Break / Puzzle Panic!** — テクニカルアーティスト *(2024–2026)*
 - **Creek and River / Metal Gear Solid Δ: Snake Eater** — テクニカルアニメーター *(2024)*
@@ -49,7 +49,7 @@ toc_sticky: true
 - **Polygon Pictures / Pacific Rim: The Black** — 3Dアニメーター *(2020)*
 - **New Machine Studios / Young George 2** — 3Dアニメーター *(2018)*
 
-## 連絡先・リンク
+### 連絡先・リンク
 
 - **メール:** [ryan.mandseth@gmail.com](mailto:ryan.mandseth@gmail.com)
 - **LinkedIn:** [linkedin.com/in/ryan-mandseth-20a711117](https://www.linkedin.com/in/ryan-mandseth-20a711117/)
