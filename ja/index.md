@@ -9,7 +9,13 @@ toc_sticky: true
 ランタイムの負荷を抑えながら、リグ・物理・シェーダー・ツールで現場の制作速度を落とさない仕組みを作ります。。
 <br><a href="/en/">Read in English</a>
 
-{% include video id="3BwX5pjAwk8" provider="youtube" %}
+### デモリール
+{% include video id="wSSmFtcmRcw" provider="youtube" %}
+- **0:05** — Metal Gear Solid Δ（アニメーション / ツール）
+- **0:15** — Jenny Rig / Penknife（Blenderリギング、カスタムプラグイン、UE5物理＆フェイシャル）
+- **0:41** — Zeal Rig（MayaオートリガーR&D）
+- **1:01** — UE5 Universal Biped Control Rig（任意二足スケルトン＋プロシージャル制御）
+- **1:16** — Godotパイプラインツール
 
 ## 自己紹介
 
@@ -18,13 +24,6 @@ toc_sticky: true
 国内外でゲーム・アニメ・インタラクティブ領域に12年以上携わり、リグやアニメーション基盤からシェーダー、パイプライン、軽量プラグインまで一貫して手がけてきました。Unity・Unreal Engine・Godotでの実戦経験があり、エンジン組み込み、最適化、バージョン管理、ドキュメント整備まで対応します。
 
 アニメーター支援、R&D・育成、職種横断の連携が得意領域。BitSummit、Global Game Jam、Tokyo Game Bridge、Tokyo Indiesなどへの参加・運営ボランティアを通じ、日英をまたぐ知見共有の場づくりにも関わっています。
-
-### デモリール
-- **0:05** — Metal Gear Solid Δ（アニメーション / ツール）
-- **0:15** — Jenny Rig / Penknife（Blenderリギング、カスタムプラグイン、UE5物理＆フェイシャル）
-- **0:41** — Zeal Rig（MayaオートリガーR&D）
-- **1:01** — UE5 Universal Biped Control Rig（任意二足スケルトン＋プロシージャル制御）
-- **1:16** — Godotパイプラインツール
 
 ## 主な専門領域
 
