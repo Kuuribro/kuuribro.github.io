@@ -8,7 +8,13 @@ toc_sticky: true
 Technical Artist bridging animation and engineering for action, RPG, and interactive productions. I build production-ready rigs, physics setups, shaders, and artist tools that keep teams moving without sacrificing runtime performance.
 <br><a href="/ja/">日本語版はこちら</a>
 
-{% include video id="3BwX5pjAwk8" provider="youtube" %}
+### Demo Reel
+{% include video id="wSSmFtcmRcw" provider="youtube" %}
+* **0:05** — Metal Gear Solid Δ (Animation / Tools)
+* **0:15** — Jenny Rig / Penknife (Blender Rigging, Custom Plugin, UE5 Physics & Face)
+* **0:41** — Zeal Rig (Maya Auto-Rigger R&D)
+* **1:01** — UE5 Universal Biped Control Rig (arbitrary biped skeleton + procedural controls)
+* **1:16** — Godot Pipeline Tools
 
 ## About Me
 
@@ -17,13 +23,6 @@ Starting out as a 3D generalist and animator taught me how disciplines connect, 
 Over twelve years across games, anime, and interactive media in Japan and abroad, that perspective has shaped what I design—from character rigs and animation systems to shaders, artist pipelines, and lightweight plugins. Working in Unity, Unreal Engine, and Godot, I also bring hands-on implementation experience in engine integration, performance optimization, source control, and technical documentation.
 
 My core strengths are animation support, R&D and teaching, and cross-team collaboration—a focus that extends to attending and volunteering at community events such as BitSummit, Global Game Jam, Tokyo Game Bridge, and Tokyo Indies to build a multilingual knowledge-sharing network.
-
-### Demo Reel
-* **0:05** — Metal Gear Solid Δ (Animation / Tools)
-* **0:15** — Jenny Rig / Penknife (Blender Rigging, Custom Plugin, UE5 Physics & Face)
-* **0:41** — Zeal Rig (Maya Auto-Rigger R&D)
-* **1:01** — UE5 Universal Biped Control Rig (arbitrary biped skeleton + procedural controls)
-* **1:16** — Godot Pipeline Tools
 
 ## Core Disciplines
 
