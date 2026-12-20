@@ -4,13 +4,13 @@ layout: single
 toc: true
 toc_sticky: true
 ---
-
-アクション・RPG・インタラクティブ制作を支えるテクニカルアーティスト。
-ランタイムの負荷を抑えながら、リグ・物理・シェーダー・ツールで現場の制作速度を落とさない仕組みを作ります。。
+<!-- already re-translated -->
+アクション、RPG、インタラクティブコンテンツの制作現場において、アニメーションとエンジニアリングの架け橋となるテクニカルアーティストです。実制作に即戦力となるリグや物理設定、シェーダー、アーティスト向けツールの開発を通じて、実行時のパフォーマンスを損なうことなく、チームの制作を力強く後押しします。
 <br><a href="/en/">Read in English</a>
 
 ### デモリール
 {% include video id="wSSmFtcmRcw" provider="youtube" %}
+<!-- below NOT YET re-translated -->
 - **0:05** — Metal Gear Solid Δ（アニメーション / ツール）
 - **0:15** — Jenny Rig / Penknife（Blenderリギング、カスタムプラグイン、UE5物理＆フェイシャル）
 - **0:41** — Zeal Rig（MayaオートリガーR&D）
