@@ -22,14 +22,14 @@ Starting out as a 3D generalist and animator taught me how disciplines connect, 
 
 Over twelve years across games, anime, and interactive media in Japan and abroad, that perspective has shaped what I design—from character rigs and animation systems to shaders, artist pipelines, and lightweight plugins. Working in Unity, Unreal Engine, and Godot, I also bring hands-on implementation experience in engine integration, performance optimization, source control, and technical documentation.
 
-My core strengths are animation support, R&D and teaching, and cross-team collaboration—a focus that extends to attending and volunteering at community events such as BitSummit, Global Game Jam, Tokyo Game Bridge, and Tokyo Indies to build a multilingual knowledge-sharing network.
+My strengths are animation support, R&D and teaching, and cross-team collaboration. That focus extends to attending / volunteering at community events like BitSummit, Global Game Jam, Tokyo Game Bridge, and Tokyo Indies, building a multilingual knowledge-sharing network.
 
 ### Core Disciplines
 
-- **Rigging & Setup:** Character, facial, modular, and prop rigs (including IK/FK pose matching), helper/corrective bones, and physics setups — [View Rigging](/en/rigging)
-- **Motion & Animation:** Animation trees and blueprints, Control Rig, 2D/Spine, mocap cleanup, in-engine and cutscenes, and hands-on motion support — [View Animation](/en/animation)
+- **Rigging & Setup:** Character, facial, modular, and prop rigging, helper/corrective bones, and physics setups — [View Rigging](/en/rigging)
+- **Motion & Animation:** Animation trees and blueprints, Control Rig, mocap cleanup, in-engine and cutscenes work, 2D/Spine, and hands-on motion support — [View Animation](/en/animation)
 - **Tools & Pipeline:** Artist data-flow pipelines, Blender and Godot plugins, GitHub and Perforce workflows, team training, and technical documentation — [View Scripts & Tools](/en/tools)
-- **Shaders & Look-Dev:** PBR and non-photorealistic shaders paired with draw-call, overdraw, shader-variant, and asset-reuse optimization
+- **Shaders & Optimization:** PBR and non-photorealistic shaders. Draw-call, overdraw, shader-variant, and reuse optimization
 
 ### Engines, Tools & Scripting
 
