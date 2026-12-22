@@ -50,7 +50,7 @@ Blender AnyRigToRigify
 ---
 
 ### .glb Animation Extractor
-![.glb Animation Extractor demo](/assets/images/tools/glb-animation-extractor.gif)
+![.glb Animation Extractor demo](/assets/images/tool_godotanimextractor.gif)
 * **Problem:** Extracting animations from `.glb` files in Godot requires digging through multi-click advanced import settings.
 * **Solution:** Batch-exports animations across multiple `.glb` files, flags take-name conflicts upfront, and auto-loads results into an animation library—saving an estimated 2–5 minutes per animation.
 * **Stack & Status:** Godot 4.6+, GDScript · *FPS Title (TBA) / Shadow Tower Ltd* · *Release pending*
