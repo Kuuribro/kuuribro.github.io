@@ -49,11 +49,11 @@ Blender AnyRigToRigify
 
 ---
 
-### Godot VAT Shader Import
+### Godot OpenVAT Shader Import
 ![AnyRig to Rigify demo](/assets/images/tools/tool_godotvat.gif)
-* **Problem:** Blender rigging constraints favor Y-oriented bones while many game engine subsystems expect X-oriented skeletons.
-* **Solution:** Maps skinned bones to Rigify `DEF_` bones via intermediate constraint dummies inside the Rigify hierarchy, enabling a full control rig without altering export orientation.
-* **Stack & Status:** Blender 5.1, Python · *Penknife / The Goblin Workshop Ltd* · *In-house / Source unreleased*
+* **Problem:** Vertex Animation Texture exports require manual input to recreate inside Godot.
+* **Solution:** Create a new material class that reads from supplied .json and auto-populates coordinate data. GLP import script scans for VAT files and generates extracted mesh / unique material if found.
+* **Stack & Status:** Blender 5.1, Godot 4.6, GDScript, GLSL · *FPS Title (TBA) / Shadow Tower Ltd* · *In-house / Source unreleased*
 
 ---
 
