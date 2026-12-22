@@ -20,51 +20,50 @@ How TAs Showcase Tools Effectively
     Group by context, not file size: Even small scripts belong under Production / Studio Tools or R&D / Personal Tools depending on where they were built. Grouping your 4 tools cleanly shows production mindset—solving real artist friction rather than writing code for code's sake.
 
     Skip manuals and code walls: If someone wants to read your code, they click the GitHub link. Keep the portfolio page focused on artist UX and workflow impact.
+
+TOOLS TO INCLUDE:
+
+Godot Animation Extractor + Library Sync
+Godot Inherited Scenes generator
+Godot Asset Zoo creator
+Blender AnyRigToRigify
+
+    
 -->
 
 ## Studio Works
 
-### Unannounced Indie & Commercial Projects (2026)
-*Pipeline automation, asset management, and rigging tools built for active production teams. Specific project titles and source code are currently under NDA / pending release.*
+### Inherited Scene Generator
+![Inherited Scene Generator demo](/assets/images/tools/inherited-scene-generator.gif)
+* **Problem:** Manually creating inherited scenes (Godot's prefabs) for every asset is repetitive, slow, and prone to human error.
+* **Solution:** Extends the right-click "Create Inherited Scene" workflow to apply prefixes/suffixes, optional material overrides, and target save paths—saving an estimated ~1 minute per asset across large libraries.
+* **Stack & Status:** Godot 4.6+, GDScript · *FPS Title (TBA) / Shadow Tower Ltd* · [Godot Asset Library](https://godotengine.org/asset-library/asset/5599)
+
+---
+
+### Asset Zoo Creator
+![Asset Zoo Creator demo](/assets/images/tools/asset-zoo-creator.gif)
+* **Problem:** Comparing current in-engine visual states is difficult when pulling assets into a viewport one by one.
+* **Solution:** Builds or updates labeled, evenly spaced `*_zoo.tscn` scenes from selected prefabs so artists can spin up comparison views on demand.
+* **Stack & Status:** Godot 4.6+, GDScript · *FPS Title (TBA) / Shadow Tower Ltd* · [Godot Asset Library](https://godotengine.org/asset-library/asset/5598)
+
+---
+
+### .glb Animation Extractor
+![.glb Animation Extractor demo](/assets/images/tools/glb-animation-extractor.gif)
+* **Problem:** Extracting animations from `.glb` files in Godot requires digging through multi-click advanced import settings.
+* **Solution:** Batch-exports animations across multiple `.glb` files, flags take-name conflicts upfront, and auto-loads results into an animation library—saving an estimated 2–5 minutes per animation.
+* **Stack & Status:** Godot 4.6+, GDScript · *FPS Title (TBA) / Shadow Tower Ltd* · *Release pending*
+
+---
+
+### AnyRig to Rigify
+![AnyRig to Rigify demo](/assets/images/tools/anyrig-to-rigify.gif)
+* **Problem:** Blender rigging constraints favor Y-oriented bones while many game engine subsystems expect X-oriented skeletons.
+* **Solution:** Maps skinned bones to Rigify `DEF_` bones via intermediate constraint dummies inside the Rigify hierarchy, enabling a full control rig without altering export orientation.
+* **Stack & Status:** Blender 5.1, Python · *Penknife / The Goblin Workshop Ltd* · *In-house / Source unreleased*
+
 
 ---
 
 ## Personal & Pipeline Tools
-
-<img width="1040" height="906" alt="ryan-mandseth-inherited-asset-generator2" src="https://github.com/user-attachments/assets/ae1b3641-70f3-4318-ae67-9b3d88256fd1" />
-
-### Automated Inherited Scene Generator (Godot 4)
-* **Stack:** Godot 4, GDScript (`EditorPlugin`)
-* **Problem:** Manually creating `pre_`-prefixed inherited `.tscn` wrappers for every imported `.glb` asset—and replacing raw `.glb` instances across levels—is slow and error-prone.
-* **Solution:** Batch-generates inherited scenes with normalized root node names, auto-assigns material overrides, and swaps direct `.glb` placements in scenes with clean `.tscn` instances.
-* **Links:** [View Breakdown on ArtStation](https://ryanmandseth.artstation.com/projects/G1k9N1)
-
----
-
-<img width="1279" height="984" alt="ryan-mandseth-asset-zoo-maker3" src="https://github.com/user-attachments/assets/8bc6f103-55d5-4480-8a34-5d528510bcc5" />
-
-### Automated Asset Zoo Scene Builder (Godot 4)
-* **Stack:** Godot 4, GDScript (`EditorScript` / `@tool`)
-* **Problem:** Reviewing lighting, scale, and material consistency across dozens of props or characters requires manually laying out and updating test scenes.
-* **Solution:** Scans target asset directories and automatically generates an organized grid layout scene so artists and look-dev leads can inspect all assets at once.
-* **Links:** [View Breakdown on ArtStation](https://ryanmandseth.artstation.com/projects/q0obny)
-
----
-
-<img width="480" height="400" alt="giphy" src="https://github.com/user-attachments/assets/1dd97606-2418-4b6d-86cc-1c7e0635fd4e" />
-
-### Automated Animation Extractor (Godot 4)
-* **Stack:** Godot 4, GDScript (`EditorPlugin`)
-* **Problem:** Re-exporting multi-clip character FBX/GLB files often requires manually extracting, naming, and updating standalone `.res`/`.anim` animation resources for AnimationPlayers and AnimationTrees.
-* **Solution:** Parses imported animation libraries and batch-exports clean, consistently named standalone animation files ready for state machine integration.
-* **Status:** *In active production use — GitHub release pending*
-
----
-
-<img width="480" height="400" alt="giphy" src="https://github.com/user-attachments/assets/1dd97606-2418-4b6d-86cc-1c7e0635fd4e" />
-
-### Any-Rig to Rigify Bridge (Blender 5.1)
-* **Stack:** Blender 5.1, Python
-* **Problem:** Driving an existing game skeleton with Rigify usually fails or twists meshes when the target armature's local bone axes and roll orientations don't match Rigify's conventions.
-* **Solution:** Maps Rigify `DEF-` bones to any pre-skinned armature regardless of bone axis orientation, generates an isolated intermediate constraint hierarchy, and preserves clean game-ready FBX export without modifying the base deform skeleton.
-* **Status:** *In active production use — GitHub release pending*
