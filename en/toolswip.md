@@ -63,7 +63,8 @@ Blender AnyRigToRigify
 * **Solution:** Maps skinned bones to Rigify `DEF_` bones via intermediate constraint dummies inside the Rigify hierarchy, enabling a full control rig without altering export orientation.
 * **Stack & Status:** Blender 5.1, Python · *Penknife / The Goblin Workshop Ltd* · *In-house / Source unreleased*
 
-
 ---
-
+<!--
+Fill this in when I get something personal to show!
 ## Personal & Pipeline Tools
+-->
