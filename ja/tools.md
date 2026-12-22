@@ -25,8 +25,8 @@ layout: single
 <!-- 
 ### Godot OpenVAT Shader Import
 ![AnyRig to Rigify demo](/assets/images/tools/tool_godotvat.gif)
-* **課題:** OpenVAT (Vertex Animation Texture) exports require manual input to recreate properly inside Godot.
-* **解決策:** Create a new material class that reads from supplied .json and auto-populates coordinate data. GLP import script scans for VAT files and generates extracted mesh / unique material if found.
+* **課題:** OpenVAT (Vertex Animation Texture) のエクスポートは、Godot内で正しく再現するために手動入力が必要です。
+* **解決策:** .jsonを読み込んで座標データを自動入力するマテリアルクラスを新規作成します。GLBインポートスクリプトがVATファイルを検出し、該当時は抽出メッシュと専用マテリアルを生成します。
 * **ソフト・言語:** Blender 5.1, Godot 4.6, GDScript, GLSL
 * **ステータス:** *FPS Title (TBA) / Shadow Tower Ltd* · *社内案件／ソース非公開*
  
