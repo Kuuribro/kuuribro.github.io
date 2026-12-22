@@ -22,11 +22,11 @@ layout: single
 * **ステータス:** *FPS Title (TBA) / Shadow Tower Ltd* · *社内案件／ソース非公開*
 
 ---
-<!-- 
+
 ### Godot OpenVAT Shader Import
 ![AnyRig to Rigify demo](/assets/images/tools/tool_godotvat.gif)
 * **課題:** OpenVAT (Vertex Animation Texture) のエクスポートは、Godot内で正しく再現するために手動入力が必要です。
-* **解決策:** .jsonを読み込んで座標データを自動入力するマテリアルクラスを新規作成します。GLBインポートスクリプトがVATファイルを検出し、該当時は抽出メッシュと専用マテリアルを生成します。
+* **解決策:** `.json`を読み込んで座標データを自動入力するマテリアルクラスを新規作成します。`.glb`インポートスクリプトがVATファイルを検出し、該当時は抽出メッシュと専用マテリアルを生成します。
 * **ソフト・言語:** Blender 5.1, Godot 4.6, GDScript, GLSL
 * **ステータス:** *FPS Title (TBA) / Shadow Tower Ltd* · *社内案件／ソース非公開*
  
@@ -34,8 +34,8 @@ layout: single
 
 ### Inherited Scene Generator
 ![Inherited Scene Generator demo](/assets/images/tools/tool_godotinherited.gif)
-* **課題** Manually creating inherited scenes (Godot's prefabs) for every asset is repetitive, slow, and prone to human error.
-* **解決策:** Extends the right-click "Create Inherited Scene" workflow to apply prefixes/suffixes, optional material overrides, and target save paths. Saves an estimated ~2 minutes per asset across large libraries.
+* **課題** アセットごとに`継承シーン`（Godotのプレハブ）を手動作成するのは反復作業で、時間がかかり、ミスも起きやすいです。
+* **解決策:** 右クリックの「継承シーンを作成」を拡張し、プレフィックス／サフィックス、任意のマテリアル上書き、保存先パスを指定可能です。大規模ライブラリでも1アセットあたり推定約2分を削減します。
 * **ソフト・言語:** Godot 4.6+, GDScript
 * **ステータス:** *FPS Title (TBA) / Shadow Tower Ltd* · [Godot Asset Library](https://godotengine.org/asset-library/asset/5599)
 
@@ -43,13 +43,12 @@ layout: single
 
 ### Asset Zoo Creator
 ![Asset Zoo Creator demo](/assets/images/tools/tool_godotzoo.gif)
-* **課題:** Comparing current in-engine visual states is difficult when pulling assets into a viewport one by one.
-* **解決策:** Builds or updates labeled, evenly spaced `*_zoo.tscn` scenes from selected prefabs so artists can spin up comparison views on demand.
+* **課題:** エンジン内での現在の見た目を比較しにくいです。
+* **解決策:** 選択したプレハブから、ラベル付き・等間隔の`*_zoo.tscn`シーンを生成／更新し、必要なときに比較ビューをすぐ用意できるようにします。
 * **ソフト・言語:** Godot 4.6+, GDScript
 * **ステータス:** *FPS Title (TBA) / Shadow Tower Ltd* · [Godot Asset Library](https://godotengine.org/asset-library/asset/5598)
 
 ---
--->
 
 <!--
 Fill this in when I get something personal to show!
