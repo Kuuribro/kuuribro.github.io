@@ -43,7 +43,7 @@ My strengths are animation support, R&D and teaching, and cross-team collaborati
 
 * **Limit Break / Puzzle Panic!** — Technical Artist *(2024-2026)*
 * **Creek and River / Metal Gear Solid Δ: Snake Eater** — Technical Animator *(2024)*
-* **SOLA DIGITAL ARTS** — Final Layout Supervisor *(2020-2021)*
+* **SOLA DIGITAL ARTS / Blade Runner: Black Lotus** — Final Layout Supervisor *(2020-2021)*
 * **Polygon Pictures / Stillwater** — 3D Animator *(2020)*
 * **Polygon Pictures / Pacific Rim: The Black** — 3D Animator *(2020)*
 * **New Machine Studios / Young George 2** — 3D Animator *(2018)*
