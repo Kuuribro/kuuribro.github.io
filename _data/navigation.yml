@@ -18,7 +18,7 @@ portfolio_en:
         url: /en/rigging
       - title: "Animation"
         url: /en/animation
-      - title: "Tools and Plugins"
+      - title: "Tools and Pipeline"
         url: /en/tools
 
 # Japanese sidebar
@@ -33,5 +33,5 @@ portfolio_ja:
         url: /ja/rigging
       - title: "モーション"
         url: /ja/animation
-      - title: "ツール・プラグイン"
+      - title: "ツール・パイプライン"
         url: /ja/tools
