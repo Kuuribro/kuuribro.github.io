@@ -44,7 +44,7 @@ toc_sticky: true
 
 - **Limit Break / Puzzle Panic!** — テクニカルアーティスト *(2024–2026)*
 - **Creek and River / Metal Gear Solid Δ: Snake Eater** — テクニカルアニメーター *(2024)*
-- **SOLA DIGITAL ARTS** — ファイナルレイアウトスーパーバイザー *(2020–2021)*
+- **SOLA DIGITAL ARTS / Blade Runner: Black Lotus** — ファイナルレイアウトスーパーバイザー *(2020–2021)*
 - **Polygon Pictures / Stillwater** — 3Dアニメーター *(2020)*
 - **Polygon Pictures / Pacific Rim: The Black** — 3Dアニメーター *(2020)*
 - **New Machine Studios / Young George 2** — 3Dアニメーター *(2018)*
