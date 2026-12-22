@@ -28,7 +28,7 @@ My strengths are animation support, R&D and teaching, and cross-team collaborati
 
 - **Rigging & Setup:** Character, facial, modular, and prop rigging, helper/corrective bones, and physics setups — [View Rigging](/en/rigging)
 - **Motion & Animation:** Animation trees and blueprints, Control Rig, mocap cleanup, in-engine and cutscenes work, 2D/Spine, and hands-on motion support — [View Animation](/en/animation)
-- **Tools & Pipeline:** Artist data-flow pipelines, Blender and Godot plugins, GitHub and Perforce workflows, team training, and technical documentation — [View Scripts & Tools](/en/tools)
+- **Tools & Pipeline:** Artist data-flow pipelines, Blender and Godot plugins, GitHub and Perforce workflows, team training, and technical documentation — [View Tools & Pipeline](/en/tools)
 - **Shaders & Optimization:** PBR and non-photorealistic shaders. Draw-call, overdraw, shader-variant, and reuse optimization
 
 ### Engines, Tools & Scripting
