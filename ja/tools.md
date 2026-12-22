@@ -13,22 +13,22 @@ layout: single
 * **ステータス:** *Penknife / The Goblin Workshop Ltd* · *社内案件／ソース非公開*
 
 ---
-<!-- 
+
 ### .glb Animation Extractor
 ![.glb Animation Extractor demo](/assets/images/tools/tool_godotanimextractor.gif)
-* **課題:** Extracting animations from `.glb` files in Godot requires digging through advanced import settings one file at a time.
-* **解決策:** Batch-exports animations across multiple `.glb` files, flags take-name conflicts upfront, and auto-loads results into an animation library, saving an estimated 2–5 minutes per animation.
+* **課題:** Godotで`.glb`からアニメーションを抽出するには、インポートの詳細設定をファイルごとに確認する必要があります。
+* **解決策:** 複数`.glb`のアニメーションを一括エクスポートし、テイク名の重複を事前に検出。結果をアニメーションライブラリに自動登録し、1アニメーションあたり推定2〜5分を削減します。
 * **ソフト・言語:** Godot 4.6+, GDScript
-* **ステータス:** *FPS Title (TBA) / Shadow Tower Ltd* · *Release pending*
+* **ステータス:** *FPS Title (TBA) / Shadow Tower Ltd* · *社内案件／ソース非公開*
 
 ---
-
+<!-- 
 ### Godot OpenVAT Shader Import
 ![AnyRig to Rigify demo](/assets/images/tools/tool_godotvat.gif)
 * **課題:** OpenVAT (Vertex Animation Texture) exports require manual input to recreate properly inside Godot.
 * **解決策:** Create a new material class that reads from supplied .json and auto-populates coordinate data. GLP import script scans for VAT files and generates extracted mesh / unique material if found.
 * **ソフト・言語:** Blender 5.1, Godot 4.6, GDScript, GLSL
-* **ステータス:** *FPS Title (TBA) / Shadow Tower Ltd* · *In-house / Source unreleased*
+* **ステータス:** *FPS Title (TBA) / Shadow Tower Ltd* · *社内案件／ソース非公開*
  
 ---
 
