@@ -7,8 +7,8 @@ layout: single
 
 ### AnyRig to Rigify
 ![AnyRig to Rigify demo](/assets/images/tools/tool_blenderanyrig.gif)
-* **Problem:** Blender rigging constraints favor Y-oriented bones while many game engine subsystems expect X-oriented skeletons.
-* **Solution:** Maps skinned bones to Rigify `DEF_` bones via intermediate constraint dummies inside the Rigify hierarchy, enabling a full control rig without altering export orientation.
+* **Problem:** Blender rigging constraints require Y-oriented bones while most game engine systems expect X-oriented skeletons.
+* **Solution:** Inserts constrained dummies inside the Rigify `DEF_` hierarchy to map skinned bones, enabling use of the full control rig on bones that require specific orientations.
 * **Software & Language:** Blender 5.1, Python
 * **Status:** *Penknife / The Goblin Workshop Ltd* · *In-house / Source unreleased*
 
@@ -16,8 +16,8 @@ layout: single
 
 ### .glb Animation Extractor
 ![.glb Animation Extractor demo](/assets/images/tools/tool_godotanimextractor.gif)
-* **Problem:** Extracting animations from `.glb` files in Godot requires digging through multi-click advanced import settings.
-* **Solution:** Batch-exports animations across multiple `.glb` files, flags take-name conflicts upfront, and auto-loads results into an animation library—saving an estimated 2–5 minutes per animation.
+* **Problem:** Extracting animations from `.glb` files in Godot requires digging through advanced import settings one file at a time.
+* **Solution:** Batch-exports animations across multiple `.glb` files, flags take-name conflicts upfront, and auto-loads results into an animation library, saving an estimated 2–5 minutes per animation.
 * **Software & Language:** Godot 4.6+, GDScript
 * **Status:** *FPS Title (TBA) / Shadow Tower Ltd* · *Release pending*
 
@@ -25,7 +25,7 @@ layout: single
 
 ### Godot OpenVAT Shader Import
 ![AnyRig to Rigify demo](/assets/images/tools/tool_godotvat.gif)
-* **Problem:** Vertex Animation Texture exports require manual input to recreate inside Godot.
+* **Problem:** OpenVAT (Vertex Animation Texture) exports require manual input to recreate properly inside Godot.
 * **Solution:** Create a new material class that reads from supplied .json and auto-populates coordinate data. GLP import script scans for VAT files and generates extracted mesh / unique material if found.
 * **Software & Language:** Blender 5.1, Godot 4.6, GDScript, GLSL
 * **Status:** *FPS Title (TBA) / Shadow Tower Ltd* · *In-house / Source unreleased*
@@ -35,7 +35,7 @@ layout: single
 ### Inherited Scene Generator
 ![Inherited Scene Generator demo](/assets/images/tools/tool_godotinherited.gif)
 * **Problem:** Manually creating inherited scenes (Godot's prefabs) for every asset is repetitive, slow, and prone to human error.
-* **Solution:** Extends the right-click "Create Inherited Scene" workflow to apply prefixes/suffixes, optional material overrides, and target save paths—saving an estimated ~1 minute per asset across large libraries.
+* **Solution:** Extends the right-click "Create Inherited Scene" workflow to apply prefixes/suffixes, optional material overrides, and target save paths. Saves an estimated ~2 minutes per asset across large libraries.
 * **Software & Language:** Godot 4.6+, GDScript
 * **Status:** *FPS Title (TBA) / Shadow Tower Ltd* · [Godot Asset Library](https://godotengine.org/asset-library/asset/5599)
 
