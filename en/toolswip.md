@@ -34,7 +34,7 @@ Blender AnyRigToRigify
 ## Studio Works
 
 ### Inherited Scene Generator
-![Inherited Scene Generator demo](/assets/images/tool/tool_blenderinherited.gif)
+![Inherited Scene Generator demo](/assets/images/tools/tool_blenderinherited.gif)
 * **Problem:** Manually creating inherited scenes (Godot's prefabs) for every asset is repetitive, slow, and prone to human error.
 * **Solution:** Extends the right-click "Create Inherited Scene" workflow to apply prefixes/suffixes, optional material overrides, and target save paths—saving an estimated ~1 minute per asset across large libraries.
 * **Stack & Status:** Godot 4.6+, GDScript · *FPS Title (TBA) / Shadow Tower Ltd* · [Godot Asset Library](https://godotengine.org/asset-library/asset/5599)
@@ -42,7 +42,7 @@ Blender AnyRigToRigify
 ---
 
 ### Asset Zoo Creator
-![Asset Zoo Creator demo](/assets/images/tool/tool_godotzoo.gif)
+![Asset Zoo Creator demo](/assets/images/tools/tool_godotzoo.gif)
 * **Problem:** Comparing current in-engine visual states is difficult when pulling assets into a viewport one by one.
 * **Solution:** Builds or updates labeled, evenly spaced `*_zoo.tscn` scenes from selected prefabs so artists can spin up comparison views on demand.
 * **Stack & Status:** Godot 4.6+, GDScript · *FPS Title (TBA) / Shadow Tower Ltd* · [Godot Asset Library](https://godotengine.org/asset-library/asset/5598)
@@ -50,7 +50,7 @@ Blender AnyRigToRigify
 ---
 
 ### .glb Animation Extractor
-![.glb Animation Extractor demo](/assets/images/tool/tool_godotanimextractor.gif)
+![.glb Animation Extractor demo](/assets/images/tools/tool_godotanimextractor.gif)
 * **Problem:** Extracting animations from `.glb` files in Godot requires digging through multi-click advanced import settings.
 * **Solution:** Batch-exports animations across multiple `.glb` files, flags take-name conflicts upfront, and auto-loads results into an animation library—saving an estimated 2–5 minutes per animation.
 * **Stack & Status:** Godot 4.6+, GDScript · *FPS Title (TBA) / Shadow Tower Ltd* · *Release pending*
@@ -58,7 +58,7 @@ Blender AnyRigToRigify
 ---
 
 ### AnyRig to Rigify
-![AnyRig to Rigify demo](/assets/images/tool/tool_blenderanyrig.gif)
+![AnyRig to Rigify demo](/assets/images/tools/tool_blenderanyrig.gif)
 * **Problem:** Blender rigging constraints favor Y-oriented bones while many game engine subsystems expect X-oriented skeletons.
 * **Solution:** Maps skinned bones to Rigify `DEF_` bones via intermediate constraint dummies inside the Rigify hierarchy, enabling a full control rig without altering export orientation.
 * **Stack & Status:** Blender 5.1, Python · *Penknife / The Goblin Workshop Ltd* · *In-house / Source unreleased*
@@ -66,7 +66,7 @@ Blender AnyRigToRigify
 ---
 
 ### Godot VAT Shader Import
-![AnyRig to Rigify demo](/assets/images/tool/tool_blenderanyrig.gif)
+![AnyRig to Rigify demo](/assets/images/tools/tool_blenderanyrig.gif)
 * **Problem:** Blender rigging constraints favor Y-oriented bones while many game engine subsystems expect X-oriented skeletons.
 * **Solution:** Maps skinned bones to Rigify `DEF_` bones via intermediate constraint dummies inside the Rigify hierarchy, enabling a full control rig without altering export orientation.
 * **Stack & Status:** Blender 5.1, Python · *Penknife / The Goblin Workshop Ltd* · *In-house / Source unreleased*
