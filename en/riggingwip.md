@@ -32,6 +32,8 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
       <img src="/assets/images/rigging/jenny/anyRig_panel.png" alt="Custom link/delink tool UI tab" style="flex: 1 1 300px; max-width: 49%; height: auto;">
     </div>
 
+{% include figure popup=true image_path="/assets/images/rigging/jenny/anyRig_panel.png" alt="Rigify and Epic skeleton mapping" caption="Click to inspect full size" %}
+
 ---
 
 ### Promotional Video — Control Rig & Physics Support
