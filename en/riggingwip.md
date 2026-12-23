@@ -29,7 +29,7 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
   - *Blender-to-Epic-skeleton orientation mismatch:* Worked around Blender's Y-axis constraint expectations and avoided paid export add-ons (so unlicensed collaborators wouldn't be blocked) by copying bones into the Rigify hierarchy, constraining them, and automating link/delink with a custom script.
   <div style="display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin-top: 8px;">
       <img src="/assets/images/rigging/anyrig_copiedSpine.png" alt="Rigify and Epic skeleton mapping" style="flex: 1 1 300px; max-width: 49%; height: auto;">
-      <img src="/assets/images/rigging/anyRig_panel" alt="Custom link/delink tool UI tab" style="flex: 1 1 300px; max-width: 49%; height: auto;">
+      <img src="/assets/images/rigging/anyRig_panel.png" alt="Custom link/delink tool UI tab" style="flex: 1 1 300px; max-width: 49%; height: auto;">
     </div>
 
 ---
