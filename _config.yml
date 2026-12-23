@@ -28,6 +28,7 @@ defaults:
       path: "en"
     values:
       layout: single
+      author: ryan_en
       toc: true
       toc_sticky: true
       sidebar:
@@ -37,6 +38,7 @@ defaults:
       path: "ja"
     values:
       layout: single
+      author: ryan_ja
       toc: true
       toc_sticky: true
       sidebar:
