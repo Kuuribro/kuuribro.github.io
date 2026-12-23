@@ -14,25 +14,35 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 - **Genre / Platform:** Survival horror / PC & Steam Deck
 - **Period / Status:** In development (release TBA)
 - **Concept:** Production-ready character rigging and engine-handoff setup supporting facial capture, mocap polish, and secondary motion without requiring paid addons for future animators.
-- **Role / Team:** Technical Animator (rigging & motion adjustment)
+- **Role / Team:** Technical Artist (volunteer/collaborator) — rigging & motion adjustment
 - **Team:** Designer / Product Owner + outsourced / collaborative artists
 - **Specs / Deliverables:** Blender character setup with Epic-skeleton export mapping, UE 5.6 Control Rig cleanup workflow, and secondary-motion configuration.
-- **Tools:** Blender (Rigify, FaceIt,) Unreal Engine 5.6, Kawaii Physics, Live Link Face
+- **Tools:** Blender (Rigify, FaceIt), Unreal Engine 5.6, Kawaii Physics, Live Link Face
 - **Requirements & Response:**
   - *Rigs on finished character models:* Adapted Blender's Rigify workflow to a pre-existing skeleton.
   - *Secondary motion & physics:* Integrated Kawaii Physics (reusing prior AAA production experience) for hair/cloth/secondary movement.
-  ![Kawaii Physics loop](/assets/images/rigging/jenny/jenny_kawaii.gif)
+    <div style="margin: 8px 0 12px;">
+      <a href="/assets/images/rigging/jenny/jenny_kawaii.gif">
+        <img src="/assets/images/rigging/jenny/jenny_kawaii.gif" alt="Kawaii Physics loop" style="max-width: 420px; max-height: 260px; width: auto; height: auto; object-fit: contain; display: block;">
+      </a>
+    </div>
   - *Mocap cleanup:* Used UE 5.6 Control Rig for in-engine motion adjustments.
 - **Challenges & Solutions:**
   - *Fast facial setup:* Paired a 52-ARKit blendshape preset workflow in Blender with Unreal Live Link to hit a tight schedule.
-  ![Facial animation loop](/assets/images/rigging/jenny/jenny_epic_livelink.gif)
-  - *Blender-to-Epic-skeleton orientation mismatch:* Worked around Blender's Y-axis constraint expectations and avoided paid export add-ons (so unlicensed collaborators wouldn't be blocked) by copying bones into the Rigify hierarchy, constraining them, and automating link/delink with a custom script.
-  <div style="display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin-top: 8px;">
-      <img src="/assets/images/rigging/jenny/anyrig_copiedSpine.png" alt="Rigify and Epic skeleton mapping" style="flex: 1 1 300px; max-width: 49%; height: auto;">
-      <img src="/assets/images/rigging/jenny/anyRig_panel.png" alt="Custom link/delink tool UI tab" style="flex: 1 1 300px; max-width: 49%; height: auto;">
+    <div style="margin: 8px 0 12px;">
+      <a href="/assets/images/rigging/jenny/jenny_epic_livelink.gif">
+        <img src="/assets/images/rigging/jenny/jenny_epic_livelink.gif" alt="Facial animation loop" style="max-width: 420px; max-height: 260px; width: auto; height: auto; object-fit: contain; display: block;">
+      </a>
     </div>
-
-{% include figure popup=true image_path="/assets/images/rigging/jenny/anyRig_panel.png" alt="Rigify and Epic skeleton mapping" caption="Click to inspect full size" %}
+  - *Blender-to-Epic-skeleton orientation mismatch:* Worked around Blender's Y-axis constraint expectations and avoided paid export add-ons (so unlicensed collaborators wouldn't be blocked) by copying bones into the Rigify hierarchy, constraining them, and automating link/delink with a custom script.
+    <div style="display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin: 8px 0 12px;">
+      <a href="/assets/images/rigging/jenny/anyrig_copiedSpine.png" style="flex: 0 1 auto; display: block;">
+        <img src="/assets/images/rigging/jenny/anyrig_copiedSpine.png" alt="Rigify and Epic skeleton mapping" style="height: 260px; width: auto; max-width: 100%; object-fit: contain; display: block;">
+      </a>
+      <a href="/assets/images/rigging/jenny/anyRig_panel.png" style="flex: 0 1 auto; display: block;">
+        <img src="/assets/images/rigging/jenny/anyRig_panel.png" alt="Custom link/delink tool UI tab" style="height: 260px; width: auto; max-width: 100%; object-fit: contain; display: block;">
+      </a>
+    </div>
 
 ---
 
