@@ -8,7 +8,7 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 ## Studio Works
 
 ### Jenny Rig (*Penknife*)
-![Jenny rig demo](/assets/images/rigging/rig_jenny.gif)
+![Jenny rig demo](/assets/images/rigging/jenny_blender.gif)
 - **Project / Context:** *Penknife* — The Goblin Workshop Ltd *[(public Steam page)](https://store.steampowered.com/app/4464200/Penknife/)*
 <!-- https://store.steampowered.com/app/4464200/Penknife/?l=japanese -->
 - **Genre / Platform:** Survival horror / PC & Steam Deck
@@ -21,10 +21,16 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 - **Requirements & Response:**
   - *Rigs on finished character models:* Adapted Blender's Rigify workflow to a pre-existing skeleton.
   - *Secondary motion & physics:* Integrated Kawaii Physics (reusing prior AAA production experience) for hair/cloth/secondary movement.
+  ![Kawaii Physics loop](/assets/images/rigging/jenny_kawaii.gif)
   - *Mocap cleanup:* Used UE 5.6 Control Rig for in-engine motion adjustments.
 - **Challenges & Solutions:**
   - *Fast facial setup:* Paired a 52-ARKit blendshape preset workflow in Blender with Unreal Live Link to hit a tight schedule.
+  ![Facial animation loop](/assets/images/rigging/jenny_epic_livelink.gif)
   - *Blender-to-Epic-skeleton orientation mismatch:* Worked around Blender's Y-axis constraint expectations and avoided paid export add-ons (so unlicensed collaborators wouldn't be blocked) by copying bones into the Rigify hierarchy, constraining them, and automating link/delink with a custom script.
+  <div style="display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin-top: 8px;">
+      <img src="/assets/images/rigging/anyrig_copiedSpine.png" alt="Rigify and Epic skeleton mapping" style="flex: 1 1 300px; max-width: 49%; height: auto;">
+      <img src="/assets/images/rigging/anyRig_panel" alt="Custom link/delink tool UI tab" style="flex: 1 1 300px; max-width: 49%; height: auto;">
+    </div>
 
 ---
 
