@@ -1,11 +1,11 @@
 ryan_en:
   name: "Ryan M"
-  avatar: "/assets/images/avatar-en.jpg"
+  avatar: "/assets/images/ryan-en.jpg"
   bio: "Technical Artist"
   location: "Tokyo, Japan"
 
 ryan_ja:
   name: "Ryan M"
-  avatar: "/assets/images/avatar-ja.jpg"
+  avatar: "/assets/images/ryan-ja.jpg"
   bio: "テクニカルアーティスト"
   location: "東京"
