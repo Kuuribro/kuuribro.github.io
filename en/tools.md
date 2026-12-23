@@ -3,6 +3,8 @@ title: "Tools and Pipeline"
 layout: single
 ---
 
+Editor plugins, importers, and pipeline utilities built to remove repetitive DCC-to-engine handoffs and catch setup errors early.
+
 ## Studio Works
 
 ### AnyRig to Rigify
@@ -10,7 +12,7 @@ layout: single
 * **Problem:** Blender rigging constraints require Y-oriented bones while most game engine systems expect X-oriented skeletons.
 * **Solution:** Inserts constrained dummies inside the Rigify `DEF_` hierarchy to map skinned bones, enabling use of the full control rig on bones that require specific orientations.
 * **Software & Language:** Blender 5.1, Python
-* **Status:** *Penknife / The Goblin Workshop Ltd* · *In-house / Source unreleased*
+* **Status:** *Penknife / The Goblin Workshop Ltd* · *In-house tool*
 
 ---
 
@@ -19,16 +21,16 @@ layout: single
 * **Problem:** Extracting animations from `.glb` files in Godot requires digging through advanced import settings one file at a time.
 * **Solution:** Batch-exports animations across multiple `.glb` files, flags take-name conflicts upfront, and auto-loads results into an animation library, saving an estimated 2–5 minutes per animation.
 * **Software & Language:** Godot 4.6+, GDScript
-* **Status:** *FPS Title (TBA) / Shadow Tower Ltd* · *Release pending*
+* **Status:** *FPS Title (TBA) / Shadow Tower Ltd* · *In-house tool*
 
 ---
 
 ### Godot OpenVAT Shader Import
 ![Godot OpenVAT Shader Import demo](/assets/images/tools/tool_godotvat.gif)
 * **Problem:** OpenVAT (Vertex Animation Texture) exports require manual input to recreate properly inside Godot.
-* **Solution:** Create a new material class that reads from supplied .json and auto-populates coordinate data. GLB import script scans for VAT files and generates extracted mesh / unique material if found.
+* **Solution:** Adds a custom material class that reads from supplied .json and auto-populates coordinate data, and a GLB import script that scans for VAT files and generates extracted mesh / unique material if found.
 * **Software & Language:** Blender 5.1, Godot 4.6, GDScript, GLSL
-* **Status:** *FPS Title (TBA) / Shadow Tower Ltd* · *In-house / Source unreleased*
+* **Status:** *FPS Title (TBA) / Shadow Tower Ltd* · *In-house tool*
  
 ---
 
