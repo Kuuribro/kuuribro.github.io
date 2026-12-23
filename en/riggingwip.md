@@ -20,23 +20,23 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 - **Tools:** Blender (Rigify, FaceIt), Unreal Engine 5.6, Kawaii Physics, Live Link Face
 - **Requirements & Response:**
   - *Rigs on finished character models:* Adapted Blender's Rigify workflow to a pre-existing skeleton.
-  - <div style="display: flex; gap: 16px; align-items: flex-start;">
+  - <div style="display: inline-flex; width: 100%; gap: 16px; align-items: flex-start; vertical-align: top;">
+      <div style="flex: 1;">
+        <em>Secondary motion &amp; physics:</em> Integrated Kawaii Physics (reusing prior AAA production experience) for hair/cloth/secondary movement.
+      </div>
       <a href="/assets/images/rigging/jenny/jenny_kawaii.gif" style="flex: 0 0 auto;">
         <img src="/assets/images/rigging/jenny/jenny_kawaii.gif" alt="Kawaii Physics loop" style="max-width: 180px; max-height: 240px; width: auto; height: auto; display: block;">
       </a>
-      <div>
-        <em>Secondary motion &amp; physics:</em> Integrated Kawaii Physics (reusing prior AAA production experience) for hair/cloth/secondary movement.
-      </div>
     </div>
   - *Mocap cleanup:* Used UE 5.6 Control Rig for in-engine motion adjustments.
 - **Challenges & Solutions:**
-  - <div style="display: flex; gap: 16px; align-items: flex-start;">
+  - <div style="display: inline-flex; width: 100%; gap: 16px; align-items: flex-start; vertical-align: top;">
+      <div style="flex: 1;">
+        <em>Fast facial setup:</em> Paired a 52-ARKit blendshape preset workflow in Blender with Unreal Live Link to hit a tight schedule.
+      </div>
       <a href="/assets/images/rigging/jenny/jenny_epic_livelink.gif" style="flex: 0 0 auto;">
         <img src="/assets/images/rigging/jenny/jenny_epic_livelink.gif" alt="Facial animation loop" style="max-width: 240px; max-height: 240px; width: auto; height: auto; display: block;">
       </a>
-      <div>
-        <em>Fast facial setup:</em> Paired a 52-ARKit blendshape preset workflow in Blender with Unreal Live Link to hit a tight schedule.
-      </div>
     </div>
   - *Blender-to-Epic-skeleton orientation mismatch:* Worked around Blender's Y-axis constraint expectations and avoided paid export add-ons (so unlicensed collaborators wouldn't be blocked) by copying bones into the Rigify hierarchy, constraining them, and automating link/delink with a custom script.
     <div style="display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin: 8px 0 12px;">
