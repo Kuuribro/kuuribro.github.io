@@ -43,6 +43,7 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
       <a href="/assets/images/rigging/jenny/anyrig_copiedSpine.png" style="flex: 0 1 auto; display: block;">
         <img src="/assets/images/rigging/jenny/anyrig_copiedSpine.png" alt="Rigify and Epic skeleton mapping" style="height: 260px; width: auto; max-width: 100%; object-fit: contain; display: block;">
       </a>
+      <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">Your caption here</figcaption>
       <a href="/assets/images/rigging/jenny/anyRig_panel.png" style="flex: 0 1 auto; display: block;">
         <img src="/assets/images/rigging/jenny/anyRig_panel.png" alt="Custom link/delink tool UI tab" style="height: 260px; width: auto; max-width: 100%; object-fit: contain; display: block;">
       </a>
