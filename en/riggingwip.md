@@ -9,15 +9,15 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 
 ### Jenny Rig (*Penknife*)
 ![Jenny rig demo](/assets/images/rigging/jenny/jenny_blender.gif)
-- **Project / Context:** *Penknife* — The Goblin Workshop Ltd *[(public Steam page)](https://store.steampowered.com/app/4464200/Penknife/)*
+- **Project:** *Penknife* — The Goblin Workshop Ltd *[(public Steam page)](https://store.steampowered.com/app/4464200/Penknife/)*
 <!-- https://store.steampowered.com/app/4464200/Penknife/?l=japanese -->
 - **Genre / Platform:** Survival horror / PC & Steam Deck
 - **Period / Status:** In development (release TBA)
 - **Concept:** Production-ready character rigging and engine-handoff setup supporting facial capture, mocap polish, and secondary motion without requiring paid addons for future animators.
-- **Role / Team:** Technical Artist (volunteer/collaborator) — rigging & motion adjustment
+- **Role:** Technical Artist (volunteer/collaborator) — rigging & motion adjustment
 - **Team:** Designer / Product Owner + outsourced / collaborative artists
 - **Specs / Deliverables:** Blender character setup with Epic-skeleton export mapping, UE 5.6 Control Rig cleanup workflow, and secondary-motion configuration.
-- **Tools:** Blender (Rigify, FaceIt), Unreal Engine 5.6, Kawaii Physics, Live Link Face
+- **Tools:** Blender (Rigify, FaceIt) Unreal Engine 5.6, Kawaii Physics, Live Link Face
 - **Requirements & Response:**
   - *Rigs on finished character models:* Adapted Blender's Rigify workflow to a pre-existing skeleton.
   - <div style="display: inline-flex; width: 100%; gap: 16px; align-items: flex-start; vertical-align: top;">
@@ -56,12 +56,23 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 
 ---
 
-### Promotional Video — Control Rig & Physics Support
-![Unreal Control Rig and physics support demo](/assets/images/rigging/rig_promo_controlrig.gif)
-- **Problem:** Keeping secondary motion and rig controls stable under tight turnaround animation support.
-- **Solution:** Built/tuned Control Rig and physics constraints to support animator iteration without breaking downstream exports.
-- **Software:** Unreal Engine (Control Rig / physics setup)
-- **Scope:** *Animation & rigging support · Public clip/summary only*
+### Motion Support (*Promotional Video*)
+{% include video id="OO69zMPYx_4" provider="youtube" %}
+- **Context:** CRUE Promotional Video — [Coyote 3DCG Studio](https://crdg.jp/en/games/cg/coyote3d/)
+- **Genre / Platform:** Promotional CG video / Unreal Engine showcase
+- **Period / Status:** 2024 (completed)
+- **Concept:** Promotional video advertising the studio's Unreal Engine capabilities to prospective clients.
+- **Role:** R&D, Rigging Support, and Motion Designer 
+- **Team:** 21 total (19 creative 2 production staff)
+- **Specs / Deliverables:** Secondary-motion setup in Unreal Engine + 2 animated shots; 
+- **Tools:** Autodesk Maya, Unreal Engine 5.2 (Control Rig, Kawaii Physics)
+- **Requirements & Response:**
+  - *In-engine secondary motion to reduce animator load:* Integrated Kawaii Physics and tuned parameters for hair and cloth.
+    ![Secondary motion compilation](/assets/images/animation/CRUE/crue_secondaryCollage.gif)
+  - *Per-shot secondary-motion art direction:* Baked real-time Kawaii Physics onto animation clips and reverse-solved onto a UE Control Rig so animators could edit curves directly.
+- **Challenges & Solutions:**
+  - *Full UE animation workflow vs. Maya playblast expectations:* Satisfied rough Maya playblast checkpoints while completing animation tweening, review revisions, and polish inside Unreal Engine 5.2.
+    ![Animated shot breakdown](/assets/images/animation/CRUE/crue_finalshot.gif)
 
 ---
 
@@ -74,15 +85,16 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 
 ---
 
-### UE5 Universal Biped Control Rig (R&D)
-![UE5 Universal Biped Control Rig demo](/assets/images/rigging/rig_ue5_universal_biped.gif)
-- **Problem:** Driving non-standard biped skeletons cleanly without locking every character to a single base rig.
-- **Solution:** Prototyped a modular/universal Control Rig layer to test cross-skeleton adaptability; later UE5 updates superseded parts of this approach, which informed how I scope custom vs. native rig layers today.
-- **Software:** Unreal Engine 5 (Control Rig)
-- **Scope:** *Personal R&D / archival architecture*
 
 ## Credited & NDA Rigging Work - PROBABYL NEED TO DELETE OR MOVE TO TOP as a general *experience on <X> things that were unfortunately cancelled
 
 - **Credited productions:** Rigging/technical-animation contributions across commercial titles where visual assets cannot be published publicly; detailed breakdowns are available in closed/recruiter-shared materials where permitted.
 
 ## Personal Projects
+
+### UE5 Universal Biped Control Rig (R&D)
+![UE5 Universal Biped Control Rig demo](/assets/images/rigging/rig_ue5_universal_biped.gif)
+- **Problem:** Driving non-standard biped skeletons cleanly without locking every character to a single base rig.
+- **Solution:** Prototyped a modular/universal Control Rig layer to test cross-skeleton adaptability; later UE5 updates superseded parts of this approach, which informed how I scope custom vs. native rig layers today.
+- **Software:** Unreal Engine 5 (Control Rig)
+- **Scope:** *Personal R&D / archival architecture*
