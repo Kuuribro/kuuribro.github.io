@@ -3,6 +3,11 @@ title: "Rigging & Setup"
 layout: single
 ---
 
+<!-- 
+## Credited & NDA Rigging Work - PROBABLY NEED TO DELETE OR MOVE TO TOP as a general *experience on <X> things that were unfortunately cancelled
+-->
+
+
 Character, facial, prop, and secondary-motion rigging focused on clean deformation, predictable animator controls, and engine-safe export.
 
 ## Studio Works
@@ -56,7 +61,7 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 
 ---
 
-### Motion Support (*Promotional Video*)
+### Motion Support (*Coyote 3DCG Promotional Video*)
 {% include video id="OO69zMPYx_4" provider="youtube" %}
 - **Context:** CRUE Promotional Video — [Coyote 3DCG Studio](https://crdg.jp/en/games/cg/coyote3d/)
 - **Genre / Platform:** Promotional CG video / Unreal Engine showcase
@@ -76,25 +81,20 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 
 ---
 
-### Mobile Puzzle Game — 2D & 3D Rigging
+### 3D / 2D Mobile — (*Puzzle Panic!*)
 ![Mobile puzzle rigging clip](/assets/images/rigging/rig_mobile_puzzle.gif)
-- **Problem:** Supporting both 2D and 3D rigged elements under strict mobile performance and data constraints.
-- **Solution:** Delivered rigs structured around clip/data handoffs and reusable hierarchies rather than heavy one-off setups.
-- **Software:** 2D/3D rigging & engine pipeline (clips and data only; source assets withheld)
-- **Scope:** *Production work · Source assets not permitted*
+- **Details Coming Soon** 
 
 ---
 
-
-## Credited & NDA Rigging Work - PROBABYL NEED TO DELETE OR MOVE TO TOP as a general *experience on <X> things that were unfortunately cancelled
 
 - **Credited productions:** Rigging/technical-animation contributions across commercial titles where visual assets cannot be published publicly; detailed breakdowns are available in closed/recruiter-shared materials where permitted.
 
 ## Personal Projects
 
-### UE5 Universal Biped Control Rig (R&D)
-![UE5 Universal Biped Control Rig demo](/assets/images/rigging/rig_ue5_universal_biped.gif)
-- **Problem:** Driving non-standard biped skeletons cleanly without locking every character to a single base rig.
-- **Solution:** Prototyped a modular/universal Control Rig layer to test cross-skeleton adaptability; later UE5 updates superseded parts of this approach, which informed how I scope custom vs. native rig layers today.
-- **Software:** Unreal Engine 5 (Control Rig)
-- **Scope:** *Personal R&D / archival architecture*
+### UE5 Universal Biped Control Rig (*R&D*)
+{% include video id="bK93pMGEgvk" provider="youtube" %}
+- **Details Coming Soon**
+
+### Zeal Rig (*R&D*)
+- **Details Coming Soon**
