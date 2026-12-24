@@ -40,17 +40,17 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
     </div>
   - *Blender-to-Epic-skeleton orientation mismatch:* Worked around Blender's Y-axis constraint expectations and avoided paid export add-ons (so unlicensed collaborators wouldn't be blocked) by copying bones into the Rigify hierarchy, constraining them, and automating link/delink with a custom script.
     <div style="display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin: 8px 0 12px;">
-      <figure style="display: flex; flex-direction: column; flex: 0 1 auto; margin: 0;">
+      <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
         <a href="/assets/images/rigging/jenny/anyrig_copiedSpine.png">
           <img src="/assets/images/rigging/jenny/anyrig_copiedSpine.png" alt="Rigify and Epic skeleton mapping" style="height: 260px; width: auto; max-width: 100%; object-fit: contain; display: block;">
         </a>
-        <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">The X oriented bones (right) are copied into the Rigify Deform hierarchy by direct parenting. Then "Copy Rotation" from those to the skinned rig.</figcaption>
+        <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">The X oriented bones (right) are copied into the Rigify Deform hierarchy by direct parenting. Then "Copy Rotation" from those to the skinned rig.</figcaption>
       </figure>
-      <figure style="display: flex; flex-direction: column; flex: 0 1 auto; margin: 0;">
+      <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
         <a href="/assets/images/rigging/jenny/anyRig_panel.png">
           <img src="/assets/images/rigging/jenny/anyRig_panel.png" alt="Custom link/delink tool UI tab" style="height: 260px; width: auto; max-width: 100%; object-fit: contain; display: block;">
         </a>
-        <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">Tool UI. Filtering, Disable Stretch and Delete All Dummies are available as options.</figcaption>
+        <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Tool UI. Filtering, Disable Stretch and Delete All Dummies are available as options.</figcaption>
       </figure>
     </div>
 
