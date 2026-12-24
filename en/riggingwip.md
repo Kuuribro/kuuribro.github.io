@@ -3,14 +3,11 @@ title: "Rigging & Setup"
 layout: single
 ---
 
-<!-- 
-## Credited & NDA Rigging Work - PROBABLY NEED TO DELETE OR MOVE TO TOP as a general *experience on <X> things that were unfortunately cancelled
--->
-
-
 Character, facial, prop, and secondary-motion rigging focused on clean deformation, predictable animator controls, and engine-safe export.
 
 ## Studio Works
+
+- **Credited productions:** Rigging/technical-animation contributions across commercial titles where visual assets cannot be published publicly; detailed breakdowns are available in closed/recruiter-shared materials where permitted.
 
 ### Jenny Rig (*Penknife*)
 ![Jenny rig demo](/assets/images/rigging/jenny/jenny_blender.gif)
@@ -86,9 +83,6 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 - **Details Coming Soon** 
 
 ---
-
-
-- **Credited productions:** Rigging/technical-animation contributions across commercial titles where visual assets cannot be published publicly; detailed breakdowns are available in closed/recruiter-shared materials where permitted.
 
 ## Personal Projects
 
