@@ -97,5 +97,4 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
   - *Baked naming and axis assumptions:* Replaced hardcoded `CR_Mannequin` construction and Forward Solve assumptions with per-part axis variables piped into rotation math (trading off extra evaluation checks for broader compatibility).
   - *Procedural FK & finger customization:* Extended the existing procedural finger-generation pattern with shape, color, and size parameters and applied the same customization model to extra FK chains.
     <!-- Optional: ![Control Rig graph and axis overrides](/assets/images/rigging/ue5_biped/control_rig_graph.png) -->
-[YouTube Tutorial](https://www.youtube.com/watch?v=bK93pMGEgvk)
-
+{% include video id="bK93pMGEgvk" provider="youtube" %}
