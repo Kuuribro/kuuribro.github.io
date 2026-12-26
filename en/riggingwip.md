@@ -3,24 +3,27 @@ title: "Rigging & Setup"
 layout: single
 ---
 
+PULL THE DEETS OUT OF THE TITLE OF EACH
+Put those into a second line, after title, before visual. 
+ALSO - pull the bullet points from the first level of notes. OR ask for a way to un-indne them. it's eatign unnecessary space.
+
 Character, facial, prop, and secondary-motion rigging focused on clean deformation, predictable animator controls, and engine-safe export.
 
 ## Studio Works
 
 - **Credited productions:** Rigging/technical-animation contributions across commercial titles where visual assets cannot be published publicly; detailed breakdowns are available in closed/recruiter-shared materials where permitted.
 
-### Jenny Rig (*Penknife*)
-![Jenny rig demo](/assets/images/rigging/jenny/jenny_blender.gif)
-- **Project:** *Penknife* — The Goblin Workshop Ltd *[(public Steam page)](https://store.steampowered.com/app/4464200/Penknife/)*
+### Jenny Rig (*Penknife*) *[(Steam page)](https://store.steampowered.com/app/4464200/Penknife/)* (*In development (release TBA)*)
 <!-- https://store.steampowered.com/app/4464200/Penknife/?l=japanese -->
+![Jenny rig demo](/assets/images/rigging/jenny/jenny_blender.gif)
+<!-- - **Project / Context:** *Penknife* — The Goblin Workshop Ltd -->
 - **Genre / Platform:** Survival horror / PC & Steam Deck
-- **Period / Status:** In development (release TBA)
-- **Concept:** Production-ready character rigging and engine-handoff setup supporting facial capture, mocap polish, and secondary motion without requiring paid addons for future animators.
-- **Role:** Technical Artist (volunteer/collaborator) — rigging & motion adjustment
+<!-- - **Period / Status:** In development (release TBA) -->
+- **Specs:** Production-ready character rigging and in-engine setup supporting facial capture, mocap polish, and secondary motion without requiring paid addons for future team members.
+- **Role:** Technical Artist (collaborator) — Rigging & Motion
 - **Team:** Designer / Product Owner + outsourced / collaborative artists
-- **Specs / Deliverables:** Blender character setup with Epic-skeleton export mapping, UE 5.6 Control Rig cleanup workflow, and secondary-motion configuration.
 - **Tools:** Blender (Rigify, FaceIt) Unreal Engine 5.6, Kawaii Physics, Live Link Face
-- **Requirements & Response:**
+- **Requirements:**
   - *Rigs on finished character models:* Adapted Blender's Rigify workflow to a pre-existing skeleton.
   - <div style="display: inline-flex; width: 100%; gap: 16px; align-items: flex-start; vertical-align: top;">
       <div style="flex: 1;">
@@ -58,17 +61,15 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 
 ---
 
-### Motion Support (*Coyote 3DCG Promotional Video*)
+### Motion Support (*Coyote 3DCG Promotional Video*) [Coyote 3DCG Studio](https://crdg.jp/en/games/cg/coyote3d/) (*2024*)
 {% include video id="OO69zMPYx_4" provider="youtube" %}
-- **Context:** CRUE Promotional Video — [Coyote 3DCG Studio](https://crdg.jp/en/games/cg/coyote3d/)
 - **Genre / Platform:** Promotional CG video / Unreal Engine showcase
-- **Period / Status:** 2024 (completed)
-- **Concept:** Promotional video advertising the studio's Unreal Engine capabilities to prospective clients.
-- **Role:** R&D, Rigging Support, and Motion Designer 
+<!-- - **Period / Status:** 2024 (completed) -->
+- **Specs:** Secondary-motion setup in Unreal Engine + 2 animated shots for a Promotional video advertising the studio's Unreal Engine capabilities to prospective clients.
+- **Role:** Rigging Support, R&D, and Motion Designer 
 - **Team:** 21 total (19 creative 2 production staff)
-- **Specs / Deliverables:** Secondary-motion setup in Unreal Engine + 2 animated shots; 
 - **Tools:** Autodesk Maya, Unreal Engine 5.2 (Control Rig, Kawaii Physics)
-- **Requirements & Response:**
+- **Requirements:**
   - *In-engine secondary motion to reduce animator load:* Integrated Kawaii Physics and tuned parameters for hair and cloth.
     ![Secondary motion compilation](/assets/images/animation/CRUE/crue_secondaryCollage.gif)
   - *Per-shot secondary-motion art direction:* Baked real-time Kawaii Physics onto animation clips and reverse-solved onto a UE Control Rig so animators could edit curves directly.
@@ -78,17 +79,26 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 
 ---
 
+<!--
 ### 3D / 2D Mobile — (*Puzzle Panic!*)
 ![Mobile puzzle rigging clip](/assets/images/rigging/rig_mobile_puzzle.gif)
 - **Details Coming Soon** 
 
 ---
-
+-->
 ## Personal Projects
-
-### UE5 Universal Biped Control Rig (*R&D*)
-{% include video id="bK93pMGEgvk" provider="youtube" %}
-- **Details Coming Soon**
 
 ### Zeal Rig (*R&D*)
 - **Details Coming Soon**
+
+### UE5 Universal Biped Control Rig (*R&D*) [Github ](https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig) (*2024*)
+- **Project / Context:** Personal R&D — [Github](https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig)
+- **Specs:** Extend Unreal Engine 5.3's Mannequin Control Rig to drive arbitrary biped skeletons without forcing them onto the Epic Skeleton naming or orientation standard. Also added customizable procedural FK/finger controls.
+- **Tools:** Unreal Engine 5.3 (Control Rig), Blender
+- **Challenges & Solutions:**
+  - *IK Spine minimum-node constraint:* Worked around the IK node's 4-node minimum by spawning temporary helper/dummy nodes to satisfy the curve solver, then constraining the actual spine joints back to it.
+    <!-- Optional: ![UE5 IK spine workaround](/assets/images/rigging/ue5_biped/ik_spine_setup.gif) -->
+  - *Baked naming and axis assumptions:* Replaced hardcoded `CR_Mannequin` construction and Forward Solve assumptions with per-part axis variables piped into rotation math (trading off extra evaluation checks for broader compatibility).
+  - *Procedural FK & finger customization:* Extended the existing procedural finger-generation pattern with shape, color, and size parameters and applied the same customization model to extra FK chains.
+    <!-- Optional: ![Control Rig graph and axis overrides](/assets/images/rigging/ue5_biped/control_rig_graph.png) -->
+{% include video id="bK93pMGEgvk" provider="youtube" %}
