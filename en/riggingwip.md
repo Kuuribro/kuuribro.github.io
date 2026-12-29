@@ -92,14 +92,54 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 - **Details Coming Soon**
 
 ### UE5 Universal Biped Control Rig (*R&D*) [Github ](https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig) (*2024*)
-![UE5 Biped rig demo](/assets/images/rigging/ue5biped/multirigs2.gif)
-- **Context:** Personal R&D — [Github](https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig)
-- **Specs:** Extend Unreal Engine 5.3's Mannequin Control Rig to drive arbitrary biped skeletons without forcing them onto the Epic Skeleton naming or orientation standard. Also added customizable procedural FK/finger controls.
+- **Project / Context:** Personal R&D — [UE5 Universal Biped Control Rig](https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig)
+- **Goal:** Extend Unreal Engine 5.3's Mannequin Control Rig to support arbitrary biped skeletons without requiring Epic's bone names or orientations, with customizable procedural FK and finger controls.
 - **Tools:** Unreal Engine 5.3 (Control Rig), Blender
+
+**Rig demo**
+
+<div style="display: flex; justify-content: center; margin: 8px 0 16px;">
+  <figure style="margin: 0; max-width: 100%; text-align: center;">
+    <a href="/assets/images/rigging/ue5biped/multirigs2.gif">
+      <img src="/assets/images/rigging/ue5biped/multirigs2.gif" alt="Universal Biped Control Rig demonstrated on multiple characters" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
+    </a>
+    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">The same control-rig setup adapted to multiple biped characters.</figcaption>
+  </figure>
+</div>
+
 - **Challenges & Solutions:**
-  - *IK Spine minimum-node constraint:* Worked around the IK node's 4-node minimum by spawning temporary helper/dummy nodes to satisfy the curve solver, then constraining the actual spine joints back to it.
-    <!-- Optional: ![UE5 IK spine workaround](/assets/images/rigging/ue5_biped/ik_spine_setup.gif) -->
-  - *Baked naming and axis assumptions:* Replaced hardcoded `CR_Mannequin` construction and Forward Solve assumptions with per-part axis variables piped into rotation math (trading off extra evaluation checks for broader compatibility).
-  - *Procedural FK & finger customization:* Extended the existing procedural finger-generation pattern with shape, color, and size parameters and applied the same customization model to extra FK chains.
-    <!-- Optional: ![Control Rig graph and axis overrides](/assets/images/rigging/ue5_biped/control_rig_graph.png) -->
+  - *Skeleton naming and orientation:* Replaced hardcoded `CR_Mannequin` construction and Forward Solve assumptions with per-part bone and axis variables, so the rig can be configured for different skeleton conventions.
+  - *IK spine minimum-node constraint:* The curve solver requires at least four nodes. Temporary helper nodes satisfy that requirement, while the actual spine joints are constrained to the resulting curve.
+  - *Procedural controls:* Extended the procedural finger setup with customizable control shape, color, and size, and applied the same approach to additional FK chains.
+
+<div style="display: flex; gap: 12px; align-items: flex-start; justify-content: center; flex-wrap: wrap; margin: 8px 0 16px;">
+  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+    <a href="/assets/images/rigging/ue5biped/facial_optimized.gif">
+      <img src="/assets/images/rigging/ue5biped/facial_optimized.gif" alt="Facial controls demonstrated in the UE5 Control Rig" style="height: 240px; width: auto; max-width: 100%; object-fit: contain; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Facial controls in action.</figcaption>
+  </figure>
+  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+    <a href="/assets/images/rigging/ue5biped/hairprocedural.gif">
+      <img src="/assets/images/rigging/ue5biped/hairprocedural.gif" alt="Procedural controls updating in the UE5 Control Rig" style="height: 240px; width: auto; max-width: 100%; object-fit: contain; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Procedural controls updating as their settings change.</figcaption>
+  </figure>
+</div>
+
+<div style="display: flex; gap: 12px; align-items: flex-start; justify-content: center; flex-wrap: wrap; margin: 8px 0 16px;">
+  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+    <a href="/assets/images/rigging/ue5biped/ue5biped_instructions.png">
+      <img src="/assets/images/rigging/ue5biped/ue5biped_instructions.png" alt="Bilingual setup instructions for loading and configuring a new character" style="height: 300px; width: auto; max-width: 100%; object-fit: contain; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Setup notes for importing a character, assigning bones, and configuring the rig.</figcaption>
+  </figure>
+  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+    <a href="/assets/images/rigging/ue5biped/ue5biped_constants.png">
+      <img src="/assets/images/rigging/ue5biped/ue5biped_constants.png" alt="Arms section of the Control Rig setup graph with bone and axis variables" style="height: 300px; width: auto; max-width: 100%; object-fit: contain; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Arms setup graph: bone arrays and configurable primary and up axes.</figcaption>
+  </figure>
+</div>
+
 {% include video id="bK93pMGEgvk" provider="youtube" %}
