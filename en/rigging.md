@@ -90,8 +90,6 @@ layout: single
   </figure>
 </div>
 
----
-
 <!--
 ### 3D / 2D Mobile — (*Puzzle Panic!*)
 ![Mobile puzzle rigging clip](/assets/images/rigging/rig_mobile_puzzle.gif)
