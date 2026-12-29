@@ -66,7 +66,10 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 
 ---
 
-### Motion Support (*Coyote 3DCG Promotional Video*) [Coyote 3DCG Studio](https://crdg.jp/en/games/cg/coyote3d/) (*2024*)
+### Motion Support (*Coyote 3DCG Promotional Video*)
+{: style="margin-bottom: 0;"}
+<p style="margin-top: 0; margin-bottom: 16px;"><em><a href="https://crdg.jp/en/games/cg/coyote3d/">Coyote 3DCG Studio</a> (2024)</em></p>
+
 {% include video id="OO69zMPYx_4" provider="youtube" %}
 
 **Genre / Platform:** Promotional CG video / Unreal Engine showcase
@@ -98,9 +101,12 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 ## Personal Projects
 
 ### Zeal Rig (*R&D*)
-Details coming soon.
+{: style="margin-bottom: 0;"}
+<p style="margin-top: 0; margin-bottom: 16px;"><em>Details coming soon.</em></p>
 
 ### UE5 Universal Biped Control Rig (*R&D*) (*2024*)
+{: style="margin-bottom: 0;"}
+<p style="margin-top: 0; margin-bottom: 16px;"><em><strong>Project / Context:</strong> Personal R&D — <a href="https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig">UE5 Universal Biped Control Rig</a></em></p>
 
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
   <figure style="margin: 0; max-width: 100%; text-align: center;">
@@ -111,7 +117,6 @@ Details coming soon.
   </figure>
 </div>
 
-**Project / Context:** Personal R&D — [UE5 Universal Biped Control Rig](https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig)
 <br>**Goal:** Extend Unreal Engine 5.3's Mannequin Control Rig to support arbitrary biped skeletons without requiring Epic's bone names or orientations, with customizable procedural FK and finger controls.
 <br>**Tools:** Unreal Engine 5.3 (Control Rig), Blender
 <br>**Challenges & Solutions:**
