@@ -9,7 +9,7 @@ layout: single
 
 ### Jenny Rig (*Penknife*)
 {: style="margin-bottom: 0;"}
-<p style="margin-top: 0; margin-bottom: 16px;"><em>The Goblin Workshop Ltd. <a href="https://store.steampowered.com/app/4464200/Penknife/">Steam page</a> (In development, release TBA)</em></p>
+<p style="margin-top: 0; margin-bottom: 16px;"><em>The Goblin Workshop Ltd. ・ <a href="https://store.steampowered.com/app/4464200/Penknife/">Steam page</a> ・ (In development, release TBA)</em></p>
 ![Jenny rig demo](/assets/images/rigging/jenny/jenny_blender.gif)
 
 <!-- - **Project / Context:** *Penknife* — The Goblin Workshop Ltd -->
@@ -62,7 +62,7 @@ layout: single
 
 ### UE5 Motion (*Coyote 3DCG Promo Video*)
 {: style="margin-bottom: 0;"}
-<p style="margin-top: 0; margin-bottom: 16px;"><em>Coyote 3DCG Studio <a href="https://crdg.jp/en/games/cg/coyote3d/">Home Page</a> (2024)</em></p>
+<p style="margin-top: 0; margin-bottom: 16px;"><em>Coyote 3DCG Studio ・ <a href="https://crdg.jp/en/games/cg/coyote3d/">Home Page</a> ・ (2024)</em></p>
 
 {% include video id="OO69zMPYx_4" provider="youtube" %}
 
@@ -105,9 +105,9 @@ layout: single
 {: style="margin-bottom: 0;"}
 <p style="margin-top: 0; margin-bottom: 16px;"><em>Details coming soon.</em></p>
 
-### UE5 Universal Biped Control Rig (*R&D*) (*2024*)
+### UE5 Universal Biped Control Rig (*R&D*)
 {: style="margin-bottom: 0;"}
-<p style="margin-top: 0; margin-bottom: 16px;"><em>Personal R&amp;D — <a href="https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig">UE5 Universal Biped Control Rig</a></em></p>
+<p style="margin-top: 0; margin-bottom: 16px;"><em>Personal R&amp;D ・ <a href="https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig">UE5 Universal Biped Control Rig Github</a> ・ (2024)</em></p>
 
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
   <figure style="margin: 0; max-width: 100%; text-align: center;">
