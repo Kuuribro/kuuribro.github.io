@@ -146,7 +146,7 @@ layout: single
     <a href="/assets/images/rigging/ue5biped/facial_optimized.gif">
       <img src="/assets/images/rigging/ue5biped/facial_optimized.gif" alt="Facial controls demonstrated in the UE5 Control Rig" style="width: 100%; height: 240px; object-fit: contain; display: block;">
     </a>
-    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Facial controls in action.</figcaption>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Facial controls spawn helper bones for UV-offset eyes, generate controls for facial bones, and allow for blend shape group objects.</figcaption>
   </figure>
   <figure style="display: flex; flex: 1 1 0; flex-direction: column; min-width: 0; margin: 0;">
     <a href="/assets/images/rigging/ue5biped/hairprocedural.gif">
