@@ -139,13 +139,13 @@ Details coming soon.
     <a href="/assets/images/rigging/ue5biped/facial_optimized.gif">
       <img src="/assets/images/rigging/ue5biped/facial_optimized.gif" alt="Facial controls demonstrated in the UE5 Control Rig" style="width: 100%; height: 240px; object-fit: contain; display: block;">
     </a>
-    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Facial controls in action.</figcaption>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Facial controls in action.</figcaption>
   </figure>
   <figure style="display: flex; flex: 1 1 0; flex-direction: column; min-width: 0; margin: 0;">
     <a href="/assets/images/rigging/ue5biped/hairprocedural.gif">
       <img src="/assets/images/rigging/ue5biped/hairprocedural.gif" alt="Procedural controls updating in the UE5 Control Rig" style="width: 100%; height: 240px; object-fit: contain; display: block;">
     </a>
-    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Procedural controls updating as their settings change.</figcaption>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Procedural controls updating as their settings change.</figcaption>
   </figure>
 </div>
 
