@@ -3,9 +3,9 @@ title: "Rigging & Setup"
 layout: single
 ---
 
-## Studio Works
+**Credited productions:** Rigging/technical-animation contributions across commercial titles where visual assets cannot be published publicly. Personal Projects used as demonstration where professional materials are not available.
 
-**Credited productions:** Rigging/technical-animation contributions across commercial titles where visual assets cannot be published publicly; detailed breakdowns are available in closed/recruiter-shared materials where permitted.
+## Studio Works
 
 ### Jenny Rig (*Penknife*)
 {: style="margin-bottom: 0;"}
@@ -17,7 +17,7 @@ layout: single
 <!-- - **Period / Status:** In development (release TBA) -->
 <br>**Specs:** Production-ready character rigging and in-engine setup supporting facial capture, mocap polish, and secondary motion without requiring paid addons for future team members.
 <br>**Role:** Technical Artist (collaborator) — Rigging & Motion
-<br>**Team:** Designer / Product Owner + outsourced / collaborative artists
+<br>**Team:** Designer / Product Owner + outsourced / collaborative team members.
 <br>**Tools:** Blender (Rigify, FaceIt) Unreal Engine 5.6, Kawaii Physics, Live Link Face
 <br>**Requirements:**
 
@@ -60,7 +60,7 @@ layout: single
 
 ---
 
-### Motion Support (*Coyote 3DCG Promotional Video*)
+### UE5 Motion (*Coyote 3DCG Promo Video*)
 {: style="margin-bottom: 0;"}
 <p style="margin-top: 0; margin-bottom: 16px;"><em>Coyote 3DCG Studio <a href="https://crdg.jp/en/games/cg/coyote3d/">Home Page</a> (2024)</em></p>
 
