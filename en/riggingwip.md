@@ -92,7 +92,8 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 - **Details Coming Soon**
 
 ### UE5 Universal Biped Control Rig (*R&D*) [Github ](https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig) (*2024*)
-- **Project / Context:** Personal R&D — [Github](https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig)
+![UE5 Biped rig demo](/assets/images/rigging/ue5biped/multirigs2.gif)
+- **Context:** Personal R&D — [Github](https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig)
 - **Specs:** Extend Unreal Engine 5.3's Mannequin Control Rig to drive arbitrary biped skeletons without forcing them onto the Epic Skeleton naming or orientation standard. Also added customizable procedural FK/finger controls.
 - **Tools:** Unreal Engine 5.3 (Control Rig), Blender
 - **Challenges & Solutions:**
