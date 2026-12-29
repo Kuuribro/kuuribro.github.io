@@ -13,13 +13,13 @@ layout: single
 ![Jenny rig demo](/assets/images/rigging/jenny/jenny_blender.gif)
 
 <!-- - **Project / Context:** *Penknife* — The Goblin Workshop Ltd -->
-**Genre / Platform:** Survival horror / PC & Steam Deck
+<p style="margin: 0 0 0.35em;"><strong>Genre / Platform:</strong> Survival horror / PC &amp; Steam Deck</p>
 <!-- - **Period / Status:** In development (release TBA) -->
-<br>**Specs:** Production-ready character rigging and in-engine setup supporting facial capture, mocap polish, and secondary motion without requiring paid addons for future team members.
-<br>**Role:** Technical Artist (collaborator) — Rigging & Motion
-<br>**Team:** Designer / Product Owner + outsourced / collaborative team members.
-<br>**Tools:** Blender (Rigify, FaceIt) Unreal Engine 5.6, Kawaii Physics, Live Link Face
-<br>**Requirements:**
+<p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Production-ready character rigging and in-engine setup supporting facial capture, mocap polish, and secondary motion without requiring paid addons for future team members.</p>
+<p style="margin: 0 0 0.35em;"><strong>Role:</strong> Technical Artist (collaborator) — Rigging &amp; Motion</p>
+<p style="margin: 0 0 0.35em;"><strong>Team:</strong> Designer / Product Owner + outsourced / collaborative team members.</p>
+<p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Blender (Rigify, FaceIt) Unreal Engine 5.6, Kawaii Physics, Live Link Face</p>
+<p style="margin: 0 0 0.35em;"><strong>Requirements:</strong></p>
 
 - *Rigs on finished character models:* Adapted Blender's Rigify workflow to a pre-existing skeleton.
 - <div style="display: inline-flex; width: 100%; gap: 16px; align-items: flex-start; vertical-align: top;">
@@ -66,13 +66,13 @@ layout: single
 
 {% include video id="OO69zMPYx_4" provider="youtube" %}
 
-**Genre / Platform:** Promotional CG video / Unreal Engine showcase
+<p style="margin: 0 0 0.35em;"><strong>Genre / Platform:</strong> Promotional CG video / Unreal Engine showcase</p>
 <!-- - **Period / Status:** 2024 (completed) -->
-<br>**Specs:** Secondary-motion setup in Unreal Engine + 2 animated shots for a Promotional video advertising the studio's Unreal Engine capabilities to prospective clients.
-<br>**Role:** Rigging Support, R&D, and Motion Designer
-<br>**Team:** 21 total (19 creative 2 production staff)
-<br>**Tools:** Autodesk Maya, Unreal Engine 5.2 (Control Rig, Kawaii Physics)
-<br>**Requirements:**
+<p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Secondary-motion setup in Unreal Engine + 2 animated shots for a Promotional video advertising the studio's Unreal Engine capabilities to prospective clients.</p>
+<p style="margin: 0 0 0.35em;"><strong>Role:</strong> Rigging Support, R&amp;D, and Motion Designer</p>
+<p style="margin: 0 0 0.35em;"><strong>Team:</strong> 21 total (19 creative 2 production staff)</p>
+<p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Autodesk Maya, Unreal Engine 5.2 (Control Rig, Kawaii Physics)</p>
+<p style="margin: 0 0 0.35em;"><strong>Requirements:</strong></p>
 
 - *In-engine secondary motion to reduce animator load:* Integrated Kawaii Physics and tuned parameters for hair and cloth.
   ![Secondary motion compilation](/assets/images/animation/CRUE/crue_secondaryCollage.gif)
@@ -111,9 +111,10 @@ layout: single
   </figure>
 </div>
 
-<br>**Goal:** Extend Unreal Engine 5.3's Mannequin Control Rig to support arbitrary biped skeletons without requiring Epic's bone names or orientations, with customizable procedural FK and finger controls.
-<br>**Tools:** Unreal Engine 5.3 (Control Rig), Blender
-<br>**Challenges & Solutions:**
+<p style="margin: 0 0 0.35em;"><strong>Goal:</strong> Extend Unreal Engine 5.3's Mannequin Control Rig to support arbitrary biped skeletons without requiring Epic's bone names or orientations, with customizable procedural FK and finger controls.</p>
+<p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Unreal Engine 5.3 (Control Rig), Blender</p>
+
+**Challenges &amp; Solutions:**
 - *Skeleton naming and orientation:* Replaced hardcoded `CR_Mannequin` construction and Forward Solve assumptions with per-part bone and axis variables, so the rig can be configured for different skeleton conventions.
 - *IK spine minimum-node constraint:* The curve solver requires at least four nodes. Temporary helper nodes satisfy that requirement, while the actual spine joints are constrained to the resulting curve.
 - *Procedural controls:* Extended the procedural finger setup with customizable control shape, color, and size, and applied the same approach to additional FK chains.
