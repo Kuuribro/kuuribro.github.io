@@ -105,8 +105,9 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 </div>
 
 **Project / Context:** Personal R&D — [UE5 Universal Biped Control Rig](https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig)
-**Goal:** Extend Unreal Engine 5.3's Mannequin Control Rig to support arbitrary biped skeletons without requiring Epic's bone names or orientations, with customizable procedural FK and finger controls.
-**Tools:** Unreal Engine 5.3 (Control Rig), Blender
+<br>**Goal:** Extend Unreal Engine 5.3's Mannequin Control Rig to support arbitrary biped skeletons without requiring Epic's bone names or orientations, with customizable procedural FK and finger controls.
+<br>**Tools:** Unreal Engine 5.3 (Control Rig), Blender
+
 **Challenges & Solutions:**
 - *Skeleton naming and orientation:* Replaced hardcoded `CR_Mannequin` construction and Forward Solve assumptions with per-part bone and axis variables, so the rig can be configured for different skeleton conventions.
 - *IK spine minimum-node constraint:* The curve solver requires at least four nodes. Temporary helper nodes satisfy that requirement, while the actual spine joints are constrained to the resulting curve.
