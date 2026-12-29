@@ -3,12 +3,6 @@ title: "Rigging & Setup"
 layout: single
 ---
 
-PULL THE DEETS OUT OF THE TITLE OF EACH
-Put those into a second line, after title, before visual. 
-ALSO - pull the bullet points from the first level of notes. OR ask for a way to un-indne them. it's eatign unnecessary space.
-
-Character, facial, prop, and secondary-motion rigging focused on clean deformation, predictable animator controls, and engine-safe export.
-
 ## Studio Works
 
 **Credited productions:** Rigging/technical-animation contributions across commercial titles where visual assets cannot be published publicly; detailed breakdowns are available in closed/recruiter-shared materials where permitted.
@@ -104,9 +98,9 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 {: style="margin-bottom: 0;"}
 <p style="margin-top: 0; margin-bottom: 16px;"><em>Details coming soon.</em></p>
 
-### UE5 Universal Biped Control Rig (*R&D*) (*2024*)
+### UE5 Universal Biped Control Rig (*R&D*)
 {: style="margin-bottom: 0;"}
-<p style="margin-top: 0; margin-bottom: 16px;"><em><strong>Project / Context:</strong> Personal R&D — <a href="https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig">UE5 Universal Biped Control Rig</a></em></p>
+<p style="margin-top: 0; margin-bottom: 16px;"><em><strong>Project / Context:</strong> Personal R&D — <a href="https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig">UE5 Universal Biped Control Rig</a> (2024) </em></p>
 
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
   <figure style="margin: 0; max-width: 100%; text-align: center;">
