@@ -15,13 +15,13 @@ layout: single
 <!-- - **Project / Context:** *Penknife* — The Goblin Workshop Ltd -->
 <p style="margin: 0 0 0.35em;"><strong>Genre / Platform:</strong> Survival horror / PC &amp; Steam Deck</p>
 <!-- - **Period / Status:** In development (release TBA) -->
-<p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Production-ready character rigging and in-engine setup supporting facial capture, mocap polish, and secondary motion without requiring paid addons for future team members.</p>
+<p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Production-ready character rigging, skin weight painting, and in-engine setup supporting facial capture, mocap polish, and secondary motion without requiring paid addons for future team members.</p>
 <p style="margin: 0 0 0.35em;"><strong>Role:</strong> Technical Artist (collaborator) — Rigging &amp; Motion</p>
 <p style="margin: 0 0 0.35em;"><strong>Team:</strong> Designer / Product Owner + outsourced / collaborative team members.</p>
-<p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Blender (Rigify, FaceIt) Unreal Engine 5.6, Kawaii Physics, Live Link Face</p>
+<p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Blender (Rigify, FaceIt), Unreal Engine 5.6, Kawaii Physics, Live Link Face</p>
 <p style="margin: 0 0 0.35em;"><strong>Requirements:</strong></p>
 
-- *Rigs on finished character models:* Adapted Blender's Rigify workflow to a pre-existing skeleton.
+- *Rigs &amp; skinning on character models:* Full skin weight painting and adapted Blender's Rigify workflow to a pre-existing skeleton.
 - <div style="display: inline-flex; width: 100%; gap: 16px; align-items: flex-start; vertical-align: top;">
     <div style="flex: 1;">
       <em>Secondary motion &amp; physics:</em> Integrated Kawaii Physics (reusing prior AAA production experience) for hair/cloth/secondary movement.
@@ -107,9 +107,9 @@ layout: single
 {: style="margin-bottom: 0;"}
 <p style="margin-top: 0; margin-bottom: 16px;"><em>Details coming soon.</em></p>
 
-### UE5 Universal Biped Control Rig (*R&D*)
+### UE5 Universal Biped Control Rig (*R&D*) (*2024*)
 {: style="margin-bottom: 0;"}
-<p style="margin-top: 0; margin-bottom: 16px;"><em><strong>Project / Context:</strong> Personal R&D — <a href="https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig">UE5 Universal Biped Control Rig</a> (2024) </em></p>
+<p style="margin-top: 0; margin-bottom: 16px;"><em>Personal R&amp;D — <a href="https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig">UE5 Universal Biped Control Rig</a></em></p>
 
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
   <figure style="margin: 0; max-width: 100%; text-align: center;">
