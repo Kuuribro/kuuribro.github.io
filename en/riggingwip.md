@@ -80,8 +80,17 @@ layout: single
 
 **Challenges & Solutions:**
 
-- *Full UE animation workflow vs. Maya playblast expectations:* Satisfied rough Maya playblast checkpoints while completing animation tweening, review revisions, and polish inside Unreal Engine 5.2.
+- *UE vs Maya animation experiments:* The team required early checkpoints done in Maya, but I was able to complete animation tweening, review revisions, and polish of my shots entirely inside Unreal Engine 5.2's sequencer.
   ![Animated shot breakdown](/assets/images/animation/CRUE/crue_finalshot.gif)
+
+<div style="display: flex; justify-content: center; margin: 8px 0 16px;">
+  <figure style="margin: 0; max-width: 100%; text-align: center;">
+    <a href="/assets/images/animation/CRUE/crue_finalshot.gif">
+      <img src="/assets/images/animation/CRUE/crue_finalshot.gif" alt="Video outro shot - animted 50% in Unreal Engine" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
+    </a>
+    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">My assigned animated shot. Early blockin done in Maya, but all tweening and polish done inside Unreal Engine to test capabilities for animators.</figcaption>
+  </figure>
+</div>
 
 ---
 
