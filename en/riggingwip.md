@@ -124,7 +124,8 @@ layout: single
 
 ### UE5 Universal Biped Control Rig (*R&D*)
 {: style="margin-bottom: 0;"}
-<p style="margin-top: 0; margin-bottom: 16px;"><em>Personal R&amp;D ・ <a href="https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig">UE5 Universal Biped Control Rig Github</a> ・ (2024)</em></p>
+<p style="margin-top: 0; margin-bottom: 16px;"><em>Personal R&amp;D — <a href="https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig">UE5 Universal Biped Control Rig</a></em>
+    <br>Model provided by <a href="https://www.patreon.com/rafaknight/posts/shantae-3d-model-14330557">Rafaknight</a>.</p>
 
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
   <figure style="margin: 0; max-width: 100%; text-align: center;">
