@@ -62,7 +62,7 @@ layout: single
 
 ### Motion Support (*Coyote 3DCG Promotional Video*)
 {: style="margin-bottom: 0;"}
-<p style="margin-top: 0; margin-bottom: 16px;"><em><a href="https://crdg.jp/en/games/cg/coyote3d/">Coyote 3DCG Studio</a> (2024)</em></p>
+<p style="margin-top: 0; margin-bottom: 16px;"><em>Coyote 3DCG Studio <a href="https://crdg.jp/en/games/cg/coyote3d/">Home Page</a> (2024)</em></p>
 
 {% include video id="OO69zMPYx_4" provider="youtube" %}
 
