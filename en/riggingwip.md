@@ -81,8 +81,6 @@ layout: single
 **Challenges & Solutions:**
 
 - *UE vs Maya animation experiments:* The team required early checkpoints done in Maya, but I was able to complete animation tweening, review revisions, and polish of my shots entirely inside Unreal Engine 5.2's sequencer.
-  ![Animated shot breakdown](/assets/images/animation/CRUE/crue_finalshot.gif)
-
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
   <figure style="margin: 0; max-width: 100%; text-align: center;">
     <a href="/assets/images/animation/CRUE/crue_finalshot.gif">
