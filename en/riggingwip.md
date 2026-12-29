@@ -101,9 +101,24 @@ layout: single
 -->
 ## Personal Projects
 
-### Zeal Rig (*R&D*)
+### Zeal Rig (R&D)
 {: style="margin-bottom: 0;"}
-<p style="margin-top: 0; margin-bottom: 16px;"><em>Details coming soon.</em></p>
+<p style="margin-top: 0; margin-bottom: 16px;"><em>Personal R&amp;D (2024, completed)</em></p>
+<!-- Optional hero visual: ![Zeal Rig demo](/assets/images/rigging/zeal/zeal_rig.gif) -->
+
+<p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Full biped character rig built from scratch with zero third-party auto-riggers or existing rigging frameworks.</p>
+<p style="margin: 0 0 0.35em;"><strong>Role:</strong> Technical Artist / R&amp;D — Rig Architecture &amp; Python Rebuild</p>
+<p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Autodesk Maya, Python</p>
+<p style="margin: 0 0 0.35em;"><strong>Requirements:</strong></p>
+
+- *Script-rebuildable modular rig:* Prototyped each body region manually first, documented the node graph, and reconstructed it via scripted functions with incremental rebuild tests.
+- *Gimbal mitigation &amp; clean limb ergonomics:* Added secondary gimbal-offset controls on major controls, ribbon-driven bendy/twist limbs, and nested locator-pivot foot-roll hierarchies.
+
+**Challenges &amp; Solutions:**
+
+- *IK/FK switch accessibility:* Routed limb IK/FK attributes through a central/hidden shape node and linked them to the limb's major controls so animators don't have to hunt for switch handles.
+- *Rigid IK/Pole Vector space assumptions:* Exposed local and global space switching across both FK and IK controls rather than hardcoding a single reference frame.
+- *Non-destructive rebuild verification:* Caught hierarchy, naming, and connection bugs early by running full script rebuilds after each module rather than waiting until the full skeleton was wired.
 
 ### UE5 Universal Biped Control Rig (*R&D*)
 {: style="margin-bottom: 0;"}
