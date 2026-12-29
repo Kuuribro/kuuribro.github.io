@@ -13,8 +13,8 @@ Character, facial, prop, and secondary-motion rigging focused on clean deformati
 
 - **Credited productions:** Rigging/technical-animation contributions across commercial titles where visual assets cannot be published publicly; detailed breakdowns are available in closed/recruiter-shared materials where permitted.
 
-### Jenny Rig (*Penknife*) *[(Steam page)](https://store.steampowered.com/app/4464200/Penknife/)* (*In development (release TBA)*)
-<!-- https://store.steampowered.com/app/4464200/Penknife/?l=japanese -->
+### Jenny Rig (*Penknife*) 
+The Goblin Workshop Ltd. *[(Steam page)](https://store.steampowered.com/app/4464200/Penknife/)* (*In development (release TBA)*)
 ![Jenny rig demo](/assets/images/rigging/jenny/jenny_blender.gif)
 <!-- - **Project / Context:** *Penknife* — The Goblin Workshop Ltd -->
 - **Genre / Platform:** Survival horror / PC & Steam Deck
