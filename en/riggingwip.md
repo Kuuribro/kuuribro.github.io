@@ -108,9 +108,31 @@ layout: single
 
 <p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Full biped character rig built from scratch with zero third-party auto-riggers or existing rigging frameworks.</p>
 <p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Full skin weight painting, with extra deformation support done via morph-targets.</p>
+<div style="display: flex; justify-content: center; margin: 8px 0 16px;">
+  <figure style="margin: 0; max-width: 100%; text-align: center;">
+    <a href="/assets/images/rigging/autorigger/elbow_corrective.png">
+      <img src="/assets/images/rigging/autorigger/elbow_corrective.png" alt="Elbow deformation comparison using a corrective morph target" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
+    </a>
+    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">Elbow corrective morph target for improved deformation.</figcaption>
+  </figure>
+</div>
 <p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Autodesk Maya, Python</p>
 
 - *Script-rebuildable modular rig:* Prototyped each body region manually first, documented the node graph, and reconstructed it via scripted functions.
+  <div style="display: flex; gap: 12px; align-items: flex-start; justify-content: center; flex-wrap: wrap; margin: 8px 0 16px;">
+    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+      <a href="/assets/images/rigging/autorigger/makerig_optim.gif">
+        <img src="/assets/images/rigging/autorigger/makerig_optim.gif" alt="Zeal Rig script building a full character rig" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
+      </a>
+      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Building the full rig with the custom Make Rig tool.</figcaption>
+    </figure>
+    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+      <a href="/assets/images/rigging/autorigger/spine_smaller_optim.gif">
+        <img src="/assets/images/rigging/autorigger/spine_smaller_optim.gif" alt="Zeal Rig spine setup demonstration" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
+      </a>
+      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Spine rig setup and movement.</figcaption>
+    </figure>
+  </div>
 - *Gimbal mitigation &amp; clean limb ergonomics:* Added secondary gimbal-offset controls on major controls, ribbon-driven bendy/twist limbs, and nested locator-pivot foot-roll hierarchies.
 
 **Challenges &amp; Solutions:**
@@ -118,8 +140,38 @@ layout: single
 - *Anti-gimbal controls:* Added a secondary rotation control to major controls to provide a solution to gimbal locks.
 - *IK/FK switch access:* Linked limb IK/FK attributes from a hidden shape node to all major controls down each limb so animators don't have to hunt for switch handles.
 - *Bendy limbs:* Used a ribbon setup to drive the position and rotation of twist bones.
+  <div style="display: flex; gap: 12px; align-items: flex-start; justify-content: center; flex-wrap: wrap; margin: 8px 0 16px;">
+    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+      <a href="/assets/images/rigging/autorigger/armribbons_optim.gif">
+        <img src="/assets/images/rigging/autorigger/armribbons_optim.gif" alt="Ribbon-driven arm deformation in the Zeal Rig" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
+      </a>
+      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Ribbon-driven arm bend and twist deformation.</figcaption>
+    </figure>
+    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+      <a href="/assets/images/rigging/autorigger/ribbon_stretch.png">
+        <img src="/assets/images/rigging/autorigger/ribbon_stretch.png" alt="Comparison of arm deformation with ribbon stretch" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
+      </a>
+      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Ribbon stretch deformation comparison.</figcaption>
+    </figure>
+  </div>
 - *Space switching:* Allowed local and global space switching across both FK and IK controls rather than hardcoding a single reference frame.
+  <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
+    <figure style="margin: 0; max-width: 100%; text-align: center;">
+      <a href="/assets/images/rigging/autorigger/spaces_optim.gif">
+        <img src="/assets/images/rigging/autorigger/spaces_optim.gif" alt="Local and global space switching on Zeal Rig controls" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
+      </a>
+      <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">Switching control spaces between local and global references.</figcaption>
+    </figure>
+  </div>
 - *Foot rolls:* Used locators at the edges of the foot as pivot points in nested rotational groups to roll the foot around its edges.
+  <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
+    <figure style="margin: 0; max-width: 100%; text-align: center;">
+      <a href="/assets/images/rigging/autorigger/footrolls_optim.gif">
+        <img src="/assets/images/rigging/autorigger/footrolls_optim.gif" alt="Nested foot-roll pivots on the Zeal Rig" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
+      </a>
+      <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">Foot roll controls pivoting around the foot edges.</figcaption>
+    </figure>
+  </div>
 
 ---
 
