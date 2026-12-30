@@ -104,7 +104,15 @@ layout: single
 ### Zeal Rig (R&D)
 {: style="margin-bottom: 0;"}
 <p style="margin-top: 0; margin-bottom: 16px;"><em>Personal R&amp;D (2024 - Ongoing)</em></p>
-<!-- Optional hero visual: ![Zeal Rig demo](/assets/images/rigging/zeal/zeal_rig.gif) -->
+<!-- TODO: Replace this placeholder header GIF with a better Zeal Rig hero visual. -->
+<div style="display: flex; justify-content: center; margin: 8px 0 16px;">
+  <figure style="margin: 0; max-width: 100%; text-align: center;">
+    <a href="/assets/images/rigging/autorigger/makerig_optim.gif">
+      <img src="/assets/images/rigging/autorigger/makerig_optim.gif" alt="Zeal Rig script building a full character rig" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block; margin: 0 auto;">
+    </a>
+    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">Building the full rig with the custom Make Rig tool.</figcaption>
+  </figure>
+</div>
 
 <p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Full biped character rig built from scratch with zero third-party auto-riggers or existing rigging frameworks.</p>
 <p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Full skin weight painting, with extra deformation support done via morph-targets.</p>
@@ -120,12 +128,6 @@ layout: single
 
 - *Script-rebuildable modular rig:* Prototyped each body region manually first, documented the node graph, and reconstructed it via scripted functions.
   <div style="display: flex; gap: 12px; align-items: flex-start; justify-content: center; flex-wrap: wrap; margin: 8px 0 16px;">
-    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
-      <a href="/assets/images/rigging/autorigger/makerig_optim.gif">
-        <img src="/assets/images/rigging/autorigger/makerig_optim.gif" alt="Zeal Rig script building a full character rig" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
-      </a>
-      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Building the full rig with the custom Make Rig tool.</figcaption>
-    </figure>
     <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
       <a href="/assets/images/rigging/autorigger/spine_smaller_optim.gif">
         <img src="/assets/images/rigging/autorigger/spine_smaller_optim.gif" alt="Zeal Rig spine setup demonstration" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
@@ -177,7 +179,7 @@ layout: single
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
   <figure style="margin: 0; max-width: 100%; text-align: center;">
     <a href="/assets/images/rigging/ue5biped/multirigs2.gif">
-      <img src="/assets/images/rigging/ue5biped/multirigs2.gif" alt="Universal Biped Control Rig demonstrated on multiple characters" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
+      <img src="/assets/images/rigging/ue5biped/multirigs2.gif" alt="Universal Biped Control Rig demonstrated on multiple characters" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block; margin: 0 auto;">
     </a>
     <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">The same control-rig setup adapted to multiple biped characters.</figcaption>
   </figure>
