@@ -107,6 +107,7 @@ layout: single
 <!-- Optional hero visual: ![Zeal Rig demo](/assets/images/rigging/zeal/zeal_rig.gif) -->
 
 <p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Full biped character rig built from scratch with zero third-party auto-riggers or existing rigging frameworks.</p>
+<p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Full skin weight painting, with extra deformation support done via morph-targets.</p>
 <p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Autodesk Maya, Python</p>
 
 - *Script-rebuildable modular rig:* Prototyped each body region manually first, documented the node graph, and reconstructed it via scripted functions.
