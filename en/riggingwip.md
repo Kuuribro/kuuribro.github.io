@@ -110,7 +110,7 @@ layout: single
     <a href="/assets/images/rigging/autorigger/makerig_optim.gif">
       <img src="/assets/images/rigging/autorigger/makerig_optim.gif" alt="Zeal Rig script building a full character rig" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block; margin: 0 auto;">
     </a>
-    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">Building the full rig with the custom Make Rig tool.</figcaption>
+    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">Building the full rig with the custom Make Rig tool.</figcaption>
   </figure>
 </div>
 
@@ -121,7 +121,7 @@ layout: single
     <a href="/assets/images/rigging/autorigger/elbow_corrective.png">
       <img src="/assets/images/rigging/autorigger/elbow_corrective.png" alt="Elbow deformation comparison using a corrective morph target" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
     </a>
-    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">Elbow corrective morph target for improved deformation.</figcaption>
+    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">Elbow corrective morph target for improved deformation.</figcaption>
   </figure>
 </div>
 <p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Autodesk Maya, Python</p>
@@ -156,7 +156,7 @@ layout: single
       <a href="/assets/images/rigging/autorigger/spaces_optim.gif">
         <img src="/assets/images/rigging/autorigger/spaces_optim.gif" alt="Local and global space switching on Zeal Rig controls" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
       </a>
-      <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">Switching control spaces between local and global references.</figcaption>
+      <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">Switching control spaces between local and global references.</figcaption>
     </figure>
   </div>
 - *Foot rolls:* Used locators at the edges of the foot as pivot points in nested rotational groups to roll the foot around its edges.
@@ -165,7 +165,7 @@ layout: single
       <a href="/assets/images/rigging/autorigger/footrolls_optim.gif">
         <img src="/assets/images/rigging/autorigger/footrolls_optim.gif" alt="Nested foot-roll pivots on the Zeal Rig" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
       </a>
-      <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">Foot roll controls pivoting around the foot edges.</figcaption>
+      <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">Foot roll controls pivoting around the foot edges.</figcaption>
     </figure>
   </div>
 
@@ -181,7 +181,7 @@ layout: single
     <a href="/assets/images/rigging/ue5biped/multirigs2.gif">
       <img src="/assets/images/rigging/ue5biped/multirigs2.gif" alt="Universal Biped Control Rig demonstrated on multiple characters" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block; margin: 0 auto;">
     </a>
-    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">The same control-rig setup adapted to multiple biped characters.</figcaption>
+    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">The same control-rig setup adapted to multiple biped characters.</figcaption>
   </figure>
 </div>
 
