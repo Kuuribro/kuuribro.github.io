@@ -147,12 +147,6 @@ layout: single
       </a>
       <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Ribbon-driven arm bend and twist deformation.</figcaption>
     </figure>
-    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
-      <a href="/assets/images/rigging/autorigger/ribbon_stretch.png">
-        <img src="/assets/images/rigging/autorigger/ribbon_stretch.png" alt="Comparison of arm deformation with ribbon stretch" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
-      </a>
-      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Ribbon stretch deformation comparison.</figcaption>
-    </figure>
   </div>
 - *Space switching:* Allowed local and global space switching across both FK and IK controls rather than hardcoding a single reference frame.
   <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
