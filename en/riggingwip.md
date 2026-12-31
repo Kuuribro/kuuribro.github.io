@@ -106,22 +106,22 @@ layout: single
 <p style="margin-top: 0; margin-bottom: 16px;"><em>Personal R&amp;D (2024 - Ongoing)</em></p>
 <!-- TODO: Replace this placeholder header GIF with a better Zeal Rig hero visual. -->
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
-  <figure style="margin: 0; max-width: 100%; text-align: center;">
+  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
     <a href="/assets/images/rigging/autorigger/makerig_optim.gif">
       <img src="/assets/images/rigging/autorigger/makerig_optim.gif" alt="Zeal Rig script building a full character rig" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block; margin: 0 auto;">
     </a>
-    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">Building the full rig with the custom Make Rig tool.</figcaption>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Building the full rig with the custom Make Rig tool.</figcaption>
   </figure>
 </div>
 
 <p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Full biped character rig built from scratch with zero third-party auto-riggers or existing rigging frameworks.</p>
 <p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Full skin weight painting, with extra deformation support done via morph-targets.</p>
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
-  <figure style="margin: 0; max-width: 100%; text-align: center;">
+  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
     <a href="/assets/images/rigging/autorigger/elbow_corrective.png">
       <img src="/assets/images/rigging/autorigger/elbow_corrective.png" alt="Elbow deformation comparison using a corrective morph target" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
     </a>
-    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">Elbow corrective morph target for improved deformation.</figcaption>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Elbow corrective morph target for improved deformation.</figcaption>
   </figure>
 </div>
 <p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Autodesk Maya, Python</p>
@@ -152,20 +152,20 @@ layout: single
   </div>
 - *Space switching:* Allowed local and global space switching across both FK and IK controls rather than hardcoding a single reference frame.
   <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
-    <figure style="margin: 0; max-width: 100%; text-align: center;">
+    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
       <a href="/assets/images/rigging/autorigger/spaces_optim.gif">
         <img src="/assets/images/rigging/autorigger/spaces_optim.gif" alt="Local and global space switching on Zeal Rig controls" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
       </a>
-      <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">Switching control spaces between local and global references.</figcaption>
+      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Switching control spaces between local and global references.</figcaption>
     </figure>
   </div>
 - *Foot rolls:* Used locators at the edges of the foot as pivot points in nested rotational groups to roll the foot around its edges.
   <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
-    <figure style="margin: 0; max-width: 100%; text-align: center;">
+    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
       <a href="/assets/images/rigging/autorigger/footrolls_optim.gif">
         <img src="/assets/images/rigging/autorigger/footrolls_optim.gif" alt="Nested foot-roll pivots on the Zeal Rig" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
       </a>
-      <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">Foot roll controls pivoting around the foot edges.</figcaption>
+      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Foot roll controls pivoting around the foot edges.</figcaption>
     </figure>
   </div>
 
@@ -177,11 +177,11 @@ layout: single
     <br>Model provided by <a href="https://www.patreon.com/rafaknight/posts/shantae-3d-model-14330557">Rafaknight</a>.</p>
 
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
-  <figure style="margin: 0; max-width: 100%; text-align: center;">
+  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
     <a href="/assets/images/rigging/ue5biped/multirigs2.gif">
       <img src="/assets/images/rigging/ue5biped/multirigs2.gif" alt="Universal Biped Control Rig demonstrated on multiple characters" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block; margin: 0 auto;">
     </a>
-    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">The same control-rig setup adapted to multiple biped characters.</figcaption>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">The same control-rig setup adapted to multiple biped characters.</figcaption>
   </figure>
 </div>
 
