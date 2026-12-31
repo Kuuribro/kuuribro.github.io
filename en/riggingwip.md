@@ -10,7 +10,14 @@ layout: single
 ### Jenny Rig (*Penknife*)
 {: style="margin-bottom: 0;"}
 <p style="margin-top: 0; margin-bottom: 16px;"><em>The Goblin Workshop Ltd. ・ <a href="https://store.steampowered.com/app/4464200/Penknife/">Steam page</a> ・ (In development, release TBA)</em></p>
-![Jenny rig demo](/assets/images/rigging/jenny/jenny_blender.gif)
+<div style="display: flex; justify-content: center; margin: 8px 0 16px;">
+  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+    <a href="/assets/images/rigging/jenny/jenny_blender.gif">
+      <img src="/assets/images/rigging/jenny/jenny_blender.gif" alt="Jenny rig demo" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block; margin: 0 auto;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;"></figcaption>
+  </figure>
+</div>
 
 <!-- - **Project / Context:** *Penknife* — The Goblin Workshop Ltd -->
 <p style="margin: 0 0 0.35em;"><strong>Genre / Platform:</strong> Survival horror / PC &amp; Steam Deck</p>
@@ -120,8 +127,8 @@ layout: single
 <!-- TODO: Replace this placeholder header GIF with a better Zeal Rig hero visual. -->
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
   <figure style="display: flex; flex-direction: column; width: 100%; max-width: 100%; margin: 0;">
-    <!-- Adjust padding-bottom to change the crop: a larger percentage shows more of the GIF; a smaller percentage crops more from the bottom. -->
-    <a href="/assets/images/rigging/autorigger/makerig_optim.gif" style="position: relative; display: block; width: 100%; height: 0; padding-bottom: 75%; overflow: hidden;">
+    <!-- padding-bottom is relative to the frame width, not the GIF height. This GIF is 84.8% as tall as it is wide, so 75% shows about 88% of its height; use about 63.6% to show 75% of the GIF. -->
+    <a href="/assets/images/rigging/autorigger/makerig_optim.gif" style="position: relative; display: block; width: 100%; height: 0; padding-bottom: 55%; overflow: hidden;">
       <img src="/assets/images/rigging/autorigger/makerig_optim.gif" alt="Zeal Rig script building a full character rig" style="position: absolute; top: 0; left: 0; width: 100%; height: auto; display: block;">
     </a>
     <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Rig fully created via script.</figcaption>
@@ -234,3 +241,4 @@ layout: single
 </div>
 
 {% include video id="j5wfEzVewhI" provider="youtube" %}
+<p style="font-size: 0.8em; color: #aaa; margin: 4px 0 16px; text-align: center;">Setup tutorial for the UE5 Universal Biped Control Rig.</p>
