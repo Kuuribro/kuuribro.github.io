@@ -55,8 +55,8 @@ layout: single
     <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">The X oriented bones (right) are copied into the Rigify Deform hierarchy by direct parenting. Then "Copy Rotation" from those to the skinned rig.</figcaption>
   </figure>
   <figure style="display: flex; flex: 1 1 150px; flex-direction: column; min-width: 0; max-width: 100%; margin: 0;">
-    <a href="/assets/images/rigging/jenny/anyRig_panel.png">
-      <img src="/assets/images/rigging/jenny/anyRig_panel.png" alt="Custom link/delink tool UI tab" style="height: 300px; width: 100%; max-width: 100%; object-fit: contain; display: block;">
+    <a href="/assets/images/rigging/jenny/anyRig_panel.png" style="display: flex; justify-content: center;">
+      <img src="/assets/images/rigging/jenny/anyRig_panel.png" alt="Custom link/delink tool UI tab" style="height: 300px; width: auto; max-width: 100%; object-fit: contain; display: block;">
     </a>
     <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Tool UI. Filtering, Disable Stretch and Delete All Dummies are available as options.</figcaption>
   </figure>
