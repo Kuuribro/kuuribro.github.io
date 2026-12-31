@@ -10,7 +10,14 @@ layout: single
 ### Jenny Rig (*Penknife*)
 {: style="margin-bottom: 0;"}
 <p style="margin-top: 0; margin-bottom: 16px;"><em>The Goblin Workshop Ltd. ・ <a href="https://store.steampowered.com/app/4464200/Penknife/">Steam page</a> ・ (In development, release TBA)</em></p>
-![Jenny rig demo](/assets/images/rigging/jenny/jenny_blender.gif)
+<div style="display: flex; justify-content: center; margin: 8px 0 16px;">
+  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+    <a href="/assets/images/rigging/jenny/jenny_blender.gif">
+      <img src="/assets/images/rigging/jenny/jenny_blender.gif" alt="Jenny rig demo" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block; margin: 0 auto;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;"></figcaption>
+  </figure>
+</div>
 
 <!-- - **Project / Context:** *Penknife* — The Goblin Workshop Ltd -->
 <p style="margin: 0 0 0.35em;"><strong>Genre / Platform:</strong> Survival horror / PC &amp; Steam Deck</p>
@@ -21,42 +28,46 @@ layout: single
 <p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Blender (Rigify, FaceIt), Unreal Engine 5.6, Kawaii Physics, Live Link Face</p>
 <p style="margin: 0 0 0.35em;"><strong>Requirements:</strong></p>
 
-- *Rigs &amp; skinning on character models:* Full skin weight painting and adapted Blender's Rigify workflow to a pre-existing skeleton.
-- <div style="display: inline-flex; width: 100%; gap: 16px; align-items: flex-start; vertical-align: top;">
-    <div style="flex: 1;">
-      <em>Secondary motion &amp; physics:</em> Integrated Kawaii Physics (reusing prior AAA production experience) for hair/cloth/secondary movement.
-    </div>
-    <a href="/assets/images/rigging/jenny/jenny_kawaii.gif" style="flex: 0 0 auto;">
-      <img src="/assets/images/rigging/jenny/jenny_kawaii.gif" alt="Kawaii Physics loop" style="max-width: 180px; max-height: 240px; width: auto; height: auto; display: block;">
+<div style="display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap; margin: 0 0 16px;">
+  <ul style="flex: 1 1 280px; min-width: 0; margin: 0; padding-left: 2em;">
+    <li><em>Rigs &amp; skinning on character models:</em> Full skin weight painting and adapted Blender's Rigify workflow to a pre-existing skeleton.</li>
+    <li><em>Secondary motion &amp; physics:</em> Integrated Kawaii Physics (reusing prior AAA production experience) for hair/cloth/secondary movement.</li>
+    <li><em>Mocap cleanup:</em> Used UE 5.6 Control Rig for in-engine motion adjustments.</li>
+  </ul>
+  <figure style="display: flex; flex: 0 1 160px; flex-direction: column; max-width: 100%; margin: 0;">
+    <a href="/assets/images/rigging/jenny/jenny_kawaii.gif" style="display: block;">
+      <img src="/assets/images/rigging/jenny/jenny_kawaii.gif" alt="Kawaii Physics loop" style="max-width: 100%; max-height: 240px; width: auto; height: auto; display: block; margin: 0 auto;">
     </a>
-  </div>
-- *Mocap cleanup:* Used UE 5.6 Control Rig for in-engine motion adjustments.
+  </figure>
+</div>
 
 **Challenges & Solutions:**
 
-- <div style="display: inline-flex; width: 100%; gap: 16px; align-items: flex-start; vertical-align: top;">
-    <div style="flex: 1;">
-      <em>Fast facial setup:</em> Paired a 52-ARKit blendshape preset workflow in Blender with Unreal Live Link to hit a tight schedule.
-    </div>
-    <a href="/assets/images/rigging/jenny/jenny_epic_livelink.gif" style="flex: 0 0 auto;">
-      <img src="/assets/images/rigging/jenny/jenny_epic_livelink.gif" alt="Facial animation loop" style="max-width: 240px; max-height: 240px; width: auto; height: auto; display: block;">
+<div style="display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap; margin: 0 0 8px;">
+  <ul style="flex: 1 1 280px; min-width: 0; margin: 0; padding-left: 2em;">
+    <li><em>Fast facial setup:</em> Paired a 52-ARKit blendshape preset workflow in Blender with Unreal Live Link to hit a tight schedule.</li>
+    <li><em>Blender-to-Epic-skeleton orientation mismatch:</em> Worked around Blender's Y-axis constraint expectations and avoided paid export add-ons (so unlicensed collaborators wouldn't be blocked) by copying bones into the Rigify hierarchy, constraining them, and automating link/delink with a custom script.</li>
+  </ul>
+  <figure style="display: flex; flex: 0 1 200px; flex-direction: column; max-width: 100%; margin: 0;">
+    <a href="/assets/images/rigging/jenny/jenny_epic_livelink.gif" style="display: block;">
+      <img src="/assets/images/rigging/jenny/jenny_epic_livelink.gif" alt="Facial animation loop" style="max-width: 100%; max-height: 240px; width: auto; height: auto; display: block; margin: 0 auto;">
     </a>
-  </div>
-- *Blender-to-Epic-skeleton orientation mismatch:* Worked around Blender's Y-axis constraint expectations and avoided paid export add-ons (so unlicensed collaborators wouldn't be blocked) by copying bones into the Rigify hierarchy, constraining them, and automating link/delink with a custom script.
-  <div style="display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin: 8px 0 12px;">
-    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
-      <a href="/assets/images/rigging/jenny/anyrig_copiedSpine.png">
-        <img src="/assets/images/rigging/jenny/anyrig_copiedSpine.png" alt="Rigify and Epic skeleton mapping" style="height: 260px; width: auto; max-width: 100%; object-fit: contain; display: block;">
-      </a>
-      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">The X oriented bones (right) are copied into the Rigify Deform hierarchy by direct parenting. Then "Copy Rotation" from those to the skinned rig.</figcaption>
-    </figure>
-    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
-      <a href="/assets/images/rigging/jenny/anyRig_panel.png">
-        <img src="/assets/images/rigging/jenny/anyRig_panel.png" alt="Custom link/delink tool UI tab" style="height: 260px; width: auto; max-width: 100%; object-fit: contain; display: block;">
-      </a>
-      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Tool UI. Filtering, Disable Stretch and Delete All Dummies are available as options.</figcaption>
-    </figure>
-  </div>
+  </figure>
+</div>
+<div style="display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin: 8px 0 12px;">
+  <figure style="display: flex; flex: 2 1 300px; flex-direction: column; min-width: 0; max-width: 100%; margin: 0;">
+    <a href="/assets/images/rigging/jenny/anyrig_copiedSpine.png">
+      <img src="/assets/images/rigging/jenny/anyrig_copiedSpine.png" alt="Rigify and Epic skeleton mapping" style="height: 300px; width: 100%; max-width: 100%; object-fit: contain; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">The X oriented bones (right) are copied into the Rigify Deform hierarchy by direct parenting. Then "Copy Rotation" from those to the skinned rig.</figcaption>
+  </figure>
+  <figure style="display: flex; flex: 1 1 150px; flex-direction: column; min-width: 0; max-width: 100%; margin: 0;">
+    <a href="/assets/images/rigging/jenny/anyRig_panel.png" style="display: flex; justify-content: center;">
+      <img src="/assets/images/rigging/jenny/anyRig_panel.png" alt="Custom link/delink tool UI tab" style="height: 300px; width: auto; max-width: 100%; object-fit: contain; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Tool UI. Filtering, Disable Stretch and Delete All Dummies are available as options.</figcaption>
+  </figure>
+</div>
 
 ---
 
@@ -64,7 +75,14 @@ layout: single
 {: style="margin-bottom: 0;"}
 <p style="margin-top: 0; margin-bottom: 16px;"><em>Coyote 3DCG Studio ・ <a href="https://crdg.jp/en/games/cg/coyote3d/">Home Page</a> ・ (2024)</em></p>
 
-{% include video id="OO69zMPYx_4" provider="youtube" %}
+<div style="display: flex; justify-content: center; margin: 8px 0 16px;">
+  <figure style="margin: 0; max-width: 100%; text-align: center;">
+    <a href="/assets/images/animation/CRUE/crue_finalshot.gif">
+      <img src="/assets/images/animation/CRUE/crue_finalshot.gif" alt="Video outro shot - animated 50% in Unreal Engine" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block; margin: 0 auto;">
+    </a>
+    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">My assigned animated shot. Early blockin done in Maya, but all tweening and polish done inside Unreal Engine to test capabilities for animators.</figcaption>
+  </figure>
+</div>
 
 <p style="margin: 0 0 0.35em;"><strong>Genre / Platform:</strong> Promotional CG video / Unreal Engine showcase</p>
 <!-- - **Period / Status:** 2024 (completed) -->
@@ -75,20 +93,24 @@ layout: single
 <p style="margin: 0 0 0.35em;"><strong>Requirements:</strong></p>
 
 - *In-engine secondary motion to reduce animator load:* Integrated Kawaii Physics and tuned parameters for hair and cloth.
-  ![Secondary motion compilation](/assets/images/animation/CRUE/crue_secondaryCollage.gif)
 - *Per-shot secondary-motion art direction:* Baked real-time Kawaii Physics onto animation clips and reverse-solved onto a UE Control Rig so animators could edit curves directly.
+  <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
+    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+      <a href="/assets/images/animation/CRUE/crue_secondaryCollage.gif">
+        <img src="/assets/images/animation/CRUE/crue_secondaryCollage.gif" alt="Secondary motion compilation" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block; margin: 0 auto;">
+      </a>
+      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Various samples of secondary motion from the final video.</figcaption>
+    </figure>
+  </div>
 
 **Challenges & Solutions:**
 
 - *UE vs Maya animation experiments:* The team required early checkpoints done in Maya, but I was able to complete animation tweening, review revisions, and polish of my shots entirely inside Unreal Engine 5.2's sequencer.
-<div style="display: flex; justify-content: center; margin: 8px 0 16px;">
-  <figure style="margin: 0; max-width: 100%; text-align: center;">
-    <a href="/assets/images/animation/CRUE/crue_finalshot.gif">
-      <img src="/assets/images/animation/CRUE/crue_finalshot.gif" alt="Video outro shot - animted 50% in Unreal Engine" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
-    </a>
-    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">My assigned animated shot. Early blockin done in Maya, but all tweening and polish done inside Unreal Engine to test capabilities for animators.</figcaption>
-  </figure>
-</div>
+
+{% include video id="OO69zMPYx_4" provider="youtube" %}
+<p style="font-size: 0.8em; color: #aaa; margin: 4px 0 16px; text-align: center;">Short sample of the finished video, including credits.</p>
+
+---
 
 <!--
 ### 3D / 2D Mobile — (*Puzzle Panic!*)
@@ -99,24 +121,88 @@ layout: single
 -->
 ## Personal Projects
 
-### Zeal Rig (*R&D*)
+### Zeal Rig (R&D)
 {: style="margin-bottom: 0;"}
-<p style="margin-top: 0; margin-bottom: 16px;"><em>Details coming soon.</em></p>
-
-### UE5 Universal Biped Control Rig (*R&D*)
-{: style="margin-bottom: 0;"}
-<p style="margin-top: 0; margin-bottom: 16px;"><em>Personal R&amp;D ・ <a href="https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig">UE5 Universal Biped Control Rig Github</a> ・ (2024)</em></p>
-
+<p style="margin-top: 0; margin-bottom: 16px;"><em>Personal R&amp;D (2024 - Ongoing)</em></p>
+<!-- TODO: Replace this placeholder header GIF with a better Zeal Rig hero visual. -->
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
-  <figure style="margin: 0; max-width: 100%; text-align: center;">
-    <a href="/assets/images/rigging/ue5biped/multirigs2.gif">
-      <img src="/assets/images/rigging/ue5biped/multirigs2.gif" alt="Universal Biped Control Rig demonstrated on multiple characters" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
+  <figure style="display: flex; flex-direction: column; width: 100%; max-width: 100%; margin: 0;">
+    <!-- padding-bottom is relative to the frame width, not the GIF height. This GIF is 84.8% as tall as it is wide, so 75% shows about 88% of its height; use about 63.6% to show 75% of the GIF. -->
+    <a href="/assets/images/rigging/autorigger/makerig_optim.gif" style="position: relative; display: block; width: 100%; height: 0; padding-bottom: 55%; overflow: hidden;">
+      <img src="/assets/images/rigging/autorigger/makerig_optim.gif" alt="Zeal Rig script building a full character rig" style="position: absolute; top: 0; left: 0; width: 100%; height: auto; display: block;">
     </a>
-    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">The same control-rig setup adapted to multiple biped characters.</figcaption>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Rig fully created via script.</figcaption>
   </figure>
 </div>
 
-<p style="margin: 0 0 0.35em;"><strong>Goal:</strong> Extend Unreal Engine 5.3's Mannequin Control Rig to support arbitrary biped skeletons without requiring Epic's bone names or orientations, with customizable procedural FK and finger controls.</p>
+<div style="display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap; margin: 0 0 12px;">
+  <div style="flex: 1 1 320px; min-width: 0;">
+    <p style="margin: 0;"><strong>Goals:</strong> Build a full biped character rig from scratch, without third-party auto-riggers or existing frameworks.
+      <br>Complete skin-weight painting.
+      <br>Use morph targets for deformation support.</p>
+    <p style="margin: 8px 0 0;"><strong>Tools:</strong> Autodesk Maya, Python</p>
+  </div>
+  <figure style="display: flex; flex: 0 1 280px; flex-direction: column; min-width: 0; max-width: 100%; margin: 0;">
+    <a href="/assets/images/rigging/autorigger/elbow_corrective.png" style="display: block;">
+      <img src="/assets/images/rigging/autorigger/elbow_corrective.png" alt="Elbow deformation comparison using a corrective morph target" style="max-width: 100%; max-height: 240px; width: auto; height: auto; display: block; margin: 0 auto;">
+    </a>
+    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">Example: Corrective morph target for improved elbow deformation.</figcaption>
+  </figure>
+</div>
+
+**Challenges &amp; Solutions:**
+- *Script-rebuildable modular rig:* Prototyped each body region manually first, documented the node graph, and reconstructed it via scripted functions. Caught hierarchy, naming, and connection bugs early after each module rather than waiting until the full skeleton was wired.
+- *Gimbal Avoidance:* Added a secondary rotation control to major controls to provide a solution to gimbal locks.
+- *IK/FK switch access:* Linked limb IK/FK attributes from a hidden shape node to all major controls down each limb so animators don't have to hunt for switch handles.
+- *Bendy limbs:* Used a ribbon setup to drive the position and rotation of twist bones.
+- *Space switching:* Provided local and global space switching across both FK and IK controls rather than hardcoding a single reference frame.
+- *Foot rolls:* Used locators at the edges of the foot as pivot points in nested rotational groups to roll the foot around its edges.
+
+<div style="display: flex; gap: 12px; align-items: flex-start; margin: 8px 0 16px;">
+  <figure style="display: flex; flex: 1 1 0; flex-direction: column; min-width: 0; margin: 0;">
+    <a href="/assets/images/rigging/autorigger/spine_smaller_optim.gif">
+      <img src="/assets/images/rigging/autorigger/spine_smaller_optim.gif" alt="Zeal Rig spine setup demonstration" style="width: 100%; height: 240px; object-fit: contain; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">IKFK Spine controls and movement.</figcaption>
+  </figure>
+  <figure style="display: flex; flex: 1 1 0; flex-direction: column; min-width: 0; margin: 0;">
+    <a href="/assets/images/rigging/autorigger/armribbons_optim.gif">
+      <img src="/assets/images/rigging/autorigger/armribbons_optim.gif" alt="Ribbon-driven arm deformation in the Zeal Rig" style="width: 100%; height: 240px; object-fit: contain; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Ribbon-driven arm bend and twist deformation.</figcaption>
+  </figure>
+</div>
+<div style="display: flex; gap: 12px; align-items: flex-start; margin: 8px 0 16px;">
+  <figure style="display: flex; flex: 1 1 0; flex-direction: column; min-width: 0; margin: 0;">
+    <a href="/assets/images/rigging/autorigger/spaces_optim.gif">
+      <img src="/assets/images/rigging/autorigger/spaces_optim.gif" alt="Local and global space switching on Zeal Rig controls" style="width: 100%; height: 240px; object-fit: contain; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Local and Global space controls for all limbs, both IK and FK.</figcaption>
+  </figure>
+  <figure style="display: flex; flex: 1 1 0; flex-direction: column; min-width: 0; margin: 0;">
+    <a href="/assets/images/rigging/autorigger/footrolls_optim.gif">
+      <img src="/assets/images/rigging/autorigger/footrolls_optim.gif" alt="Nested foot-roll pivots on the Zeal Rig" style="width: 100%; height: 240px; object-fit: contain; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Foot roll controls</figcaption>
+  </figure>
+</div>
+---
+
+### UE5 Universal Biped Control Rig (*R&D*)
+{: style="margin-bottom: 0;"}
+<p style="margin-top: 0; margin-bottom: 16px;"><em>Personal R&amp;D — <a href="https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig">UE5 Universal Biped Control Rig</a></em>
+    <br>Model provided by <a href="https://www.patreon.com/rafaknight/posts/shantae-3d-model-14330557">Rafaknight</a>.</p>
+
+<div style="display: flex; justify-content: center; margin: 8px 0 16px;">
+  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+    <a href="/assets/images/rigging/ue5biped/multirigs2.gif">
+      <img src="/assets/images/rigging/ue5biped/multirigs2.gif" alt="Universal Biped Control Rig demonstrated on multiple characters" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block; margin: 0 auto;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">The same control-rig setup adapted to multiple biped characters.</figcaption>
+  </figure>
+</div>
+
+<p style="margin: 0 0 0.35em;"><strong>Goals:</strong> Extend Unreal Engine 5.3's Mannequin Control Rig to support arbitrary biped skeletons without requiring Epic's bone names or orientations, with customizable procedural FK and finger controls.</p>
 <p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Unreal Engine 5.3 (Control Rig), Blender</p>
 
 **Challenges &amp; Solutions:**
@@ -154,4 +240,5 @@ layout: single
   </figure>
 </div>
 
-{% include video id="bK93pMGEgvk" provider="youtube" %}
+{% include video id="j5wfEzVewhI" provider="youtube" %}
+<p style="font-size: 0.8em; color: #aaa; margin: 4px 0 16px; text-align: center;">Setup tutorial for the UE5 Universal Biped Control Rig.</p>
