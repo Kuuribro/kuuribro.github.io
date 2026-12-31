@@ -48,15 +48,15 @@ layout: single
   </figure>
 </div>
 <div style="display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin: 8px 0 12px;">
-  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+  <figure style="display: flex; flex: 2 1 300px; flex-direction: column; min-width: 0; max-width: 100%; margin: 0;">
     <a href="/assets/images/rigging/jenny/anyrig_copiedSpine.png">
-      <img src="/assets/images/rigging/jenny/anyrig_copiedSpine.png" alt="Rigify and Epic skeleton mapping" style="height: 260px; width: auto; max-width: 100%; object-fit: contain; display: block;">
+      <img src="/assets/images/rigging/jenny/anyrig_copiedSpine.png" alt="Rigify and Epic skeleton mapping" style="height: 300px; width: 100%; max-width: 100%; object-fit: contain; display: block;">
     </a>
     <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">The X oriented bones (right) are copied into the Rigify Deform hierarchy by direct parenting. Then "Copy Rotation" from those to the skinned rig.</figcaption>
   </figure>
-  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+  <figure style="display: flex; flex: 1 1 150px; flex-direction: column; min-width: 0; max-width: 100%; margin: 0;">
     <a href="/assets/images/rigging/jenny/anyRig_panel.png">
-      <img src="/assets/images/rigging/jenny/anyRig_panel.png" alt="Custom link/delink tool UI tab" style="height: 260px; width: auto; max-width: 100%; object-fit: contain; display: block;">
+      <img src="/assets/images/rigging/jenny/anyRig_panel.png" alt="Custom link/delink tool UI tab" style="height: 300px; width: 100%; max-width: 100%; object-fit: contain; display: block;">
     </a>
     <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Tool UI. Filtering, Disable Stretch and Delete All Dummies are available as options.</figcaption>
   </figure>
