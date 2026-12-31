@@ -68,7 +68,14 @@ layout: single
 {: style="margin-bottom: 0;"}
 <p style="margin-top: 0; margin-bottom: 16px;"><em>Coyote 3DCG Studio ・ <a href="https://crdg.jp/en/games/cg/coyote3d/">Home Page</a> ・ (2024)</em></p>
 
-{% include video id="OO69zMPYx_4" provider="youtube" %}
+<div style="display: flex; justify-content: center; margin: 8px 0 16px;">
+  <figure style="margin: 0; max-width: 100%; text-align: center;">
+    <a href="/assets/images/animation/CRUE/crue_finalshot.gif">
+      <img src="/assets/images/animation/CRUE/crue_finalshot.gif" alt="Video outro shot - animated 50% in Unreal Engine" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block; margin: 0 auto;">
+    </a>
+    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">My assigned animated shot. Early blockin done in Maya, but all tweening and polish done inside Unreal Engine to test capabilities for animators.</figcaption>
+  </figure>
+</div>
 
 <p style="margin: 0 0 0.35em;"><strong>Genre / Platform:</strong> Promotional CG video / Unreal Engine showcase</p>
 <!-- - **Period / Status:** 2024 (completed) -->
@@ -79,20 +86,22 @@ layout: single
 <p style="margin: 0 0 0.35em;"><strong>Requirements:</strong></p>
 
 - *In-engine secondary motion to reduce animator load:* Integrated Kawaii Physics and tuned parameters for hair and cloth.
-  ![Secondary motion compilation](/assets/images/animation/CRUE/crue_secondaryCollage.gif)
 - *Per-shot secondary-motion art direction:* Baked real-time Kawaii Physics onto animation clips and reverse-solved onto a UE Control Rig so animators could edit curves directly.
+  <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
+    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+      <a href="/assets/images/animation/CRUE/crue_secondaryCollage.gif">
+        <img src="/assets/images/animation/CRUE/crue_secondaryCollage.gif" alt="Secondary motion compilation" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block; margin: 0 auto;">
+      </a>
+      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Various samples of secondary motion from the final video.</figcaption>
+    </figure>
+  </div>
 
 **Challenges & Solutions:**
 
 - *UE vs Maya animation experiments:* The team required early checkpoints done in Maya, but I was able to complete animation tweening, review revisions, and polish of my shots entirely inside Unreal Engine 5.2's sequencer.
-<div style="display: flex; justify-content: center; margin: 8px 0 16px;">
-  <figure style="margin: 0; max-width: 100%; text-align: center;">
-    <a href="/assets/images/animation/CRUE/crue_finalshot.gif">
-      <img src="/assets/images/animation/CRUE/crue_finalshot.gif" alt="Video outro shot - animted 50% in Unreal Engine" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
-    </a>
-    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px;">My assigned animated shot. Early blockin done in Maya, but all tweening and polish done inside Unreal Engine to test capabilities for animators.</figcaption>
-  </figure>
-</div>
+
+{% include video id="OO69zMPYx_4" provider="youtube" %}
+<p style="font-size: 0.8em; color: #aaa; margin: 4px 0 16px; text-align: center;">Short sample of the finished video, including credits.</p>
 
 ---
 
@@ -112,7 +121,10 @@ layout: single
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
   <figure style="display: flex; flex-direction: column; width: 100%; max-width: 100%; margin: 0;">
     <a href="/assets/images/rigging/autorigger/makerig_optim.gif" style="display: block;">
-      <img src="/assets/images/rigging/autorigger/makerig_optim.gif" alt="Zeal Rig script building a full character rig" style="width: 100%; max-width: 100%; height: auto; display: block;">
+      <!-- Adjust padding-bottom to change the crop: a larger percentage shows more of the GIF; a smaller percentage crops more from the bottom. -->
+      <div style="position: relative; width: 100%; padding-bottom: 76.9%; overflow: hidden;">
+        <img src="/assets/images/rigging/autorigger/makerig_optim.gif" alt="Zeal Rig script building a full character rig" style="position: absolute; top: 0; left: 0; width: 100%; height: auto; display: block;">
+      </div>
     </a>
     <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Rig fully created via script.</figcaption>
   </figure>
