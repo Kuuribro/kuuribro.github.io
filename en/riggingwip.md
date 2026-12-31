@@ -127,49 +127,44 @@ layout: single
 <p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Autodesk Maya, Python</p>
 
 - *Script-rebuildable modular rig:* Prototyped each body region manually first, documented the node graph, and reconstructed it via scripted functions.
-  <div style="display: flex; gap: 12px; align-items: flex-start; justify-content: center; flex-wrap: wrap; margin: 8px 0 16px;">
-    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
-      <a href="/assets/images/rigging/autorigger/spine_smaller_optim.gif">
-        <img src="/assets/images/rigging/autorigger/spine_smaller_optim.gif" alt="Zeal Rig spine setup demonstration" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
-      </a>
-      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Spine rig setup and movement.</figcaption>
-    </figure>
-  </div>
 - *Gimbal mitigation &amp; clean limb ergonomics:* Added secondary gimbal-offset controls on major controls, ribbon-driven bendy/twist limbs, and nested locator-pivot foot-roll hierarchies.
 
 **Challenges &amp; Solutions:**
 - *Script-rebuildable modular rig:* Prototyped each body region manually first, documented the node graph, and reconstructed it via scripted functions. Caught hierarchy, naming, and connection bugs early after each module rather than waiting until the full skeleton was wired.
 - *Anti-gimbal controls:* Added a secondary rotation control to major controls to provide a solution to gimbal locks.
 - *IK/FK switch access:* Linked limb IK/FK attributes from a hidden shape node to all major controls down each limb so animators don't have to hunt for switch handles.
-- <div style="display: inline-flex; width: 100%; gap: 16px; align-items: flex-start; flex-wrap: wrap; vertical-align: top; margin: 8px 0 16px;">
-    <div style="flex: 1 1 240px; min-width: 0;">
-      <em>Bendy limbs:</em> Used a ribbon setup to drive the position and rotation of twist bones.
-    </div>
-    <figure style="display: flex; flex: 0 1 240px; flex-direction: column; max-width: 100%; margin: 0;">
-      <a href="/assets/images/rigging/autorigger/armribbons_optim.gif" style="display: block;">
-        <img src="/assets/images/rigging/autorigger/armribbons_optim.gif" alt="Ribbon-driven arm deformation in the Zeal Rig" style="max-width: 100%; max-height: 240px; width: auto; height: auto; display: block; margin: 0 auto;">
-      </a>
-      <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">Ribbon-driven arm bend and twist deformation.</figcaption>
-    </figure>
-  </div>
+- *Bendy limbs:* Used a ribbon setup to drive the position and rotation of twist bones.
 - *Space switching:* Allowed local and global space switching across both FK and IK controls rather than hardcoding a single reference frame.
-  <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
-    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
-      <a href="/assets/images/rigging/autorigger/spaces_optim.gif">
-        <img src="/assets/images/rigging/autorigger/spaces_optim.gif" alt="Local and global space switching on Zeal Rig controls" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
-      </a>
-      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Switching control spaces between local and global references.</figcaption>
-    </figure>
-  </div>
 - *Foot rolls:* Used locators at the edges of the foot as pivot points in nested rotational groups to roll the foot around its edges.
-  <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
-    <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
-      <a href="/assets/images/rigging/autorigger/footrolls_optim.gif">
-        <img src="/assets/images/rigging/autorigger/footrolls_optim.gif" alt="Nested foot-roll pivots on the Zeal Rig" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
-      </a>
-      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Foot roll controls pivoting around the foot edges.</figcaption>
-    </figure>
-  </div>
+
+<div style="display: flex; gap: 12px; align-items: flex-start; margin: 8px 0 16px;">
+  <figure style="display: flex; flex: 1 1 0; flex-direction: column; min-width: 0; margin: 0;">
+    <a href="/assets/images/rigging/autorigger/spine_smaller_optim.gif">
+      <img src="/assets/images/rigging/autorigger/spine_smaller_optim.gif" alt="Zeal Rig spine setup demonstration" style="width: 100%; height: 240px; object-fit: contain; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Spine rig setup and movement.</figcaption>
+  </figure>
+  <figure style="display: flex; flex: 1 1 0; flex-direction: column; min-width: 0; margin: 0;">
+    <a href="/assets/images/rigging/autorigger/armribbons_optim.gif">
+      <img src="/assets/images/rigging/autorigger/armribbons_optim.gif" alt="Ribbon-driven arm deformation in the Zeal Rig" style="width: 100%; height: 240px; object-fit: contain; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Ribbon-driven arm bend and twist deformation.</figcaption>
+  </figure>
+</div>
+<div style="display: flex; gap: 12px; align-items: flex-start; margin: 8px 0 16px;">
+  <figure style="display: flex; flex: 1 1 0; flex-direction: column; min-width: 0; margin: 0;">
+    <a href="/assets/images/rigging/autorigger/spaces_optim.gif">
+      <img src="/assets/images/rigging/autorigger/spaces_optim.gif" alt="Local and global space switching on Zeal Rig controls" style="width: 100%; height: 240px; object-fit: contain; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Switching control spaces between local and global references.</figcaption>
+  </figure>
+  <figure style="display: flex; flex: 1 1 0; flex-direction: column; min-width: 0; margin: 0;">
+    <a href="/assets/images/rigging/autorigger/footrolls_optim.gif">
+      <img src="/assets/images/rigging/autorigger/footrolls_optim.gif" alt="Nested foot-roll pivots on the Zeal Rig" style="width: 100%; height: 240px; object-fit: contain; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Foot roll controls pivoting around the foot edges.</figcaption>
+  </figure>
+</div>
 
 ---
 
