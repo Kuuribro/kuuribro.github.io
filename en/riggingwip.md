@@ -114,19 +114,25 @@ layout: single
   </figure>
 </div>
 
-<p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Full biped character rig built from scratch with zero third-party auto-riggers or existing rigging frameworks.</p>
-<p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Full skin weight painting, with extra deformation support done via morph-targets.</p>
+<div style="display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap; margin: 0 0 12px;">
+  <p style="flex: 1 1 320px; min-width: 0; margin: 0;"><strong>Goals:</strong> Build a full biped character rig from scratch, without third-party auto-riggers or existing frameworks.
+    <br>Complete the skin-weight painting.
+    <br>Use morph targets for helper deformations.</p>
+  <figure style="display: flex; flex: 0 1 280px; flex-direction: column; min-width: 0; max-width: 100%; margin: 0;">
+    <a href="/assets/images/rigging/autorigger/elbow_corrective.png" style="display: block;">
+      <img src="/assets/images/rigging/autorigger/elbow_corrective.png" alt="Elbow deformation comparison using a corrective morph target" style="max-width: 100%; max-height: 240px; width: auto; height: auto; display: block; margin: 0 auto;">
+    </a>
+    <figcaption style="font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center;">Elbow corrective morph target for improved deformation.</figcaption>
+  </figure>
+</div>
 <p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Autodesk Maya, Python</p>
-
-- *Script-rebuildable modular rig:* Prototyped each body region manually first, documented the node graph, and reconstructed it via scripted functions.
-- *Gimbal mitigation &amp; clean limb ergonomics:* Added secondary gimbal-offset controls on major controls, ribbon-driven bendy/twist limbs, and nested locator-pivot foot-roll hierarchies.
 
 **Challenges &amp; Solutions:**
 - *Script-rebuildable modular rig:* Prototyped each body region manually first, documented the node graph, and reconstructed it via scripted functions. Caught hierarchy, naming, and connection bugs early after each module rather than waiting until the full skeleton was wired.
-- *Anti-gimbal controls:* Added a secondary rotation control to major controls to provide a solution to gimbal locks.
+- *Gimbal Avoidance:* Added a secondary rotation control to major controls to provide a solution to gimbal locks.
 - *IK/FK switch access:* Linked limb IK/FK attributes from a hidden shape node to all major controls down each limb so animators don't have to hunt for switch handles.
 - *Bendy limbs:* Used a ribbon setup to drive the position and rotation of twist bones.
-- *Space switching:* Allowed local and global space switching across both FK and IK controls rather than hardcoding a single reference frame.
+- *Space switching:* Provided local and global space switching across both FK and IK controls rather than hardcoding a single reference frame.
 - *Foot rolls:* Used locators at the edges of the foot as pivot points in nested rotational groups to roll the foot around its edges.
 
 <div style="display: flex; gap: 12px; align-items: flex-start; margin: 8px 0 16px;">
@@ -157,15 +163,6 @@ layout: single
     <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Foot roll controls pivoting around the foot edges.</figcaption>
   </figure>
 </div>
-<div style="display: flex; justify-content: center; margin: 8px 0 16px;">
-  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
-    <a href="/assets/images/rigging/autorigger/elbow_corrective.png">
-      <img src="/assets/images/rigging/autorigger/elbow_corrective.png" alt="Elbow deformation comparison using a corrective morph target" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
-    </a>
-    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Elbow corrective morph target for improved deformation.</figcaption>
-  </figure>
-</div>
-
 ---
 
 ### UE5 Universal Biped Control Rig (*R&D*)
@@ -182,7 +179,7 @@ layout: single
   </figure>
 </div>
 
-<p style="margin: 0 0 0.35em;"><strong>Goal:</strong> Extend Unreal Engine 5.3's Mannequin Control Rig to support arbitrary biped skeletons without requiring Epic's bone names or orientations, with customizable procedural FK and finger controls.</p>
+<p style="margin: 0 0 0.35em;"><strong>Goals:</strong> Extend Unreal Engine 5.3's Mannequin Control Rig to support arbitrary biped skeletons without requiring Epic's bone names or orientations, with customizable procedural FK and finger controls.</p>
 <p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Unreal Engine 5.3 (Control Rig), Blender</p>
 
 **Challenges &amp; Solutions:**
