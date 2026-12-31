@@ -120,11 +120,9 @@ layout: single
 <!-- TODO: Replace this placeholder header GIF with a better Zeal Rig hero visual. -->
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
   <figure style="display: flex; flex-direction: column; width: 100%; max-width: 100%; margin: 0;">
-    <a href="/assets/images/rigging/autorigger/makerig_optim.gif" style="display: block;">
-      <!-- Adjust padding-bottom to change the crop: a larger percentage shows more of the GIF; a smaller percentage crops more from the bottom. -->
-      <div style="position: relative; width: 100%; padding-bottom: 76.9%; overflow: hidden;">
-        <img src="/assets/images/rigging/autorigger/makerig_optim.gif" alt="Zeal Rig script building a full character rig" style="position: absolute; top: 0; left: 0; width: 100%; height: auto; display: block;">
-      </div>
+    <!-- Adjust padding-bottom to change the crop: a larger percentage shows more of the GIF; a smaller percentage crops more from the bottom. -->
+    <a href="/assets/images/rigging/autorigger/makerig_optim.gif" style="position: relative; display: block; width: 100%; height: 0; padding-bottom: 75%; overflow: hidden;">
+      <img src="/assets/images/rigging/autorigger/makerig_optim.gif" alt="Zeal Rig script building a full character rig" style="position: absolute; top: 0; left: 0; width: 100%; height: auto; display: block;">
     </a>
     <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Rig fully created via script.</figcaption>
   </figure>
