@@ -116,14 +116,6 @@ layout: single
 
 <p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Full biped character rig built from scratch with zero third-party auto-riggers or existing rigging frameworks.</p>
 <p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Full skin weight painting, with extra deformation support done via morph-targets.</p>
-<div style="display: flex; justify-content: center; margin: 8px 0 16px;">
-  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
-    <a href="/assets/images/rigging/autorigger/elbow_corrective.png">
-      <img src="/assets/images/rigging/autorigger/elbow_corrective.png" alt="Elbow deformation comparison using a corrective morph target" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
-    </a>
-    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Elbow corrective morph target for improved deformation.</figcaption>
-  </figure>
-</div>
 <p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Autodesk Maya, Python</p>
 
 - *Script-rebuildable modular rig:* Prototyped each body region manually first, documented the node graph, and reconstructed it via scripted functions.
@@ -163,6 +155,14 @@ layout: single
       <img src="/assets/images/rigging/autorigger/footrolls_optim.gif" alt="Nested foot-roll pivots on the Zeal Rig" style="width: 100%; height: 240px; object-fit: contain; display: block;">
     </a>
     <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Foot roll controls pivoting around the foot edges.</figcaption>
+  </figure>
+</div>
+<div style="display: flex; justify-content: center; margin: 8px 0 16px;">
+  <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
+    <a href="/assets/images/rigging/autorigger/elbow_corrective.png">
+      <img src="/assets/images/rigging/autorigger/elbow_corrective.png" alt="Elbow deformation comparison using a corrective morph target" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block;">
+    </a>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">Elbow corrective morph target for improved deformation.</figcaption>
   </figure>
 </div>
 
