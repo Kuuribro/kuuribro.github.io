@@ -19,9 +19,9 @@ layout: single
   </figure>
 </div>
 
-<p style="margin: 0 0 0.35em;"><strong>ジャンル／プラットフォーム：</strong> サバイバルホラー／PC &amp; Steam Deck</p>
+<p style="margin: 0 0 0.35em;"><strong>ジャンル／プラットフォーム：</strong> サバイバルホラー／PC & Steam Deck</p>
 <p style="margin: 0 0 0.35em;"><strong>仕様：</strong> キャラクターの本番運用に耐えるリギング、スキンウェイトペイント、エンジン内セットアップ、フェイシャルキャプチャ、モーキャプのブラッシュアップ、揺れ物に対応し、今後のメンバーが有償アドオンを必要としない構成しました。</p>
-<p style="margin: 0 0 0.35em;"><strong>役割：</strong> テクニカルアーティスト（コラボレーター）・ リギング &amp; モーション</p>
+<p style="margin: 0 0 0.35em;"><strong>役割：</strong> テクニカルアーティスト（コラボレーター）・ リギング & モーション</p>
 <p style="margin: 0 0 0.35em;"><strong>チーム：</strong> デザイナー／プロダクトオーナー＋外部・協力メンバー</p>
 <p style="margin: 0 0 0.35em;"><strong>使用ツール：</strong> Blender（Rigify, FaceIt）、Unreal Engine 5.6、Kawaii Physics、Live Link Face</p>
 <p style="margin: 0 0 0.35em;"><strong>要件：</strong></p>
@@ -57,7 +57,7 @@ layout: single
     <a href="/assets/images/rigging/jenny/anyrig_copiedSpine.png">
       <img src="/assets/images/rigging/jenny/anyrig_copiedSpine.png" alt="RigifyとEpicスケルトンの対応付け" style="height: 300px; width: 100%; max-width: 100%; object-fit: contain; display: block;">
     </a>
-    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">X軸方向を向いたボーン（メッシュ内部の脊椎）を、直接ペアレント化でRigifyの変形ボーン階層へコピーして、その後、スキニング用リグ側から「回転コピー」コンストレイントを設定しています。</figcaption>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">X軸方向を向いたボーン（メッシュ内部の背骨）を、直接ペアレント化でRigifyの変形ボーン階層へコピーして、その後、スキニング用リグ側から「回転コピー」コンストレイントを設定しています。</figcaption>
   </figure>
   <figure style="display: flex; flex: 1 1 150px; flex-direction: column; min-width: 0; max-width: 100%; margin: 0;">
     <a href="/assets/images/rigging/jenny/anyRig_panel.png" style="display: flex; justify-content: center;">
@@ -84,20 +84,20 @@ layout: single
 
 <p style="margin: 0 0 0.35em;"><strong>ジャンル／プラットフォーム：</strong> プロモーションCG映像／Unreal Engineのショーケース</p>
 <!-- - **Period / Status:** 2024 (completed) -->
-<p style="margin: 0 0 0.35em;"><strong>仕様：</strong> Unreal Engineでのセカンダリモーションセットアップ＋プロモーション映像用のアニメーションショット2本。制作スタジオのUnreal Engine対応力を見込み客へ訴求する内容。</p>
-<p style="margin: 0 0 0.35em;"><strong>役割：</strong> リギングサポート、R&amp;D、モーションデザイナー</p>
+<p style="margin: 0 0 0.35em;"><strong>仕様：</strong> Unreal Engineでの揺れ物セットアップ＋プロモーション映像用のアニメーションショット2本を担当しました。制作スタジオのUnreal Engine対応力を、見込み客へ訴求する内容です。</p>
+<p style="margin: 0 0 0.35em;"><strong>役割：</strong> リギングサポート、R&D、モーションデザイナー</p>
 <p style="margin: 0 0 0.35em;"><strong>チーム：</strong> 計21名（クリエイティブ19名、制作スタッフ2名）</p>
 <p style="margin: 0 0 0.35em;"><strong>使用ツール：</strong> Autodesk Maya、Unreal Engine 5.2（コントロールリグ、Kawaii Physics）</p>
 <p style="margin: 0 0 0.35em;"><strong>要件：</strong></p>
 
-- *アニメーターの負荷を下げるエンジン内セカンダリモーション：* Kawaii Physicsを組み込み、髪と布のパラメータを調整。
-- *ショットごとのセカンダリモーションの方向性：* リアルタイムのKawaii Physicsをアニメーションクリップにベイクし、Unreal Engineのコントロールリグへ逆算して、アニメーターがカーブを直接編集できるようにしました。
+- *アニメーターの負荷を下げるエンジン内に揺れ物：* Kawaii Physicsを組み込み、髪と布のパラメータを調整しました。
+- *ショットごとの揺れ物の方向性：* リアルタイムのKawaii Physicsをアニメーションクリップにベイクし、Unreal Engineのコントロールリグへ逆算して、アニメーターがカーブを直接編集できるようにしました。
   <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
     <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
       <a href="/assets/images/animation/CRUE/crue_secondaryCollage.gif">
         <img src="/assets/images/animation/CRUE/crue_secondaryCollage.gif" alt="セカンダリモーションのサンプル集" style="max-width: 100%; max-height: 360px; width: auto; height: auto; display: block; margin: 0 auto;">
       </a>
-      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">完成映像から、セカンダリモーションのサンプルを抜粋。</figcaption>
+      <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">完成映像から、揺れ物のサンプルを抜粋した。</figcaption>
     </figure>
   </div>
 
@@ -121,7 +121,7 @@ layout: single
 
 ### Zeal リッグ (R&D)
 {: style="margin-bottom: 0;"}
-<p style="margin-top: 0; margin-bottom: 16px;"><em>個人制作・R&amp;D ・ (2024 - 継続中)</em></p>
+<p style="margin-top: 0; margin-bottom: 16px;"><em>個人制作・R&D ・ (2024 - 継続中)</em></p>
 <!-- TODO: Replace this placeholder header GIF with a better Zeal Rig hero visual. -->
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
   <figure style="display: flex; flex-direction: column; width: 100%; max-width: 100%; margin: 0;">
@@ -136,7 +136,7 @@ layout: single
 <div style="display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap; margin: 0 0 12px;">
   <div style="flex: 1 1 320px; min-width: 0;">
     <p style="margin: 0;"><strong>目標：</strong> 既存のフレームワークや外部の自動リグツールを使わず、二足キャラクターのリグを一から構築する。
-      <br>スキンウェイトのペイントを完了させる。
+      <br>スキンウェイトのペイントを完了する。
       <br>変形補助にモーフターゲットを用いる。</p>
     <p style="margin: 8px 0 0;"><strong>使用ツール：</strong> Autodesk Maya、Python</p>
   </div>
@@ -149,25 +149,25 @@ layout: single
 </div>
 
 **課題と対応：**
-- *スクリプトで再構築できるモジュール式リグ：* まず各部位を手作業で試作し、ノードグラフを文書化したうえで、スクリプト関数として再構築。骨格を最後まで組み終えてからではなく、モジュールごとに階層・命名・接続の不具合を早めに検出しました。
+- *スクリプトで再構築できるモジュール式リグ：* まず各部位を手作業で試作し、ノードグラフをノートしたうえで、スクリプト関数として再構築しました。骨格を最後まで組み終えてからではなく、モジュールごとに階層・命名・接続の不具合を早めに検出しました。
 - *ジンバル回避：* 主要なコントロールに補助の回転コントロールを追加し、ジンバルロックを回避できるようにしました。
 - *IK/FK切り替えへのアクセス：* 四肢のIK/FK属性を非表示のシェイプノードから各主要コントロールへリンクし、アニメーターが切り替えハンドルを探し回らずに済むようにしました。
-- *ベンディリム：* リボン構成でツイストボーンの位置と回転を制御。
+- *ベンディ四肢 ：* リボン構成でツイストボーンの位置と回転を制御。
 - *スペース切り替え：* 単一の基準フレームに固定せず、FK・IKの両コントロールでローカル／グローバルスペースの切り替えを実装。
-- *フットロール：* 足の縁に配置したロケーターをピボットとし、回転グループを入れ子にして足の縁を中心に回転できるようにしました。
+- *足ロール：* 足の縁に配置したロケーターをピボットとし、回転グループをペアレントにして足の縁を中心に回転できるようにしました。
 
 <div style="display: flex; gap: 12px; align-items: flex-start; margin: 8px 0 16px;">
   <figure style="display: flex; flex: 1 1 0; flex-direction: column; min-width: 0; margin: 0;">
     <a href="/assets/images/rigging/autorigger/spine_smaller_optim.gif">
-      <img src="/assets/images/rigging/autorigger/spine_smaller_optim.gif" alt="Zeal Rigの脊椎セットアップのデモ" style="width: 100%; height: 240px; object-fit: contain; display: block;">
+      <img src="/assets/images/rigging/autorigger/spine_smaller_optim.gif" alt="Zeal Rigの背骨セットアップのデモ" style="width: 100%; height: 240px; object-fit: contain; display: block;">
     </a>
-    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">IK/FK脊椎コントロールと動作。</figcaption>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">FKIKハイブリッド背骨コントロールと動作。</figcaption>
   </figure>
   <figure style="display: flex; flex: 1 1 0; flex-direction: column; min-width: 0; margin: 0;">
     <a href="/assets/images/rigging/autorigger/armribbons_optim.gif">
       <img src="/assets/images/rigging/autorigger/armribbons_optim.gif" alt="Zeal Rigにおけるリボン駆動の腕の変形" style="width: 100%; height: 240px; object-fit: contain; display: block;">
     </a>
-    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">リボン駆動による腕の曲げ・ひねり変形。</figcaption>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">リボンによる腕の曲げ・ひねり変形。</figcaption>
   </figure>
 </div>
 <div style="display: flex; gap: 12px; align-items: flex-start; margin: 8px 0 16px;">
@@ -181,15 +181,15 @@ layout: single
     <a href="/assets/images/rigging/autorigger/footrolls_optim.gif">
       <img src="/assets/images/rigging/autorigger/footrolls_optim.gif" alt="Zeal Rigの入れ子式フットロールピボット" style="width: 100%; height: 240px; object-fit: contain; display: block;">
     </a>
-    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">フットロールのコントロール</figcaption>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">足ロールのコントロール</figcaption>
   </figure>
 </div>
 ---
 
 ### UE 5 ユニバーサル・バイペッド・コントロールリグ（*R&D*）
 {: style="margin-bottom: 0;"}
-<p style="margin-top: 0; margin-bottom: 16px;"><em>個人制作・R&amp;D ・ <a href="https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig">GitHubリンク</a> ・ (2024)
-    <br>モデル提供：<a href="https://www.patreon.com/rafaknight/posts/shantae-3d-model-14330557">Rafaknight</a></em></p>
+<p style="margin-top: 0; margin-bottom: 16px;"><em>個人制作・R&D ・ <a href="https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig">GitHubリンク</a> ・ (2024)
+    <br>モデル購入：<a href="https://www.patreon.com/rafaknight/posts/shantae-3d-model-14330557">Rafaknight</a></em></p>
 
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
   <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
@@ -200,12 +200,12 @@ layout: single
   </figure>
 </div>
 
-<p style="margin: 0 0 0.35em;"><strong>目標：</strong> Unreal Engine 5.3のマネキン・コントロールリグを拡張し、Epicのボーン名や向きに依存せず、任意の二足スケルトンで動作するようにする。あわせて、手続き型のFKと指コントロールをカスタマイズ可能にする。</p>
+<p style="margin: 0 0 0.35em;"><strong>目標：</strong> Unreal Engine 5.3のマネキン・コントロールリグを拡張し、Epicのボーン名や方向に依存せず、任意の二足スケルトンで動作するようにします。あわせて、手続き型のFKと指コントロールをカスタマイズ可能にする。</p>
 <p style="margin: 0 0 0.35em;"><strong>使用ツール：</strong> Unreal Engine 5.3（コントロールリグ）、Blender</p>
 
 **課題と対応：**
 - *スケルトンの命名と向き：* ハードコードされた`CR_Mannequin`の構築処理とフォワードソルブの前提を、部位ごとのボーン変数・軸変数へ置き換え、異なるスケルトン規約にも対応できるよう設定可能にしました。
-- *IK脊椎の最小ノード数制約：* カーブソルバーは4ノード以上を要求します。一時的な補助ノードで条件を満たしつつ、実際の脊椎関節は生成されたカーブへコンストレイントしています。
+- *IK背骨の最小ノード数制約：* カーブソルバーは4ノード以上を要求しました。一時的な補助ノードで条件を満たしつつ、実際の背骨関節は生成されたカーブへコンストレイントしています。
 - *手続き型コントロール：* 指の手続き型セットアップを拡張し、コントロールの形状・色・サイズを変更可能に。同様の手法を他のFKチェーンにも適用しました。
 
 <div style="display: flex; gap: 12px; align-items: flex-start; justify-content: center; flex-wrap: wrap; margin: 8px 0 16px;">
@@ -228,7 +228,7 @@ layout: single
     <a href="/assets/images/rigging/ue5biped/facial_optimized.gif">
       <img src="/assets/images/rigging/ue5biped/facial_optimized.gif" alt="UE 5コントロールリグでのフェイシャルコントロールのデモ" style="width: 100%; height: 240px; object-fit: contain; display: block;">
     </a>
-    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">フェイシャルコントロールは、UVオフセットされた目用のヘルパーボーンを生成し、顔のボーン用コントロールを作成。ブレンドシェイプのグループオブジェクトにも対応します。</figcaption>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">フェイシャルコントロールは、UVで動く目ヘルパーボーンを生成し、顔のボーン用コントロールを作成、ブレンドシェイプのグループにも対応。</figcaption>
   </figure>
   <figure style="display: flex; flex: 1 1 0; flex-direction: column; min-width: 0; margin: 0;">
     <a href="/assets/images/rigging/ue5biped/hairprocedural.gif">
@@ -239,4 +239,4 @@ layout: single
 </div>
 
 {% include video id="j5wfEzVewhI" provider="youtube" %}
-<p style="font-size: 0.8em; color: #aaa; margin: 4px 0 16px; text-align: center;">UE 5 ユニバーサル・バイペッド・コントロールリグのセットアップチュートリアル。</p>
+<p style="font-size: 0.8em; color: #aaa; margin: 4px 0 16px; text-align: center;">UE 5 ユニバーサル・バイペッド・コントロールリグのセットアップチュートリアルです。</p>
