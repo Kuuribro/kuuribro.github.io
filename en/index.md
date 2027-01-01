@@ -11,9 +11,9 @@ Technical Artist bridging animation and engineering for action, RPG, and interac
 ### Demo Reel
 {% include video id="wSSmFtcmRcw" provider="youtube" %}
 * **0:05** — Metal Gear Solid Δ *(Animation / Tools)*
-* **0:15** — [Jenny Rig](/en/rigging#jenny-rig) *(Blender Rigging, Custom Plugin, UE5 Physics & Face)*
-* **0:41** — [Zeal Rig](/en/rigging#zeal-rig) *(Maya Auto-Rigger R&D)*
-* **1:01** — [UE5 Universal Biped Control Rig](/en/rigging#ue5-universal-biped-control-rig) *(arbitrary biped skeleton + procedural controls)*
+* **0:15** — [Jenny Rig](/en/rigging#jenny-rig-penknife) *(Blender Rigging, Custom Plugin, UE5 Physics & Face)*
+* **0:41** — [Zeal Rig](/en/rigging#zeal-rig-rd) *(Maya Auto-Rigger R&D)*
+* **1:01** — [UE5 Universal Biped Control Rig](/en/rigging#ue-5-universal-biped-control-rig-rd) *(arbitrary biped skeleton + procedural controls)*
 * **1:16** — [Godot Pipeline Tools](/en/tools#glb-animation-extractor)
 
 ### About Me
