@@ -30,8 +30,8 @@ layout: single
 
 <div style="display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap; margin: 0 0 16px;">
   <ul style="flex: 1 1 280px; min-width: 0; margin: 0;">
-    <li><em>Rigs &; skinning on character models:</em> Full skin weight painting and adapted Blender's Rigify workflow to a pre-existing skeleton.</li>
-    <li><em>Secondary motion &; physics:</em> Integrated Kawaii Physics (reusing prior AAA production experience) for hair/cloth/secondary movement.</li>
+    <li><em>Rigs & skinning on character models:</em> Full skin weight painting and adapted Blender's Rigify workflow to a pre-existing skeleton.</li>
+    <li><em>Secondary motion & physics:</em> Integrated Kawaii Physics (reusing prior AAA production experience) for hair/cloth/secondary movement.</li>
     <li><em>Mocap animation cleanup:</em> Used Unreal Engine 5.6 Control Rig for in-engine motion adjustments.</li>
   </ul>
   <figure style="display: flex; flex: 0 1 160px; flex-direction: column; max-width: 100%; margin: 0;">
@@ -150,7 +150,7 @@ layout: single
   </figure>
 </div>
 
-**Challenges &; Solutions:**
+**Challenges & Solutions:**
 - *Script-rebuildable modular rig:* Prototyped each body region manually first, documented the node graph, and reconstructed it via scripted functions. Caught hierarchy, naming, and connection bugs early after each module rather than waiting until the full skeleton was wired.
 - *Gimbal Avoidance:* Added a secondary rotation control to major controls to provide a solution to gimbal locks.
 - *IK/FK switch access:* Linked limb IK/FK attributes from a hidden shape node to all major controls down each limb so animators don't have to hunt for switch handles.
@@ -205,7 +205,7 @@ layout: single
 <p style="margin: 0 0 0.35em;"><strong>Goals:</strong> Extend Unreal Engine 5.3's Mannequin Control Rig to support arbitrary biped skeletons without requiring Epic's bone names or orientations, with customizable procedural FK and finger controls.</p>
 <p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Unreal Engine 5.3 (Control Rig), Blender</p>
 
-**Challenges &; Solutions:**
+**Challenges & Solutions:**
 - *Skeleton naming and orientation:* Replaced hardcoded `CR_Mannequin` construction and Forward Solve assumptions with per-part bone and axis variables, so the rig can be configured for different skeleton conventions.
 - *IK spine minimum-node constraint:* The curve solver requires at least four nodes. Temporary helper nodes satisfy that requirement, while the actual spine joints are constrained to the resulting curve.
 - *Procedural controls:* Extended the procedural finger setup with customizable control shape, color, and size, and applied the same approach to additional FK chains.
