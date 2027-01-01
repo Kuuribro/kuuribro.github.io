@@ -8,7 +8,7 @@ layout: single
 ## Studio Works
 
 ### Jenny Rig (*Penknife*)
-{: #jenny-rig style="margin-bottom: 0;"}
+{: style="margin-bottom: 0;"}
 <p style="margin-top: 0; margin-bottom: 16px;"><em>The Goblin Workshop Ltd. ・ <a href="https://store.steampowered.com/app/4464200/Penknife/">Steam page</a> ・ (In development, release TBA)</em></p>
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
   <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
@@ -122,7 +122,7 @@ layout: single
 ## Personal Projects
 
 ### Zeal Rig (R&D)
-{: #zeal-rig style="margin-bottom: 0;"}
+{: style="margin-bottom: 0;"}
 <p style="margin-top: 0; margin-bottom: 16px;"><em>Personal R&D ・ (2024 - Ongoing)</em></p>
 <!-- TODO: Replace this placeholder header GIF with a better Zeal Rig hero visual. -->
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
@@ -189,7 +189,7 @@ layout: single
 ---
 
 ### UE 5 Universal Biped Control Rig (*R&D*)
-{: #ue5-universal-biped-control-rig style="margin-bottom: 0;"}
+{: style="margin-bottom: 0;"}
 <p style="margin-top: 0; margin-bottom: 16px;"><em>Personal R&D ・ <a href="https://github.com/Kuuribro/UE5-Uni-Biped-Control-Rig">Github Link</a> ・ (2024)
     <br>Model provided by <a href="https://www.patreon.com/rafaknight/posts/shantae-3d-model-14330557">Rafaknight</a>.</em></p>
 

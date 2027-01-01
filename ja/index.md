@@ -11,9 +11,9 @@ toc_sticky: true
 ### デモリール
 {% include video id="wSSmFtcmRcw" provider="youtube" %}
 - **0:05** — Metal Gear Solid Δ（アニメーション / ツール）
-- **0:15** — Jenny Rig / Penknife（Blenderリギング、カスタムプラグイン、UE5物理＆フェイシャル）
-- **0:41** — Zeal Rig（MayaオートリガーR&D）
-- **1:01** — UE5 Universal Biped Control Rig（任意二足スケルトン＋プロシージャル制御）
+- **0:15** — [Jenny Rig / Penknife](/ja/rigging#jenny-リッグ-penknife) *(Blenderリギング、カスタムプラグイン、UE5物理＆フェイシャル)*
+- **0:41** — [Zeal Rig](/ja/rigging#zeal-リッグ-rd) *(MayaオートリガーR&D)*
+- **1:01** — [UE5 Universal Biped Control Rig](/ja/rigging#ue-5-ユニバーサルバイペッドコントロールリグrd) *(任意二足スケルトン＋プロシージャル制御)*
 - **1:16** — [Godotパイプラインツール](/en/tools#glb-animation-extractor)
 
 ### 自己紹介
