@@ -23,7 +23,7 @@ layout: single
 <p style="margin: 0 0 0.35em;"><strong>Genre / Platform:</strong> Survival horror / PC & Steam Deck</p>
 <!-- - **Period / Status:** In development (release TBA) -->
 <p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Production-ready character rigging, skin weight painting, and in-engine setup supporting facial capture, motion capture polish, and secondary motion without requiring paid addons for future team members.</p>
-<p style="margin: 0 0 0.35em;"><strong>Role:</strong> Technical Artist (collaborator) — Rigging & Motion</p>
+<p style="margin: 0 0 0.35em;"><strong>Role:</strong> Technical Artist (collaborator) ・ Rigging & Motion</p>
 <p style="margin: 0 0 0.35em;"><strong>Team:</strong> Designer / Product Owner + outsourced / collaborative team members.</p>
 <p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Blender (Rigify, FaceIt), Unreal Engine 5.6, Kawaii Physics, Live Link Face</p>
 <p style="margin: 0 0 0.35em;"><strong>Requirements:</strong></p>

@@ -23,7 +23,7 @@ layout: single
 <p style="margin: 0 0 0.35em;"><strong>Genre / Platform:</strong> Survival horror / PC & Steam Deck</p>
 <!-- - **Period / Status:** In development (release TBA) -->
 <p style="margin: 0 0 0.35em;"><strong>Specs:</strong> Production-ready character rigging, skin weight painting, and in-engine setup supporting facial capture, motion capture polish, and secondary motion without requiring paid addons for future team members.</p>
-<p style="margin: 0 0 0.35em;"><strong>Role:</strong> Technical Artist (collaborator) — Rigging & Motion</p>
+<p style="margin: 0 0 0.35em;"><strong>Role:</strong> Technical Artist (collaborator) ・ Rigging & Motion</p>
 <p style="margin: 0 0 0.35em;"><strong>Team:</strong> Designer / Product Owner + outsourced / collaborative team members.</p>
 <p style="margin: 0 0 0.35em;"><strong>Tools:</strong> Blender (Rigify, FaceIt), Unreal Engine 5.6, Kawaii Physics, Live Link Face</p>
 <p style="margin: 0 0 0.35em;"><strong>Requirements:</strong></p>
@@ -93,7 +93,7 @@ layout: single
 <p style="margin: 0 0 0.35em;"><strong>Requirements:</strong></p>
 
 - *In-engine secondary motion to reduce animator load:* Integrated Kawaii Physics and tuned parameters for hair and cloth.
-- *Per-shot secondary-motion art direction:* Baked real-time Kawaii Physics onto animation clips and reverse-solved onto an Unreal Engine Control Rig so animators could edit curves directly.
+- *Per-shot secondary motion art direction:* Baked real-time Kawaii Physics onto animation clips and reverse-solved onto an Unreal Engine Control Rig so animators could edit curves directly.
   <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
     <figure style="display: flex; flex-direction: column; width: fit-content; max-width: 100%; margin: 0;">
       <a href="/assets/images/animation/CRUE/crue_secondaryCollage.gif">

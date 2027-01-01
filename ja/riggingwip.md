@@ -7,7 +7,7 @@ layout: single
 
 ## 会社制作・Studio Works
 
-### Jenny Rig (*Penknife*)
+### Jenny リッグ (*Penknife*)
 {: style="margin-bottom: 0;"}
 <p style="margin-top: 0; margin-bottom: 16px;"><em>The Goblin Workshop Ltd. ・ <a href="https://store.steampowered.com/app/4464200/Penknife/">Steamページ</a> ・ (開発中、リリース時期未定)</em></p>
 <div style="display: flex; justify-content: center; margin: 8px 0 16px;">
@@ -19,20 +19,18 @@ layout: single
   </figure>
 </div>
 
-<!-- - **Project / Context:** *Penknife* — The Goblin Workshop Ltd -->
 <p style="margin: 0 0 0.35em;"><strong>ジャンル／プラットフォーム：</strong> サバイバルホラー／PC &amp; Steam Deck</p>
-<!-- - **Period / Status:** In development (release TBA) -->
-<p style="margin: 0 0 0.35em;"><strong>仕様：</strong> キャラクターの本番運用に耐えるリギング、スキンウェイトペイント、エンジン内セットアップ。フェイシャルキャプチャ、モーキャプのブラッシュアップ、セカンダリモーションに対応し、今後のメンバーが有償アドオンを必要としない構成。</p>
-<p style="margin: 0 0 0.35em;"><strong>役割：</strong> テクニカルアーティスト（コラボレーター）— リギング &amp; モーション</p>
+<p style="margin: 0 0 0.35em;"><strong>仕様：</strong> キャラクターの本番運用に耐えるリギング、スキンウェイトペイント、エンジン内セットアップ、フェイシャルキャプチャ、モーキャプのブラッシュアップ、揺れ物に対応し、今後のメンバーが有償アドオンを必要としない構成しました。</p>
+<p style="margin: 0 0 0.35em;"><strong>役割：</strong> テクニカルアーティスト（コラボレーター）・ リギング &amp; モーション</p>
 <p style="margin: 0 0 0.35em;"><strong>チーム：</strong> デザイナー／プロダクトオーナー＋外部・協力メンバー</p>
 <p style="margin: 0 0 0.35em;"><strong>使用ツール：</strong> Blender（Rigify, FaceIt）、Unreal Engine 5.6、Kawaii Physics、Live Link Face</p>
 <p style="margin: 0 0 0.35em;"><strong>要件：</strong></p>
 
 <div style="display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap; margin: 0 0 16px;">
   <ul style="flex: 1 1 280px; min-width: 0; margin: 0;">
-    <li><em>キャラクターモデルのリグ＆スキニング：</em> スキンウェイトのペイントを一通り担当し、既存のスケルトンに合わせてBlenderのRigifyワークフローを適用。</li>
-    <li><em>セカンダリモーション＆物理：</em> Kawaii Physicsを導入（AAA制作での経験を活用）。髪・布・付随的な揺れを担当。</li>
-    <li><em>モーキャプアニメーションの調整：</em> Unreal Engine 5.6のコントロールリグを使い、エンジン内でモーションを修正。</li>
+    <li><em>キャラクターモデルのリグ＆スキニング：</em> スキンウェイトを一通りペイントし、既存のスケルトンに合わせてBlenderのRigifyワークフローを適用しました。</li>
+    <li><em>揺れ物＆物理：</em> Kawaii Physicsを導入（AAA制作での経験を活用）。髪・布・付随的な揺れを担当しました。</li>
+    <li><em>モーションキャプチャーの調整：</em> Unreal Engine 5.6のコントロールリグを使い、エンジン内でモーションを修正しました。</li>
   </ul>
   <figure style="display: flex; flex: 0 1 160px; flex-direction: column; max-width: 100%; margin: 0;">
     <a href="/assets/images/rigging/jenny/jenny_kawaii.gif" style="display: block;">
@@ -45,8 +43,8 @@ layout: single
 
 <div style="display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap; margin: 0 0 8px;">
   <ul style="flex: 1 1 280px; min-width: 0; margin: 0;">
-    <li><em>フェイシャルセットアップの短納期対応：</em> BlenderでのARKitブレンドシェイプのワークフローと、UnrealのLive Linkを組み合わせ、短納期に対応。</li>
-    <li><em>BlenderとEpicスケルトンの向きの不一致：</em> Blenderが前提とするY軸のコンストレイントを回避しつつ、有償のエクスポートアドオンを使わずに済むよう（ライセンスのない協力メンバーの作業が止まらないように）、ボーンをRigify階層へコピーしてコンストレイントを設定し、リンク／解除を自作スクリプトで自動化。</li>
+    <li><em>フェイシャルセットアップの短納期対応：</em> BlenderでのARKitブレンドシェイプのワークフローと、UnrealのLive Linkを組み合わせ、短納期に対応しました。。</li>
+    <li><em>BlenderとEpicスケルトンの向きの不一致：</em> Blenderが前提とするY軸のコンストレイントを回避しつつ、有償のエクスポートアドオンを使わずに済むよう（ライセンスのない協力メンバーの作業が止まらないように）、ボーンをRigify階層へコピーしてコンストレイントを設定し、リンク／解除を自作スクリプトで自動化しました。</li>
   </ul>
   <figure style="display: flex; flex: 0 1 200px; flex-direction: column; max-width: 100%; margin: 0;">
     <a href="/assets/images/rigging/jenny/jenny_epic_livelink.gif" style="display: block;">
@@ -59,13 +57,13 @@ layout: single
     <a href="/assets/images/rigging/jenny/anyrig_copiedSpine.png">
       <img src="/assets/images/rigging/jenny/anyrig_copiedSpine.png" alt="RigifyとEpicスケルトンの対応付け" style="height: 300px; width: 100%; max-width: 100%; object-fit: contain; display: block;">
     </a>
-    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">X軸方向を向いたボーン（メッシュ内部の脊椎）を、直接の親子付けでRigifyの変形ボーン階層へコピー。その後、スキニング用リグ側から「回転コピー」コンストレイントを設定しています。</figcaption>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">X軸方向を向いたボーン（メッシュ内部の脊椎）を、直接ペアレント化でRigifyの変形ボーン階層へコピーして、その後、スキニング用リグ側から「回転コピー」コンストレイントを設定しています。</figcaption>
   </figure>
   <figure style="display: flex; flex: 1 1 150px; flex-direction: column; min-width: 0; max-width: 100%; margin: 0;">
     <a href="/assets/images/rigging/jenny/anyRig_panel.png" style="display: flex; justify-content: center;">
       <img src="/assets/images/rigging/jenny/anyRig_panel.png" alt="リンク／解除用カスタムツールのUIタブ" style="height: 300px; width: auto; max-width: 100%; object-fit: contain; display: block;">
     </a>
-    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">ツールUI。フィルタリング、ストレッチ無効化、全ダミーの削除をオプションとして用意しています。</figcaption>
+    <figcaption style="width: 0; min-width: 100%; font-size: 0.8em; color: #aaa; margin-top: 4px; text-align: center; overflow-wrap: break-word;">ツールUI。検索、ストレッチ無効化、全ダミーの削除をオプションとして用意しています。</figcaption>
   </figure>
 </div>
 
@@ -121,7 +119,7 @@ layout: single
 -->
 ## 個人制作・Personal Projects
 
-### Zeal Rig (R&D)
+### Zeal リッグ (R&D)
 {: style="margin-bottom: 0;"}
 <p style="margin-top: 0; margin-bottom: 16px;"><em>個人制作・R&amp;D ・ (2024 - 継続中)</em></p>
 <!-- TODO: Replace this placeholder header GIF with a better Zeal Rig hero visual. -->
