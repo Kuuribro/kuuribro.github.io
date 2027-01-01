@@ -6,7 +6,6 @@ toc_sticky: true
 ---
 <!-- already re-translated once after notes from dan -->
 アクション、RPG、インタラクティブコンテンツの制作現場で、アニメーションとエンジニアリングの間をつなぐテクニカルアーティストです。実制作で使えるリグや物理設定、シェーダー、アーティスト向けツールを開発し、ランタイムパフォーマンスを落とさずにチームの制作をサポートしています。
-
 <br><a href="/en/">Read in English</a>
 
 ### デモリール

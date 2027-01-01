@@ -12,9 +12,9 @@ portfolio_en:
     children:
       - title: "Profile"
         url: /en/
-  - title: "Works"
+  - title: "Categories"
     children:
-      - title: "Rigging"
+      - title: "Rigging and Setup"
         url: /en/rigging
       - title: "Animation"
         url: /en/animation
