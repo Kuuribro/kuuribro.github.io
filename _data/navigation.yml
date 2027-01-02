@@ -16,8 +16,8 @@ portfolio_en:
     children:
       - title: "Rigging and Setup"
         url: /en/rigging
-      - title: "Animation"
-        url: /en/animation
+      # - title: "Animation"
+      #  url: /en/animation
       - title: "Tools and Pipeline"
         url: /en/tools
 
@@ -31,7 +31,7 @@ portfolio_ja:
     children:
       - title: "セットアップ・リギング"
         url: /ja/rigging
-      - title: "モーション"
-        url: /ja/animation
+      # - title: "モーション"
+      #  url: /ja/animation
       - title: "ツール・パイプライン"
         url: /ja/tools
